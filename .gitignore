@@ -12,3 +12,7 @@ __pycache__/
 *.synctex.gz
 *.pdf
 !thesis/figures/*.pdf
+*.fdb_latexmk
+*.fls
+*.synctex(busy)
+*.xdv
