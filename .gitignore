@@ -1,0 +1,14 @@
+﻿data/
+.venv/
+__pycache__/
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+*.synctex.gz
+*.pdf
+!thesis/figures/*.pdf
