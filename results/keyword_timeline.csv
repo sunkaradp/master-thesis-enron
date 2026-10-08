@@ -1,0 +1,784 @@
+date_utc,sender,subject,mailbox,folder,path
+1980-01-01T00:00:00+00:00,archiving@enron.com,Archive Log for 7/10/2001 3:05:51 PM,kean-s,all_documents,maildir/kean-s/all_documents/8816.
+1980-01-01T00:00:00+00:00,larry.campbell@enron.com,RE: Red Rock Air Permits Heads up!,campbell-l,all_documents,maildir/campbell-l/all_documents/532.
+1980-01-01T00:00:00+00:00,sally.beck@enron.com,RE: Update on Confirm Logic,beck-s,all_documents,maildir/beck-s/all_documents/602.
+1999-05-13T18:33:00+00:00,sara.shackleton@enron.com,ISDA Schedule to Master Agreement and Credit Support Annex,shackleton-s,all_documents,maildir/shackleton-s/all_documents/32.
+1999-07-07T08:42:00+00:00,sara.shackleton@enron.com,Re: OPP confidentiality agreement,shackleton-s,all_documents,maildir/shackleton-s/all_documents/160.
+1999-10-12T21:25:00+00:00,dab@sprintmail.com,Fort James Corp..Kalamazaoo Details,sanders-r,all_documents,maildir/sanders-r/all_documents/3664.
+1999-11-23T19:18:00+00:00,david.minns@enron.com,Re: EnronOnline Australian Legal issues,taylor-m,all_documents,maildir/taylor-m/all_documents/888.
+1999-12-13T08:30:00+00:00,rubena.buerger@enron.com,Argentina Retail Unbundling,kean-s,all_documents,maildir/kean-s/all_documents/198.
+1999-12-16T09:31:00+00:00,donald.black@enron.com,Friday,rogers-b,all_documents,maildir/rogers-b/all_documents/2122.
+1999-12-22T15:39:00+00:00,kenneth.walther@enron.com,Final Review of Y2K Weekend,farmer-d,all_documents,maildir/farmer-d/all_documents/3018.
+2000-01-02T13:12:00+00:00,andrew.parsons@enron.com,Summary of Y2K Glitches,kean-s,all_documents,maildir/kean-s/all_documents/238.
+2000-01-04T12:11:00+00:00,drew.fossum@enron.com,Re: More on El Paso Protest of ENA Purchased Capacity,fossum-d,all_documents,maildir/fossum-d/all_documents/29.
+2000-01-06T15:54:00+00:00,sally.beck@enron.com,Houston Analyst North America Presentation,beck-s,all_documents,maildir/beck-s/all_documents/2747.
+2000-01-06T16:22:00+00:00,sally.beck@enron.com,Houston Analyst North America Presentation,beck-s,all_documents,maildir/beck-s/all_documents/2746.
+2000-01-17T09:32:00+00:00,elizabeth.sager@enron.com,TVA Q&A,sager-e,all_documents,maildir/sager-e/all_documents/1257.
+2000-01-25T09:01:00+00:00,richard.sanders@enron.com,TVA Q&A,sanders-r,all_documents,maildir/sanders-r/all_documents/3847.
+2000-01-25T17:07:00+00:00,steve.young@enron.com,Helsinki - Update on Various Issues,buy-r,all_documents,maildir/buy-r/all_documents/127.
+2000-01-26T17:57:00+00:00,chris.dorland@enron.com,Canada Intra-Month Currency Issues.,dorland-c,all_documents,maildir/dorland-c/all_documents/433.
+2000-02-17T12:15:00+00:00,cassandra.schultz@enron.com,Tokyo Staffing,beck-s,all_documents,maildir/beck-s/all_documents/2583.
+2000-02-23T11:15:00+00:00,yvette.connevey@enron.com,TimeLine Calendars,farmer-d,all_documents,maildir/farmer-d/all_documents/2501.
+2000-02-23T14:35:00+00:00,stephen.schwarz@enron.com,Unify AR -- SAP Plans,beck-s,unify,maildir/beck-s/unify/17.
+2000-02-29T15:13:00+00:00,stephen.schwarz@enron.com,Unify AR -- SAP Plans,beck-s,unify,maildir/beck-s/unify/15.
+2000-02-29T17:29:00+00:00,inja.chun@enron.com,Unify AR -- SAP Plans,beck-s,unify,maildir/beck-s/unify/14.
+2000-03-05T20:54:00+00:00,jenny.rub@enron.com,EDS Insourcing Update,horton-s,all_documents,maildir/horton-s/all_documents/124.
+2000-03-09T18:26:00+00:00,elizabeth.mccarthy@enron.com,LM6000 Model,rogers-b,all_documents,maildir/rogers-b/all_documents/1691.
+2000-03-22T00:23:00+00:00,tim.poullain-patterson@enron.com,"Project ""Q""",beck-s,europe,maildir/beck-s/europe/125.
+2000-03-28T10:07:00+00:00,melissa.ratnala@enron.com,Unify Close Schedule,farmer-d,all_documents,maildir/farmer-d/all_documents/2207.
+2000-03-29T14:06:00+00:00,elizabeth.sager@enron.com,NHEC ICAP and Energy Sale,sager-e,all_documents,maildir/sager-e/all_documents/1395.
+2000-04-03T16:39:00+00:00,eric.bass@enron.com,Re: New Product,bass-e,all_documents,maildir/bass-e/all_documents/1441.
+2000-04-11T18:12:00+00:00,sally.beck@enron.com,AA Audit timeline,beck-s,all_documents,maildir/beck-s/all_documents/2347.
+2000-04-19T13:03:00+00:00,stephen.schwarz@enron.com,Unify AR -- SAP Plans,beck-s,all_documents,maildir/beck-s/all_documents/2312.
+2000-04-19T15:29:00+00:00,frank.davis@enron.com,Re: Singapore,jones-t,all_documents,maildir/jones-t/all_documents/1309.
+2000-04-26T08:59:00+00:00,melissa.ratnala@enron.com,Unify Close Schedule,farmer-d,unify,maildir/farmer-d/unify/29.
+2000-04-26T14:21:00+00:00,mary.solmonson@enron.com,EnTelligence Phase I,beck-s,all_documents,maildir/beck-s/all_documents/2283.
+2000-05-04T10:41:00+00:00,michelle.cash@enron.com,Re: International Information - GIS,cash-m,all_documents,maildir/cash-m/all_documents/229.
+2000-05-04T10:43:00+00:00,michelle.cash@enron.com,Re: International Information - GIS,cash-m,all_documents,maildir/cash-m/all_documents/230.
+2000-05-09T13:36:00+00:00,tanya.rohauer@enron.com,Statoil/J Aron assignment,jones-t,all_documents,maildir/jones-t/all_documents/1621.
+2000-05-09T13:40:00+00:00,tana.jones@enron.com,Re: Statoil/J Aron assignment,jones-t,all_documents,maildir/jones-t/all_documents/1622.
+2000-05-09T15:19:00+00:00,larry.hunter@enron.com,Re: Statoil/J Aron assignment,jones-t,all_documents,maildir/jones-t/all_documents/1633.
+2000-05-11T16:08:00+00:00,scott.goodell@enron.com,Capacity Release timeline,germany-c,all_documents,maildir/germany-c/all_documents/1367.
+2000-05-12T09:36:00+00:00,susan.scott@enron.com,Draft- Notice of EnronOnline auction,scott-s,all_documents,maildir/scott-s/all_documents/240.
+2000-05-14T10:08:00+00:00,drew.fossum@enron.com,TW Capacity Auction Timeline,fossum-d,all_documents,maildir/fossum-d/all_documents/293.
+2000-05-18T13:51:00+00:00,jeff.brown@enron.com,Re: MEETING WITH EDISON ELECTRIC INSTITUTE CEO TASK FORCE,horton-s,all_documents,maildir/horton-s/all_documents/230.
+2000-05-18T14:31:00+00:00,yvette.connevey@enron.com,Performance Review - Mid-Year,farmer-d,all_documents,maildir/farmer-d/all_documents/1862.
+2000-05-18T15:07:00+00:00,christi.nicolay@enron.com,FERC order on Entergy's interconnection procedure,kean-s,all_documents,maildir/kean-s/all_documents/594.
+2000-05-25T16:40:00+00:00,carol.clair@enron.com,Weyerhaeuser Company Limited ISDA,stclair-c,all_documents,maildir/stclair-c/all_documents/542.
+2000-05-25T17:18:00+00:00,kay.chapman@enron.com,Mid-year 2000 Performance Review Process,delainey-d,all_documents,maildir/delainey-d/all_documents/1550.
+2000-05-26T08:51:00+00:00,mark.powell@enron.com,FYI - Brief Memo re: Canadian Securities Representation and the Weyerhaeuser Company Limited ISDA,taylor-m,all_documents,maildir/taylor-m/all_documents/2136.
+2000-05-26T16:00:00+00:00,kay.chapman@enron.com,Re: Mid-year 2000 Performance Review Process,delainey-d,all_documents,maildir/delainey-d/all_documents/1549.
+2000-05-30T09:00:00+00:00,mechelle.stevens@enron.com,Unify Close Schedule,farmer-d,unify,maildir/farmer-d/unify/35.
+2000-05-30T12:44:00+00:00,thomas.engel@enron.com,New Intramonth Book,farmer-d,all_documents,maildir/farmer-d/all_documents/1762.
+2000-06-02T18:27:00+00:00,kay.chapman@enron.com,"Please note Change ""Mid-year 2000 Performance Review Process""",delainey-d,all_documents,maildir/delainey-d/all_documents/650.
+2000-06-05T08:14:00+00:00,wes.colwell@enron.com,Re: Accounting for transaction done with Bridgeline,beck-s,bridgeline,maildir/beck-s/bridgeline/1.
+2000-06-08T20:59:00+00:00,mary.solmonson@enron.com,Re: TDS project,beck-s,it___misc_,maildir/beck-s/it___misc_/10.
+2000-06-12T17:21:00+00:00,david.forster@enron.com,Re: 'Sleeving Agreement' main concerns,taylor-m,all_documents,maildir/taylor-m/all_documents/2304.
+2000-06-17T09:18:00+00:00,michelle.cash@enron.com,AESOP 2000 - Country Summaries,cash-m,all_documents,maildir/cash-m/all_documents/317.
+2000-06-17T09:19:00+00:00,michelle.cash@enron.com,Re: AESOP 2000 - Country Summaries,cash-m,all_documents,maildir/cash-m/all_documents/763.
+2000-06-22T13:41:00+00:00,drew.fossum@enron.com,Re: Richardson testimony - (this gets ugly),fossum-d,all_documents,maildir/fossum-d/all_documents/353.
+2000-06-23T08:29:00+00:00,stephen.schwarz@enron.com,2000 Accomplishments,beck-s,all_documents,maildir/beck-s/all_documents/5067.
+2000-06-28T15:10:00+00:00,brent.price@enron.com,Re: Revised Operating Standards,beck-s,all_documents,maildir/beck-s/all_documents/1920.
+2000-06-30T16:23:00+00:00,susan.scott@enron.com,TW Capacity Options meeting,scott-s,all_documents,maildir/scott-s/all_documents/413.
+2000-07-01T15:58:00+00:00,drew.fossum@enron.com,TW Capacity Options meeting,fossum-d,all_documents,maildir/fossum-d/all_documents/378.
+2000-07-08T09:01:00+00:00,mike.mcconnell@enron.com,Re: ClickPaper.com,mcconnell-m,all_documents,maildir/mcconnell-m/all_documents/1086.
+2000-07-10T08:40:00+00:00,mbaldwin@igservice.com,RE: brief,scott-s,all_documents,maildir/scott-s/all_documents/423.
+2000-07-10T09:25:00+00:00,mike.mcconnell@enron.com,Re: ClickPaper.com,mcconnell-m,all_documents,maildir/mcconnell-m/all_documents/1081.
+2000-07-12T15:19:00+00:00,susan.scott@enron.com,TW Capacity Options,scott-s,all_documents,maildir/scott-s/all_documents/450.
+2000-07-12T15:26:00+00:00,jeffery.fawcett@enron.com,TW Capacity Options,kaminski-v,all_documents,maildir/kaminski-v/all_documents/5219.
+2000-07-13T09:06:00+00:00,susan.scott@enron.com,Re: TW Capacity Options,scott-s,all_documents,maildir/scott-s/all_documents/454.
+2000-07-13T12:25:00+00:00,drew.fossum@enron.com,TW Capacity Options,fossum-d,all_documents,maildir/fossum-d/all_documents/398.
+2000-07-14T12:17:00+00:00,david.portz@enron.com,Re: Capacity Generation Auction Timeline,taylor-m,all_documents,maildir/taylor-m/all_documents/2606.
+2000-07-14T18:07:00+00:00,david.portz@enron.com,Re: Capacity Generation Auction summer 2001-02 product,taylor-m,all_documents,maildir/taylor-m/all_documents/2612.
+2000-07-18T09:59:00+00:00,susan.scott@enron.com,Re: TW Capacity Options,scott-s,all_documents,maildir/scott-s/all_documents/460.
+2000-07-18T11:29:00+00:00,drew.fossum@enron.com,Re: TW Capacity Options,fossum-d,all_documents,maildir/fossum-d/all_documents/411.
+2000-07-18T17:03:00+00:00,cynthia.sandherr@enron.com,Re: Mtg w/Bob Gee,horton-s,all_documents,maildir/horton-s/all_documents/340.
+2000-07-19T12:16:00+00:00,steven.kean@enron.com,Re: Mtg w/Bob Gee,kean-s,all_documents,maildir/kean-s/all_documents/755.
+2000-07-24T08:13:00+00:00,chris.germany@enron.com,Segmentation And Order 637 - Houston Meeting,germany-c,all_documents,maildir/germany-c/all_documents/983.
+2000-07-27T17:18:00+00:00,gerald.nemec@enron.com,RE: Concord goes down.,nemec-g,all_documents,maildir/nemec-g/all_documents/1039.
+2000-07-27T17:33:00+00:00,barbara.gray@enron.com,Re: Wildhorse Letter,nemec-g,all_documents,maildir/nemec-g/all_documents/1041.
+2000-07-31T17:24:00+00:00,richard.shapiro@enron.com,Revised Slides:,kean-s,all_documents,maildir/kean-s/all_documents/856.
+2000-08-03T08:18:00+00:00,pinnamaneni.krishnarao@enron.com,Meeting Confirmation / Discussion Points,kaminski-v,all_documents,maildir/kaminski-v/all_documents/4904.
+2000-08-07T09:01:00+00:00,lisa.mellencamp@enron.com,nsm,sanders-r,all_documents,maildir/sanders-r/all_documents/390.
+2000-08-07T19:20:00+00:00,ben.jacoby@enron.com,VEPCO PPA,mann-k,all_documents,maildir/mann-k/all_documents/496.
+2000-08-08T14:36:00+00:00,shona.wilson@enron.com,timeline for global standards & global reporting implementation,beck-s,all_documents,maildir/beck-s/all_documents/1721.
+2000-08-09T12:56:00+00:00,mike.mcconnell@enron.com,Re: Art Collection Vision Statement,mcconnell-m,all_documents,maildir/mcconnell-m/all_documents/924.
+2000-08-10T14:00:00+00:00,eric.gillaspie@enron.com,Re: Scope of work for Lost Creek SCADA installation,nemec-g,all_documents,maildir/nemec-g/all_documents/1165.
+2000-08-16T13:19:00+00:00,crcommunications@caiso.com,CAISO NOTIFICATION - UPDATE ON INTER-SC TRADES ADJUSTMENT BID PRO JECT TIMELINE,badeer-r,all_documents,maildir/badeer-r/all_documents/118.
+2000-08-17T15:34:00+00:00,j.wirick@pecorp.com,Load Forecasting Project Schedule,kaminski-v,all_documents,maildir/kaminski-v/all_documents/4677.
+2000-08-18T08:45:00+00:00,vince.kaminski@enron.com,Re: Load Forecasting Project Schedule,kaminski-v,all_documents,maildir/kaminski-v/all_documents/4651.
+2000-08-21T14:25:00+00:00,kay.mann@enron.com,VEPCO Information Request,mann-k,all_documents,maildir/mann-k/all_documents/611.
+2000-08-22T14:07:00+00:00,lorna.brennan@enron.com,El Paso Articles Today-NGI,lokay-m,all_documents,maildir/lokay-m/all_documents/350.
+2000-08-23T11:52:00+00:00,crcommunications@caiso.com,"CAISO Communication: Market Notice of Pending UFE Adjustment - T rade Dates April 27 - June 27, 2000 - Pasadena and SCE UDC Territories",badeer-r,all_documents,maildir/badeer-r/all_documents/83.
+2000-08-28T13:22:00+00:00,janet.tran@enron.com,GCP / SAP / Mid Office Systems Master Data Issues,beck-s,all_documents,maildir/beck-s/all_documents/1576.
+2000-08-28T15:16:00+00:00,mike.mcconnell@enron.com,Crude and products business plan,mcconnell-m,all_documents,maildir/mcconnell-m/all_documents/1159.
+2000-08-28T15:17:00+00:00,mike.mcconnell@enron.com,Crude and products business plan,mcconnell-m,all_documents,maildir/mcconnell-m/all_documents/1158.
+2000-08-29T11:35:00+00:00,tanya.rohauer@enron.com,Draft Omnibus for Bay State Paper,jones-t,all_documents,maildir/jones-t/all_documents/3486.
+2000-08-30T15:32:00+00:00,john.arnold@enron.com,URGENT NOTICE: Executive Impact & Influence 9/21-22 Program - FSD Request,arnold-j,all_documents,maildir/arnold-j/all_documents/411.
+2000-09-04T20:59:00+00:00,michelle.cash@enron.com,Project Inga,cash-m,all_documents,maildir/cash-m/all_documents/421.
+2000-09-05T11:25:00+00:00,mike.jordan@enron.com,Re: Enlighten Common Timetable,beck-s,europe,maildir/beck-s/europe/82.
+2000-09-07T15:10:00+00:00,tkreller@milbank.com,RE: nsm,sanders-r,all_documents,maildir/sanders-r/all_documents/528.
+2000-09-12T15:15:00+00:00,sally.beck@enron.com,PRC Process and Timeline,beck-s,all_documents,maildir/beck-s/all_documents/1478.
+2000-09-21T18:04:00+00:00,sally.beck@enron.com,Global Systems Matrix,beck-s,all_documents,maildir/beck-s/all_documents/1423.
+2000-09-26T14:37:00+00:00,darin.talley@enron.com,2001 Plan Timeline,beck-s,all_documents,maildir/beck-s/all_documents/1396.
+2000-09-27T09:00:00+00:00,sally.beck@enron.com,2001 Plan Timeline,beck-s,all_documents,maildir/beck-s/all_documents/1379.
+2000-09-27T10:15:00+00:00,lisa.cousino@enron.com,Re: 2001 Plan Timeline,beck-s,all_documents,maildir/beck-s/all_documents/1378.
+2000-09-27T16:42:00+00:00,william.stuart@enron.com,Additional Currency Products,shackleton-s,all_documents,maildir/shackleton-s/all_documents/3927.
+2000-10-03T18:53:00+00:00,christi.nicolay@enron.com,Re: Draft Questions for Hoecker,shapiro-r,interconnection_issues,maildir/shapiro-r/interconnection_issues/2.
+2000-10-05T21:00:00+00:00,james.steffes@enron.com,Competition PR Strategy Update,dasovich-j,all_documents,maildir/dasovich-j/all_documents/2115.
+2000-10-07T10:29:00+00:00,jeff.dasovich@enron.com,Re: Competition PR Strategy Update,dasovich-j,all_documents,maildir/dasovich-j/all_documents/2158.
+2000-10-11T12:27:00+00:00,jeffrey.shankman@enron.com,Re: Research Needs,shankman-j,all_documents,maildir/shankman-j/all_documents/1010.
+2000-10-16T11:40:00+00:00,brent.hendry@enron.com,FX Transactions - an Update,shackleton-s,all_documents,maildir/shackleton-s/all_documents/4169.
+2000-10-17T16:38:00+00:00,sally.beck@enron.com,Interview- 10/4,beck-s,all_documents,maildir/beck-s/all_documents/1202.
+2000-10-17T16:59:00+00:00,lexi.elliott@enron.com,Re: Interview- 10/4,beck-s,all_documents,maildir/beck-s/all_documents/1200.
+2000-10-17T18:04:00+00:00,sally.beck@enron.com,Re: Interview- 10/4,beck-s,all_documents,maildir/beck-s/all_documents/1198.
+2000-10-17T18:58:00+00:00,justin.boyd@enron.com,Relevant Facts: EnronMetals.com,taylor-m,all_documents,maildir/taylor-m/all_documents/3451.
+2000-10-18T13:00:00+00:00,paul.goddard@enron.com,Re: Relevant Facts: EnronMetals.com,taylor-m,all_documents,maildir/taylor-m/all_documents/3465.
+2000-10-19T11:54:00+00:00,pennfuture@pennfuture.org,PennFuture's E-cubed,dasovich-j,all_documents,maildir/dasovich-j/all_documents/2499.
+2000-10-20T16:59:00+00:00,owner-eveningmba@haas.berkeley.edu,Exchange Program Information Session,dasovich-j,all_documents,maildir/dasovich-j/all_documents/2584.
+2000-10-23T16:56:00+00:00,owner-eveningmba@haas.berkeley.edu,Exchange Program Information Session Reminder,dasovich-j,all_documents,maildir/dasovich-j/all_documents/2609.
+2000-10-24T13:25:00+00:00,colleen.sullivan@enron.com,New EOL Product,nemec-g,all_documents,maildir/nemec-g/all_documents/1766.
+2000-10-25T07:31:00+00:00,steven_t_sweet@calpx.com,New PXCC Notice 00-60 - Revised Stage 6.7 Implementation Schedule,dasovich-j,all_documents,maildir/dasovich-j/all_documents/2676.
+2000-10-25T10:50:00+00:00,gerald.nemec@enron.com,New EOL Product,nemec-g,all_documents,maildir/nemec-g/all_documents/1775.
+2000-10-26T13:23:00+00:00,kim.ladish@enron.com,"Invitation - Key User Management Group Kick-Off Mtg., The Doubletree, Dezavala Room, (Contact: Angie Lorio, 3-6258) (6 Nov 03:00 PM CST)",whalley-l,all_documents,maildir/whalley-l/all_documents/732.
+2000-10-29T18:55:00+00:00,heather.kroll@enron.com,Draft DPCU Filing,mann-k,all_documents,maildir/mann-k/all_documents/1664.
+2000-10-30T06:56:00+00:00,kay.mann@enron.com,Re: Draft DPCU Filing,mann-k,all_documents,maildir/mann-k/all_documents/1665.
+2000-10-30T07:30:00+00:00,kay.mann@enron.com,Draft DPCU Filing,mann-k,all_documents,maildir/mann-k/all_documents/1668.
+2000-10-31T14:26:00+00:00,sangle@velaw.com,RE: Timelines on PGE Sale,kean-s,all_documents,maildir/kean-s/all_documents/1767.
+2000-10-31T17:49:00+00:00,david.delainey@enron.com,Results of Super Saturday,delainey-d,all_documents,maildir/delainey-d/all_documents/1541.
+2000-11-01T10:51:00+00:00,maria.pavlou@enron.com,IT news from FERC,fossum-d,all_documents,maildir/fossum-d/all_documents/646.
+2000-11-01T11:05:00+00:00,drew.fossum@enron.com,Re: IT news from FERC,fossum-d,all_documents,maildir/fossum-d/all_documents/647.
+2000-11-02T08:50:00+00:00,kay.mann@enron.com,Re: P.O.,mann-k,all_documents,maildir/mann-k/all_documents/1734.
+2000-11-02T12:54:00+00:00,savont@email.msn.com,Attached are the timeline charts thru Nov 1st interviewing,lay-k,all_documents,maildir/lay-k/all_documents/729.
+2000-11-03T13:02:00+00:00,nancy.bagot@enron.com,Re: NN 637,fossum-d,all_documents,maildir/fossum-d/all_documents/676.
+2000-11-06T09:05:00+00:00,mary.hain@enron.com,WSCC WIC and FTR and RTO Seams,hain-m,all_documents,maildir/hain-m/all_documents/1246.
+2000-11-06T10:13:00+00:00,savont@email.msn.com,Fw: Timeline Charts for arena vote,lay-k,all_documents,maildir/lay-k/all_documents/745.
+2000-11-07T12:45:00+00:00,mike.jordan@enron.com,Doorstep meeting,beck-s,all_documents,maildir/beck-s/all_documents/1053.
+2000-11-07T15:24:00+00:00,mary.solmonson@enron.com,ConfirmCorp Info,beck-s,all_documents,maildir/beck-s/all_documents/1050.
+2000-11-08T12:51:00+00:00,david.delainey@enron.com,Protests of utility market-based rates,delainey-d,all_documents,maildir/delainey-d/all_documents/158.
+2000-11-08T17:09:00+00:00,cluce@improvenow.com,Preaching to the Choir,hayslett-r,all_documents,maildir/hayslett-r/all_documents/256.
+2000-11-08T18:21:00+00:00,cassandra.schultz@enron.com,Metals Doorstep,beck-s,all_documents,maildir/beck-s/all_documents/1041.
+2000-11-09T06:25:00+00:00,venturewire@venturewire.com,"VentureWire, Thursday, November 9, 2000",dasovich-j,all_documents,maildir/dasovich-j/all_documents/3261.
+2000-11-10T17:27:00+00:00,mark.schroeder@enron.com,Proposed EnWG holds threat for cross border trade,kean-s,europe,maildir/kean-s/europe/8.
+2000-11-13T12:59:00+00:00,marcelo.parra@enron.com,Re: Doorstep meeting,beck-s,all_documents,maildir/beck-s/all_documents/993.
+2000-11-13T14:24:00+00:00,eugenio.perez@enron.com,Rollout of ATHENA (Formerly known as the DPR database),beck-s,all_documents,maildir/beck-s/all_documents/991.
+2000-11-13T20:08:00+00:00,wayne.gardner@enron.com,Revised Agenda for next TAR&L meeting,dasovich-j,all_documents,maildir/dasovich-j/all_documents/3410.
+2000-11-13T20:33:00+00:00,mike.jordan@enron.com,Re: Doorstep meeting,beck-s,all_documents,maildir/beck-s/all_documents/990.
+2000-11-14T14:00:00+00:00,elizabeth.sager@enron.com,Wind Deal,sager-e,all_documents,maildir/sager-e/all_documents/219.
+2000-11-15T21:49:00+00:00,cmoseley@ercot.com,ERCOT Protocol/System Gap Analysis,dean-c,all_documents,maildir/dean-c/all_documents/160.
+2000-11-15T22:06:00+00:00,cmoseley@ercot.com,ERCOT Protocol/System Gap Analysis,dean-c,all_documents,maildir/dean-c/all_documents/166.
+2000-11-16T06:11:00+00:00,steven.kean@enron.com,Story on American Companies in Europe,kean-s,all_documents,maildir/kean-s/all_documents/1958.
+2000-11-17T09:25:00+00:00,alan.engberg@enron.com,Salerno Timeline,shackleton-s,all_documents,maildir/shackleton-s/all_documents/4770.
+2000-11-17T14:58:00+00:00,phillip.allen@enron.com,Re: SM134 Proforma.xls,allen-p,all_documents,maildir/allen-p/all_documents/57.
+2000-11-20T14:24:00+00:00,don.miller@enron.com,IMPORTANT MEETING,rogers-b,all_documents,maildir/rogers-b/all_documents/206.
+2000-11-22T11:19:00+00:00,jeff.dasovich@enron.com,Re: Enron's Response Today - Key Point to Focus On,dasovich-j,all_documents,maildir/dasovich-j/all_documents/3797.
+2000-11-22T14:05:00+00:00,paul.kaufman@enron.com,Re: SDG&E CCF Program,dasovich-j,all_documents,maildir/dasovich-j/all_documents/3836.
+2000-11-30T09:55:00+00:00,cbpres@austin.rr.com,SM134,allen-p,all_documents,maildir/allen-p/all_documents/52.
+2000-12-01T12:33:00+00:00,owner-nyiso_tech_exchange@lists.thebiz.net,Resolution of Winter 1999-2000 ICAP Market,campbell-l,all_documents,maildir/campbell-l/all_documents/1098.
+2000-12-01T12:34:00+00:00,david.oxley@enron.com,Re: M&A - Post-Acquisition Culture Management,cash-m,all_documents,maildir/cash-m/all_documents/589.
+2000-12-05T10:37:00+00:00,sue.nord@enron.com,Connected Newsletter,dasovich-j,all_documents,maildir/dasovich-j/all_documents/4279.
+2000-12-05T18:53:00+00:00,barry.tycholiz@enron.com,Re: Welcome,ward-k,all_documents,maildir/ward-k/all_documents/20.
+2000-12-06T05:47:00+00:00,david.merrill@enron.com,Re: Proposed Agenda for 12/7/00 Meeting @ 0830,dasovich-j,all_documents,maildir/dasovich-j/all_documents/4317.
+2000-12-06T08:20:00+00:00,wayne.gardner@enron.com,Re: Proposed Agenda for 12/7/00 Meeting @ 0830,dasovich-j,all_documents,maildir/dasovich-j/all_documents/4319.
+2000-12-06T08:38:00+00:00,tim.belden@enron.com,Re: Welcome,ward-k,all_documents,maildir/ward-k/all_documents/22.
+2000-12-06T09:01:00+00:00,randal.maffett@enron.com,FW: Agreement and Release of Claim,sanders-r,ecogas,maildir/sanders-r/ecogas/11.
+2000-12-06T09:58:00+00:00,david.merrill@enron.com,Re: Proposed Agenda for 12/7/00 Meeting @ 0830,dasovich-j,all_documents,maildir/dasovich-j/all_documents/4328.
+2000-12-06T10:57:00+00:00,enron.announcements@enron.com,ClickAtHome Pilot Two - IMPORTANT - PC Ordering Starts Today!,taylor-m,all_documents,maildir/taylor-m/all_documents/3932.
+2000-12-07T17:01:00+00:00,dorie.hitchcock@enron.com,HOLIDAY PARTY SPEECH,whalley-l,all_documents,maildir/whalley-l/all_documents/444.
+2000-12-07T18:52:00+00:00,dorie.hitchcock@enron.com,ENA/EGM/EIM EMPLOYEE HOLIDAY PARTY,whalley-g,all_documents,maildir/whalley-g/all_documents/75.
+2000-12-11T16:24:00+00:00,rob.gay@enron.com,OPIC/KFW Next Steps,gay-r,all_documents,maildir/gay-r/all_documents/30.
+2000-12-11T16:27:00+00:00,rob.gay@enron.com,OPIC/KFW Next Steps,gay-r,all_documents,maildir/gay-r/all_documents/31.
+2000-12-12T09:46:00+00:00,rob.gay@enron.com,Re: Meetings in washington,gay-r,all_documents,maildir/gay-r/all_documents/33.
+2000-12-12T09:48:00+00:00,rob.gay@enron.com,Re: OPIC/KFW Next Steps,gay-r,all_documents,maildir/gay-r/all_documents/35.
+2000-12-13T14:09:00+00:00,announce@inbox.nytimes.com,Celebrate the Holidays with NYTimes.com,kean-s,all_documents,maildir/kean-s/all_documents/2319.
+2000-12-14T10:50:00+00:00,stacy.dickson@enron.com,ClickAtHome Pilot Two - IMPORTANT - PC Ordering Starts Today!,hyvl-d,all_documents,maildir/hyvl-d/all_documents/673.
+2000-12-14T11:18:00+00:00,dan.hyvl@enron.com,Re: ClickAtHome Pilot Two - IMPORTANT - PC Ordering Starts Today!,hyvl-d,all_documents,maildir/hyvl-d/all_documents/674.
+2000-12-15T19:18:00+00:00,sally.beck@enron.com,Plans for 2001 Doorstep Reviews,beck-s,all_documents,maildir/beck-s/all_documents/3705.
+2000-12-15T19:28:00+00:00,sally.beck@enron.com,Plans for 2001 Doorstep Reviews,beck-s,all_documents,maildir/beck-s/all_documents/3704.
+2000-12-19T14:43:00+00:00,vince.kaminski@enron.com,Alliance Info Alert,kaminski-v,all_documents,maildir/kaminski-v/all_documents/2546.
+2000-12-19T15:08:00+00:00,bounce-app-ippexecs-33275@ls.eei.org,Alliance Info Alert,kaminski-v,all_documents,maildir/kaminski-v/all_documents/2550.
+2000-12-19T18:03:00+00:00,kay.mann@enron.com,Re: Intergen Deal - Meeting,mann-k,all_documents,maildir/mann-k/all_documents/2728.
+2000-12-21T06:49:00+00:00,marty.sunde@enron.com,Action: Summary of Western Gov's Energy Summit,dasovich-j,all_documents,maildir/dasovich-j/all_documents/7899.
+2000-12-22T09:17:00+00:00,kay.mann@enron.com,Intergen - Escrow,mann-k,all_documents,maildir/mann-k/all_documents/2806.
+2000-12-22T09:19:00+00:00,kay.mann@enron.com,RE: Intergen - Escrow,mann-k,all_documents,maildir/mann-k/all_documents/2809.
+2000-12-27T15:04:00+00:00,richard.sanders@enron.com,Salerno Timeline,sanders-r,all_documents,maildir/sanders-r/all_documents/1192.
+2000-12-27T17:00:00+00:00,sally.beck@enron.com,UK Submission of Positions,beck-s,all_documents,maildir/beck-s/all_documents/3675.
+2000-12-28T10:18:00+00:00,sally.beck@enron.com,Re: ENA RMT Confirmations,beck-s,all_documents,maildir/beck-s/all_documents/3665.
+2001-01-02T17:16:00+00:00,john.arnold@enron.com,Re: 24x7 Emergency Services,arnold-j,all_documents,maildir/arnold-j/all_documents/1017.
+2001-01-05T10:41:00+00:00,alex.huang@enron.com,Re: The consultant's model for Gary Hickerson's group,kaminski-v,all_documents,maildir/kaminski-v/all_documents/2300.
+2001-01-08T08:01:00+00:00,steve.hooser@enron.com,Re: Outstanding Issues,nemec-g,all_documents,maildir/nemec-g/all_documents/4559.
+2001-01-10T22:31:00+00:00,susan.mara@enron.com,Update -- Third Session -- Day 2 - TREASURY TAKES OVER FOR FERC,kean-s,all_documents,maildir/kean-s/all_documents/6338.
+2001-01-15T01:22:00+00:00,sandeep.kohli@enron.com,Points for Singh Meet,kaminski-v,all_documents,maildir/kaminski-v/all_documents/2118.
+2001-01-17T11:04:00+00:00,greg.piper@enron.com,Offline,taylor-m,all_documents,maildir/taylor-m/all_documents/7528.
+2001-01-18T07:34:00+00:00,kay.mann@enron.com,Escrow instruction letters,mann-k,all_documents,maildir/mann-k/all_documents/3224.
+2001-01-18T17:42:00+00:00,mark.taylor@enron.com,Offline,taylor-m,all_documents,maildir/taylor-m/all_documents/7549.
+2001-01-21T03:44:00+00:00,dsgeorge@firstworld.net,WSJ/AP:Cal Utility Dereg Timeline...,kean-s,all_documents,maildir/kean-s/all_documents/6232.
+2001-01-22T13:24:00+00:00,kirk.mcdaniel@enron.com,Re:,sanders-r,all_documents,maildir/sanders-r/all_documents/1343.
+2001-01-24T13:48:00+00:00,mike.jordan@enron.com,Re: Metals,beck-s,all_documents,maildir/beck-s/all_documents/261.
+2001-01-24T13:51:00+00:00,mike.jordan@enron.com,Re: Metals,beck-s,all_documents,maildir/beck-s/all_documents/262.
+2001-01-24T19:53:00+00:00,brenda.herod@enron.com,Re: Metals,beck-s,europe,maildir/beck-s/europe/26.
+2001-01-24T20:54:00+00:00,brenda.herod@enron.com,Lumber Reload Facility - Premier,beck-s,all_documents,maildir/beck-s/all_documents/266.
+2001-01-25T00:21:00+00:00,dan.hamilton@sappi-na.com,RE: Lumber Reload Facility - Premier,beck-s,all_documents,maildir/beck-s/all_documents/267.
+2001-01-26T16:30:00+00:00,vince.kaminski@enron.com,California Update 1/25/01,kaminski-v,all_documents,maildir/kaminski-v/all_documents/1823.
+2001-01-29T12:08:00+00:00,david.parquet@enron.com,"Re: Urgent - Steve Kean to testify at Senate hearing, need info",dasovich-j,all_documents,maildir/dasovich-j/all_documents/8708.
+2001-01-29T13:55:00+00:00,david.delainey@enron.com,Options Trader,delainey-d,all_documents,maildir/delainey-d/all_documents/817.
+2001-01-30T08:06:00+00:00,kenneth.parkhill@enron.com,RE: wednesday,kaminski-v,all_documents,maildir/kaminski-v/all_documents/1755.
+2001-01-30T10:44:00+00:00,david.parquet@enron.com,"Re: Urgent - Steve Kean to testify at Senate hearing, need info",kean-s,all_documents,maildir/kean-s/all_documents/6120.
+2001-01-30T19:26:00+00:00,brenda.herod@enron.com,Lumber Reload Facility - Premier,beck-s,all_documents,maildir/beck-s/all_documents/315.
+2001-01-31T10:54:00+00:00,james.steffes@enron.com,Next Steps for Midwest Gas Strategy,dasovich-j,all_documents,maildir/dasovich-j/all_documents/8762.
+2001-02-02T03:08:00+00:00,foothill@lmi.net,WPTF Friday More on That Later Burrito,dasovich-j,all_documents,maildir/dasovich-j/all_documents/8795.
+2001-02-05T09:12:00+00:00,steve.montovano@enron.com,Re: Next Steps for Midwest Gas Strategy,dasovich-j,all_documents,maildir/dasovich-j/all_documents/8835.
+2001-02-05T09:56:00+00:00,jeff.dasovich@enron.com,Re: Next Steps for Midwest Gas Strategy,dasovich-j,all_documents,maildir/dasovich-j/all_documents/8836.
+2001-02-05T14:58:00+00:00,kay.mann@enron.com,SPA- Comments,mann-k,all_documents,maildir/mann-k/all_documents/3459.
+2001-02-06T21:47:00+00:00,pmadpr@worldnet.att.net,PowerMarketers.com Daily Power Report for 7 February 2001,symes-k,all_documents,maildir/symes-k/all_documents/1583.
+2001-02-14T18:16:00+00:00,lisa.petruszka@enron.com,ASE REVISED slides - Prod/Svcs Outsourcing (Team Wrench),beck-s,ase,maildir/beck-s/ase/3.
+2001-02-16T01:07:00+00:00,carlos.alatorre@enron.com,3rd. Party Pipeline Service Agreement,taylor-m,all_documents,maildir/taylor-m/all_documents/7752.
+2001-02-16T10:29:00+00:00,mark.taylor@enron.com,For our conference call this morning,taylor-m,all_documents,maildir/taylor-m/all_documents/7754.
+2001-02-16T23:48:00+00:00,lselden1@excite.com,Thoughts on upcoming visit,kitchen-l,_americas/press,maildir/kitchen-l/_americas/press/61.
+2001-02-20T13:40:00+00:00,janet.dietrich@enron.com,"Re: ""Doorstep Reviews"" - EES",beck-s,all_documents,maildir/beck-s/all_documents/445.
+2001-02-21T09:15:00+00:00,larry.campbell@enron.com,RE: TW Expansion Project,campbell-l,all_documents,maildir/campbell-l/all_documents/295.
+2001-02-26T17:00:00+00:00,mark.haedicke@enron.com,Blakes,haedicke-m,all_documents,maildir/haedicke-m/all_documents/985.
+2001-02-26T19:11:00+00:00,mike.jordan@enron.com,Metals - Imminent Actions - an update,beck-s,europe,maildir/beck-s/europe/15.
+2001-02-28T11:03:00+00:00,kay.mann@enron.com,Panda,mann-k,all_documents,maildir/mann-k/all_documents/3809.
+2001-02-28T11:20:00+00:00,kay.mann@enron.com,Re: Panda,mann-k,all_documents,maildir/mann-k/all_documents/3812.
+2001-02-28T15:39:00+00:00,richard.causey@enron.com,Re: Metals - Imminent Actions - an update,beck-s,causey__rick,maildir/beck-s/causey__rick/3.
+2001-03-01T18:43:00+00:00,mike.jordan@enron.com,Re: Metals - Imminent Actions - an update,beck-s,europe,maildir/beck-s/europe/14.
+2001-03-06T14:31:00+00:00,sally.beck@enron.com,Re: UT/Enron MBA Excellence Scholarships,beck-s,all_documents,maildir/beck-s/all_documents/3072.
+2001-03-07T10:26:00+00:00,stephen.thome@enron.com,LM6000 Documents,mann-k,all_documents,maildir/mann-k/all_documents/3936.
+2001-03-07T10:36:00+00:00,kay.mann@enron.com,LM6000 Documents,mann-k,all_documents,maildir/mann-k/all_documents/3938.
+2001-03-07T10:39:00+00:00,stephen.thome@enron.com,LM6000 Documents,mann-k,all_documents,maildir/mann-k/all_documents/3939.
+2001-03-07T16:37:00+00:00,kay.mann@enron.com,LM6000 Documents,mann-k,all_documents,maildir/mann-k/all_documents/3964.
+2001-03-08T17:21:00+00:00,jubran.whalan@enron.com,ISO DISCRETIONARY LOAD CURTAILMENT PROGRAM,dasovich-j,all_documents,maildir/dasovich-j/all_documents/9787.
+2001-03-08T20:31:00+00:00,tommy.yanowski@enron.com,FW: AEP,kitchen-l,_americas/hpl,maildir/kitchen-l/_americas/hpl/31.
+2001-03-08T23:00:00+00:00,pmadpr@worldnet.att.net,PowerMarketers.com Daily Power Report for 9 March 2001,symes-k,all_documents,maildir/symes-k/all_documents/2370.
+2001-03-12T10:05:00+00:00,jeff.dasovich@enron.com,ISO DISCRETIONARY LOAD CURTAILMENT PROGRAM,dasovich-j,all_documents,maildir/dasovich-j/all_documents/9816.
+2001-03-12T10:08:00+00:00,jeff.dasovich@enron.com,ISO DISCRETIONARY LOAD CURTAILMENT PROGRAM,dasovich-j,all_documents,maildir/dasovich-j/all_documents/9817.
+2001-03-19T11:14:00+00:00,louise.kitchen@enron.com,RE: GTV II,storey-g,all_documents,maildir/storey-g/all_documents/42.
+2001-03-19T12:36:00+00:00,zhiyong.wei@enron.com,UAT and production roll-out timeline estimate for GTV II,storey-g,all_documents,maildir/storey-g/all_documents/43.
+2001-03-19T15:13:00+00:00,nelson.neale@enron.com,Softs in London,kaminski-v,all_documents,maildir/kaminski-v/all_documents/1053.
+2001-03-19T16:07:00+00:00,louise.kitchen@enron.com,RE: GTV II,storey-g,all_documents,maildir/storey-g/all_documents/45.
+2001-03-19T16:16:00+00:00,zhiyong.wei@enron.com,RE: GTV II,storey-g,all_documents,maildir/storey-g/all_documents/46.
+2001-03-19T17:21:00+00:00,louise.kitchen@enron.com,RE: GTV II,storey-g,all_documents,maildir/storey-g/all_documents/47.
+2001-03-19T22:14:00+00:00,louise.kitchen@enron.com,RE: GTV II,storey-g,it,maildir/storey-g/it/30.
+2001-03-19T23:36:00+00:00,zhiyong.wei@enron.com,UAT and production roll-out timeline estimate for GTV II,storey-g,it,maildir/storey-g/it/50.
+2001-03-20T03:01:00+00:00,geoff.storey@enron.com,RE: GTV II,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/144.
+2001-03-20T03:07:00+00:00,louise.kitchen@enron.com,RE: GTV II,storey-g,it,maildir/storey-g/it/29.
+2001-03-20T03:16:00+00:00,zhiyong.wei@enron.com,RE: GTV II,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/143.
+2001-03-20T04:21:00+00:00,louise.kitchen@enron.com,RE: GTV II,storey-g,it,maildir/storey-g/it/27.
+2001-03-20T14:30:00+00:00,abb@eslawfirm.com,RE: IEP FERC/ISO: Draft IEP FERC Cmts on Staff Report,dasovich-j,all_documents,maildir/dasovich-j/all_documents/10181.
+2001-03-20T19:22:00+00:00,gregorylang@paulhastings.com,Enron/Delta Turbine Transaction/ Comments to Letter Agreement,mann-k,all_documents,maildir/mann-k/all_documents/4217.
+2001-03-20T20:21:00+00:00,don.miller@enron.com,Cinergy Closing,kitchen-l,_americas/asset_marketing,maildir/kitchen-l/_americas/asset_marketing/221.
+2001-03-21T11:06:00+00:00,smarra@isda.org,ISDA PRESS REPORT,haedicke-m,all_documents,maildir/haedicke-m/all_documents/4755.
+2001-03-26T14:20:00+00:00,stephanie.miller@enron.com,EXECUTED Hunt Precedent Agreement,nemec-g,all_documents,maildir/nemec-g/all_documents/5532.
+2001-03-26T17:02:00+00:00,francis.lim@enron.com,GTV Project,storey-g,all_documents,maildir/storey-g/all_documents/54.
+2001-03-27T04:02:00+00:00,francis.lim@enron.com,GTV Project,storey-g,it,maildir/storey-g/it/42.
+2001-03-27T09:23:00+00:00,louise.kitchen@enron.com,GTVII,storey-g,all_documents,maildir/storey-g/all_documents/55.
+2001-03-27T15:55:00+00:00,zhiyong.wei@enron.com,GTV II weekly status update,storey-g,all_documents,maildir/storey-g/all_documents/60.
+2001-03-27T20:23:00+00:00,louise.kitchen@enron.com,GTVII,storey-g,it,maildir/storey-g/it/26.
+2001-03-28T02:55:00+00:00,zhiyong.wei@enron.com,GTV II weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/140.
+2001-03-28T11:06:00+00:00,jeff.dasovich@enron.com,Initiative Campaign Strategy Outline,dasovich-j,all_documents,maildir/dasovich-j/all_documents/10462.
+2001-03-29T07:07:00+00:00,kathryn.corbally@enron.com,Re: Initiative Campaign Strategy Outline,dasovich-j,all_documents,maildir/dasovich-j/all_documents/10477.
+2001-03-30T16:31:04+00:00,jeffery.fawcett@enron.com,Big Sandy Project,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/602.
+2001-03-30T18:43:00+00:00,jeff.dasovich@enron.com,Senate Investigation Action Items,dasovich-j,all_documents,maildir/dasovich-j/all_documents/10528.
+2001-04-01T19:09:00+00:00,drew.fossum@enron.com,Re: Big Sandy Project,fossum-d,all_documents,maildir/fossum-d/all_documents/1703.
+2001-04-02T05:09:00+00:00,drew.fossum@enron.com,Re: Big Sandy Project,fossum-d,_sent_mail,maildir/fossum-d/_sent_mail/1290.
+2001-04-02T16:49:00+00:00,zhiyong.wei@enron.com,GTV II weekly status update,storey-g,all_documents,maildir/storey-g/all_documents/63.
+2001-04-03T02:49:00+00:00,zhiyong.wei@enron.com,GTV II weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/139.
+2001-04-04T09:34:00+00:00,reagan.rorschach@enron.com,Information Transfer,mann-k,all_documents,maildir/mann-k/all_documents/4481.
+2001-04-04T10:41:00+00:00,reagan.rorschach@enron.com,FW: Information Transfer,mann-k,all_documents,maildir/mann-k/all_documents/4482.
+2001-04-04T13:38:00+00:00,sally.beck@enron.com,Re: Forecast for 2001,beck-s,all_documents,maildir/beck-s/all_documents/2932.
+2001-04-04T23:38:00+00:00,sally.beck@enron.com,Re: Forecast for 2001,beck-s,sent_items,maildir/beck-s/sent_items/143.
+2001-04-05T13:39:00+00:00,stephen.thome@enron.com,"Re: FW: FW: Revised AIP to reflect changes in deal schedules, Units 25-28",mann-k,all_documents,maildir/mann-k/all_documents/4516.
+2001-04-09T21:38:00+00:00,chris.stokley@enron.com,sc audit package,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/238.
+2001-04-10T02:28:00+00:00,barry.tycholiz@enron.com,Fundamentals Package - West Gas Team,tycholiz-b,_sent_mail,maildir/tycholiz-b/_sent_mail/92.
+2001-04-10T02:28:00+00:00,barry.tycholiz@enron.com,Fundamentals Package - West Gas Team,ward-k,west_gas_origination,maildir/ward-k/west_gas_origination/1.
+2001-04-10T02:35:00+00:00,zhiyong.wei@enron.com,GTV II weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/132.
+2001-04-10T15:55:00+00:00,jeremy.wong@enron.com,Option Questions,griffith-j,skew,maildir/griffith-j/skew/28.
+2001-04-10T20:03:00+00:00,chris.stokley@enron.com,Re: ISO Audit,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/240.
+2001-04-11T01:55:00+00:00,jeremy.wong@enron.com,Option Questions,mclaughlin-e,eol___tagg,maildir/mclaughlin-e/eol___tagg/86.
+2001-04-14T00:17:00+00:00,ozzie.pagan@enron.com,RE: Hot List 04-12-01,kitchen-l,_americas/east_power,maildir/kitchen-l/_americas/east_power/217.
+2001-04-16T12:54:00+00:00,thane.twiggs@enron.com,PUCT Protocols Order,shapiro-r,all_documents,maildir/shapiro-r/all_documents/335.
+2001-04-16T14:46:00+00:00,lisa.jacobson@enron.com,WH Climate Change Task Force,kean-s,all_documents,maildir/kean-s/all_documents/5181.
+2001-04-17T04:30:00+00:00,zhiyong.wei@enron.com,GTV weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/131.
+2001-04-17T12:00:00+00:00,issuealert@scientech.com,Nevada Governor Warns of Possible Bankruptcy for Sierra Pacific,haedicke-m,all_documents,maildir/haedicke-m/all_documents/4943.
+2001-04-17T21:46:00+00:00,louise.kitchen@enron.com,Re: GTV weekly status update,storey-g,it,maildir/storey-g/it/17.
+2001-04-17T23:50:00+00:00,louise.kitchen@enron.com,Re: GTV weekly status update,storey-g,it,maildir/storey-g/it/16.
+2001-04-18T01:00:00+00:00,stephen.stock@enron.com,RE: GTV weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/130.
+2001-04-18T18:04:00+00:00,owner-nyiso_tech_exchange@lists.thebiz.net,Summer 2001 Reconfiguration Auctions of TCCs Time Line,campbell-l,all_documents,maildir/campbell-l/all_documents/1435.
+2001-04-19T23:21:30+00:00,james.derrick@enron.com,RE: Jurisprudence Program Timeline,derrick-j,sent_items,maildir/derrick-j/sent_items/37.
+2001-04-20T01:47:00+00:00,stephen.stock@enron.com,RE: GTV weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/126.
+2001-04-20T05:08:00+00:00,stephen.stock@enron.com,RE: GTV weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/124.
+2001-04-20T07:30:00+00:00,donna.johnson@enron.com,Settlement Statement File for 10/6/00,stokley-c,chris_stokley/volume_mang_,maildir/stokley-c/chris_stokley/volume_mang_/178.
+2001-04-20T13:14:00+00:00,sally.beck@enron.com,Follow Up,beck-s,all_documents,maildir/beck-s/all_documents/2817.
+2001-04-20T13:16:00+00:00,steve.hall@enron.com,California sends trial balloon on bond delay,sager-e,all_documents,maildir/sager-e/all_documents/3162.
+2001-04-20T23:14:00+00:00,sally.beck@enron.com,Follow Up,beck-s,sent_items,maildir/beck-s/sent_items/82.
+2001-04-21T05:26:00+00:00,zhiyong.wei@enron.com,GTV II Phase II Inception Document,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/123.
+2001-04-21T06:27:00+00:00,zhiyong.wei@enron.com,RE: GTV weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/122.
+2001-04-23T07:34:00+00:00,jeffrey.gossett@enron.com,GTV II Phase II Inception Document,beck-s,all_documents,maildir/beck-s/all_documents/2813.
+2001-04-23T08:15:00+00:00,greg.piper@enron.com,RE: Follow Up,beck-s,all_documents,maildir/beck-s/all_documents/2811.
+2001-04-23T13:53:00+00:00,sally.beck@enron.com,RE: Update on Confirm Logic,beck-s,all_documents,maildir/beck-s/all_documents/2800.
+2001-04-23T14:23:00+00:00,greg.piper@enron.com,RE: Update on Confirm Logic,beck-s,all_documents,maildir/beck-s/all_documents/2798.
+2001-04-23T17:34:00+00:00,jeffrey.gossett@enron.com,GTV II Phase II Inception Document,beck-s,inbox,maildir/beck-s/inbox/267.
+2001-04-23T17:40:00+00:00,mechelle.atwood@enron.com,Audit Communication Timeline,beck-s,all_documents,maildir/beck-s/all_documents/2788.
+2001-04-23T20:03:00+00:00,dave.nommensen@enron.com,RE: GTV II Phase II Inception Document,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/121.
+2001-04-23T21:25:57+00:00,dave.nommensen@enron.com,GTV weekly status update,storey-g,it,maildir/storey-g/it/64.
+2001-04-23T23:53:00+00:00,sally.beck@enron.com,RE: Update on Confirm Logic,beck-s,sent_items,maildir/beck-s/sent_items/78.
+2001-04-24T02:25:00+00:00,dave.nommensen@enron.com,GTV weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/120.
+2001-04-24T11:56:00+00:00,jmunoz@mcnallytemple.com,LT Contracts: A History of Inaction by the CPUC,dasovich-j,all_documents,maildir/dasovich-j/all_documents/11482.
+2001-04-24T17:24:00+00:00,david.parquet@enron.com,LT Contracts: A History of Inaction by the CPUC,dasovich-j,all_documents,maildir/dasovich-j/all_documents/11520.
+2001-04-24T21:16:00+00:00,karen.denne@enron.com,Re: LT Contracts: A History of Inaction by the CPUC,dasovich-j,all_documents,maildir/dasovich-j/all_documents/11526.
+2001-04-25T06:42:00+00:00,chris.stokley@enron.com,Re: Willamette,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/286.
+2001-04-25T08:25:00+00:00,paul.kaufman@enron.com,Re: LT Contracts: A History of Inaction by the CPUC,dasovich-j,all_documents,maildir/dasovich-j/all_documents/11543.
+2001-04-25T10:16:00+00:00,joseph.alamo@enron.com,Re: Energy Issues,dasovich-j,all_documents,maildir/dasovich-j/all_documents/11551.
+2001-04-25T10:18:00+00:00,ray.alvarez@enron.com,"Andersen releases reptort on CA crisis, lessons for regulation and market",dasovich-j,all_documents,maildir/dasovich-j/all_documents/11540.
+2001-04-25T11:51:00+00:00,aleck.dadson@enron.com,Ontario Market Opening,shapiro-r,canada,maildir/shapiro-r/canada/12.
+2001-04-26T16:17:00+00:00,jennifer.thome@enron.com,Solutions Document,dasovich-j,all_documents,maildir/dasovich-j/all_documents/11682.
+2001-05-01T18:25:00+00:00,dave.nommensen@enron.com,GTV weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/112.
+2001-05-01T18:48:18+00:00,jeffery.fawcett@enron.com,Big Sandy Project pressure information,hyatt-k,projects,maildir/hyatt-k/projects/28.
+2001-05-01T22:42:27+00:00,chris.stokley@enron.com,RE: ISO Audit,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/224.
+2001-05-02T14:28:42+00:00,linda.o.norman@us.andersen.com,RE: ISO Audit,stokley-c,chris_stokley/projects/sqmd,maildir/stokley-c/chris_stokley/projects/sqmd/4.
+2001-05-02T14:55:09+00:00,chris.stokley@enron.com,RE: ISO Audit,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/223.
+2001-05-03T15:50:00+00:00,richard.costigan@asm.ca.gov,California Energy Crisis Timeline,dasovich-j,all_documents,maildir/dasovich-j/all_documents/12023.
+2001-05-03T15:51:00+00:00,richard.costigan@asm.ca.gov,FW: California Energy Crisis Timeline,kean-s,all_documents,maildir/kean-s/all_documents/5031.
+2001-05-03T22:08:55+00:00,ncustrelations@netbank.com,Your Account Transition to NetBank,williams-j,deleted_items,maildir/williams-j/deleted_items/2.
+2001-05-04T16:27:00+00:00,jeff.dasovich@enron.com,California Energy Crisis Timeline,dasovich-j,all_documents,maildir/dasovich-j/all_documents/12057.
+2001-05-05T04:15:00+00:00,nytdirect@nytimes.com,Today's Headlines from NYTimes.com,grigsby-m,all_documents,maildir/grigsby-m/all_documents/165.
+2001-05-07T04:13:00+00:00,nytdirect@nytimes.com,Today's Headlines from NYTimes.com,grigsby-m,all_documents,maildir/grigsby-m/all_documents/154.
+2001-05-08T10:37:00+00:00,stanley.horton@enron.com,Re: Retirement,horton-s,all_documents,maildir/horton-s/all_documents/667.
+2001-05-08T10:41:00+00:00,miyung.buster@enron.com,Energy Issues,dasovich-j,all_documents,maildir/dasovich-j/all_documents/12156.
+2001-05-08T19:31:30+00:00,matt.smith@enron.com,Storage Balances,smith-m,sent_items,maildir/smith-m/sent_items/50.
+2001-05-08T19:54:00+00:00,david.portz@enron.com,QSE Agreement with New Power,sager-e,all_documents,maildir/sager-e/all_documents/661.
+2001-05-08T20:37:00+00:00,stanley.horton@enron.com,Re: Retirement,horton-s,deleted_items,maildir/horton-s/deleted_items/23.
+2001-05-08T21:24:00+00:00,dave.nommensen@enron.com,GTV weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/110.
+2001-05-09T09:33:00+00:00,michelle.parks@enron.com,RE: QSE Agreement with New Power,sager-e,all_documents,maildir/sager-e/all_documents/666.
+2001-05-09T09:39:00+00:00,david.portz@enron.com,RE: QSE Agreement with New Power,sager-e,all_documents,maildir/sager-e/all_documents/667.
+2001-05-09T09:48:00+00:00,michelle.parks@enron.com,Settlement Calendar - Electronic Copy,sager-e,all_documents,maildir/sager-e/all_documents/668.
+2001-05-09T18:57:58+00:00,mechelle.atwood@enron.com,FW: Power Trading Audit Notification,beck-s,inbox,maildir/beck-s/inbox/313.
+2001-05-09T22:06:23+00:00,ncustrelations@netbank.com,Your Transition To NetBank,williams-j,inbox,maildir/williams-j/inbox/82.
+2001-05-10T01:19:19+00:00,chris.stokley@enron.com,RE: ISO Audit Plan,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/185.
+2001-05-11T07:51:00+00:00,james.steffes@enron.com,EES - City of Chicago Deal,shapiro-r,all_documents,maildir/shapiro-r/all_documents/546.
+2001-05-11T09:25:00+00:00,richard.costigan@asm.ca.gov,"Energy Briefing paper for Friday, May 10th and Updated Energy Tim eline",dasovich-j,all_documents,maildir/dasovich-j/all_documents/12345.
+2001-05-13T04:14:00+00:00,nytdirect@nytimes.com,Today's Headlines from NYTimes.com,grigsby-m,all_documents,maildir/grigsby-m/all_documents/32.
+2001-05-14T04:13:00+00:00,nytdirect@nytimes.com,Today's Headlines from NYTimes.com,grigsby-m,all_documents,maildir/grigsby-m/all_documents/20.
+2001-05-14T14:38:00+00:00,grichar@smud.org,EEI Cover Sheet,stclair-c,all_documents,maildir/stclair-c/all_documents/2329.
+2001-05-14T20:49:15+00:00,sally.beck@enron.com,FW: Audit Communication Timeline,beck-s,sent_items,maildir/beck-s/sent_items/227.
+2001-05-15T11:04:00+00:00,grichar@smud.org,FW: EEI Cover Sheet,stclair-c,all_documents,maildir/stclair-c/all_documents/2334.
+2001-05-15T14:43:00+00:00,tracy.ngo@enron.com,RE: EEI Cover Sheet,stclair-c,all_documents,maildir/stclair-c/all_documents/2335.
+2001-05-16T01:31:00+00:00,zhiyong.wei@enron.com,GTV weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/109.
+2001-05-16T13:36:00+00:00,thane.twiggs@enron.com,ERCOT Board Meeting,shapiro-r,all_documents,maildir/shapiro-r/all_documents/613.
+2001-05-18T10:42:00+00:00,richard.costigan@asm.ca.gov,"Energy Time line and briefing paper for Friday, May 18th",dasovich-j,all_documents,maildir/dasovich-j/all_documents/12732.
+2001-05-21T19:41:00+00:00,kevin.presto@enron.com,Re: Employment agreement-immediate action required,presto-k,sent_items,maildir/presto-k/sent_items/711.
+2001-05-22T10:01:00+00:00,jmunoz@mcnallytemple.com,IEP News 5/22,dasovich-j,all_documents,maildir/dasovich-j/all_documents/12871.
+2001-05-22T14:53:00+00:00,kay.mann@enron.com,Re: Northwestern,mann-k,all_documents,maildir/mann-k/all_documents/5894.
+2001-05-22T16:46:00+00:00,bounce-ejournal-255481@lists.michbar.org,State Bar of Michigan e-Journal - 5/23/01,haedicke-m,all_documents,maildir/haedicke-m/all_documents/5296.
+2001-05-23T06:27:00+00:00,zhiyong.wei@enron.com,GTV weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/108.
+2001-05-23T16:09:48+00:00,mrha@enron.com,RE: Formosa P&L,lavorato-j,deleted_items,maildir/lavorato-j/deleted_items/10.
+2001-05-23T19:38:55+00:00,earnest@enron.com,RE: Formosa P&L,lavorato-j,deleted_items,maildir/lavorato-j/deleted_items/12.
+2001-05-25T02:57:00+00:00,thane.twiggs@enron.com,RE: ERCOT Board Meeting,shapiro-r,all_documents,maildir/shapiro-r/all_documents/750.
+2001-05-25T12:46:00+00:00,richard.costigan@asm.ca.gov,current energy crisis timeline,dasovich-j,all_documents,maildir/dasovich-j/all_documents/13091.
+2001-05-29T08:09:00+00:00,venturewire@venturewire.com,"VentureWire, Tuesday, May 29, 2001",dasovich-j,all_documents,maildir/dasovich-j/all_documents/13109.
+2001-05-29T11:24:00+00:00,jeff.dasovich@enron.com,current energy crisis timeline,dasovich-j,all_documents,maildir/dasovich-j/all_documents/13127.
+2001-05-29T17:44:00+00:00,mike.curry@enron.com,FW: Frontera - ISDA Agreement,shackleton-s,all_documents,maildir/shackleton-s/all_documents/11282.
+2001-05-29T18:18:00+00:00,sara.shackleton@enron.com,FW: Frontera - ISDA Agreement,shackleton-s,all_documents,maildir/shackleton-s/all_documents/11283.
+2001-05-29T18:41:34+00:00,eberle13@hotmail.com,Fwd: RSC Update on the Tax-Cut Conference Report--5/29/01,weldon-c,deleted_items,maildir/weldon-c/deleted_items/170.
+2001-05-29T21:24:00+00:00,jeff.dasovich@enron.com,current energy crisis timeline,sanders-r,iso__pricecaps,maildir/sanders-r/iso__pricecaps/462.
+2001-05-30T08:26:00+00:00,frank.sayre@enron.com,Re: FW: Frontera - ISDA Agreement,shackleton-s,all_documents,maildir/shackleton-s/all_documents/11287.
+2001-05-30T10:09:00+00:00,rusty.belflower@enron.com,Re: Timeline for Permitting Napoleonville Storage No,nemec-g,all_documents,maildir/nemec-g/all_documents/6356.
+2001-05-30T20:09:00+00:00,rusty.belflower@enron.com,Re: Timeline for Permitting Napoleonville Storage No,nemec-g,inbox,maildir/nemec-g/inbox/720.
+2001-05-30T22:09:00+00:00,zhiyong.wei@enron.com,GTV weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/107.
+2001-05-31T17:39:00+00:00,paul.kaufman@enron.com,Meeting in Wyoming,kean-s,all_documents,maildir/kean-s/all_documents/4706.
+2001-05-31T18:16:00+00:00,chris.stokley@enron.com,SC AUDIT PACKAGE FOR 2001,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/157.
+2001-05-31T18:51:07+00:00,bob.shults@enron.com,RE: Truequote Testing and Live Date,zipper-a,deleted_items,maildir/zipper-a/deleted_items/239.
+2001-06-01T01:49:17+00:00,wade.stubblefield@enron.com,2001 Andersen Audits,beck-s,deleted_items,maildir/beck-s/deleted_items/142.
+2001-06-04T14:18:59+00:00,sally.beck@enron.com,FW: 2001 Andersen Audits,beck-s,sent_items,maildir/beck-s/sent_items/255.
+2001-06-04T14:19:32+00:00,sally.beck@enron.com,FW: 2001 Andersen Audits,beck-s,sent_items,maildir/beck-s/sent_items/256.
+2001-06-04T14:37:32+00:00,jared.kaiser@enron.com,Orlando,neal-s,inbox,maildir/neal-s/inbox/157.
+2001-06-05T16:16:38+00:00,charles.weldon@enron.com,FW: RSC Update on the Tax-Cut Conference Report--5/29/01,weldon-c,sent_items,maildir/weldon-c/sent_items/157.
+2001-06-12T01:52:25+00:00,bharsh@puget.com,FW: Possible new E-tag time table,williams-w3,operations_committee_isas,maildir/williams-w3/operations_committee_isas/15.
+2001-06-12T20:09:33+00:00,mons.ellingson@pinnaclewest.com,FW: Possible new E-tag time table,williams-w3,bill_williams_iii,maildir/williams-w3/bill_williams_iii/964.
+2001-06-12T23:14:29+00:00,smholden@bpa.gov,FW: Possible new E-tag time table,williams-w3,operations_committee_isas,maildir/williams-w3/operations_committee_isas/14.
+2001-06-12T23:33:30+00:00,smholden@bpa.gov,RE: A3A1 Ad Hoc Review Team,williams-w3,operations_committee_isas,maildir/williams-w3/operations_committee_isas/13.
+2001-06-13T03:56:27+00:00,bharsh@puget.com,RE: A3A1 Ad Hoc Review Team,williams-w3,operations_committee_isas,maildir/williams-w3/operations_committee_isas/12.
+2001-06-13T07:08:28+00:00,dempsey@wapa.gov,RE: A3A1 Ad Hoc Review Team,williams-w3,operations_committee_isas,maildir/williams-w3/operations_committee_isas/11.
+2001-06-13T12:45:41+00:00,mons.ellingson@pinnaclewest.com,RE: A3A1 Ad Hoc Review Team,williams-w3,bill_williams_iii,maildir/williams-w3/bill_williams_iii/955.
+2001-06-14T18:00:55+00:00,m..presto@enron.com,RE: FW: Relocation question /File 809734 / Keith Comeaux,presto-k,sent_items,maildir/presto-k/sent_items/967.
+2001-06-14T20:42:45+00:00,eric.boyt@enron.com,FW: KCS 1 into KSTAR Vehicle: Swaps,weldon-c,kcs,maildir/weldon-c/kcs/23.
+2001-06-14T23:04:08+00:00,eric.boyt@enron.com,FW: KCS 1 into KSTAR Vehicle: Swaps,weldon-c,kcs,maildir/weldon-c/kcs/22.
+2001-06-14T23:05:54+00:00,eric.boyt@enron.com,FW: KCS 1 into KSTAR Vehicle - NAME CHANGE,weldon-c,kcs,maildir/weldon-c/kcs/21.
+2001-06-14T23:06:53+00:00,eric.boyt@enron.com,FW: KCS 1 into KSTAR Vehicle - NAME CHANGE,weldon-c,kcs,maildir/weldon-c/kcs/20.
+2001-06-15T15:22:00+00:00,steven.kean@enron.com,,kean-s,all_documents,maildir/kean-s/all_documents/8957.
+2001-06-18T14:58:00+00:00,tmcmorrow@manatt.com,SEMPRA ENERGY DEAL ANNOUNCED.... FINALLY!,dasovich-j,all_documents,maildir/dasovich-j/all_documents/27907.
+2001-06-18T15:41:15+00:00,eric.boyt@enron.com,RE: Austin Gas Curve,weldon-c,austin_energy,maildir/weldon-c/austin_energy/2.
+2001-06-18T17:18:00+00:00,jeff.dasovich@enron.com,SEMPRA ENERGY DEAL ANNOUNCED.... FINALLY!,dasovich-j,all_documents,maildir/dasovich-j/all_documents/27912.
+2001-06-19T04:59:00+00:00,zhiyong.wei@enron.com,Weekly status update for GTV,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/101.
+2001-06-19T09:46:00+00:00,leslie.lawner@enron.com,Re: SEMPRA ENERGY DEAL ANNOUNCED.... FINALLY!,dasovich-j,all_documents,maildir/dasovich-j/all_documents/27929.
+2001-06-21T22:23:39+00:00,crcommunications@caiso.com,CAISO Communication: Second Notice - FERC Fee implementation,stokley-c,chris_stokley/iso/mrkt_info,maildir/stokley-c/chris_stokley/iso/mrkt_info/67.
+2001-06-22T21:57:50+00:00,crcommunications@caiso.com,CAISO Communication: Second Notice - FERC Fee implementation,stokley-c,chris_stokley/iso/mrkt_info,maildir/stokley-c/chris_stokley/iso/mrkt_info/65.
+2001-06-23T10:06:00+00:00,jeff.dasovich@enron.com,Updated Energy Timeline,dasovich-j,all_documents,maildir/dasovich-j/all_documents/28076.
+2001-06-23T20:06:00+00:00,jeff.dasovich@enron.com,Updated Energy Timeline,steffes-j,california_issues,maildir/steffes-j/california_issues/113.
+2001-06-25T12:09:00+00:00,lisa.yoho@enron.com,Section 201 Update,shapiro-r,all_documents,maildir/shapiro-r/all_documents/1628.
+2001-06-25T22:09:00+00:00,lisa.yoho@enron.com,Section 201 Update,shapiro-r,steel,maildir/shapiro-r/steel/46.
+2001-06-26T01:43:09+00:00,bharsh@puget.com,RE: Meeting,williams-w3,operations_committee_isas,maildir/williams-w3/operations_committee_isas/3.
+2001-06-26T20:34:56+00:00,crcommunications@caiso.com,CAISO Communication: Third Notice - FERC Fee implementation - C ORRECTION TO ABA NUMBER!!!!!,stokley-c,chris_stokley/iso/mrkt_info,maildir/stokley-c/chris_stokley/iso/mrkt_info/62.
+2001-06-26T23:34:17+00:00,crcommunications@caiso.com,CAISO Notification - MDAS-Online Changes,stokley-c,chris_stokley/iso/mrkt_info,maildir/stokley-c/chris_stokley/iso/mrkt_info/61.
+2001-06-27T15:10:00+00:00,lara.leibman@enron.com,regulatory timeline,shapiro-r,all_documents,maildir/shapiro-r/all_documents/1657.
+2001-06-27T16:29:51+00:00,jim.reyes@enron.com,FW: FW: CAISO Notification - MDAS-Online Changes,stokley-c,chris_stokley/volume_mang_,maildir/stokley-c/chris_stokley/volume_mang_/190.
+2001-06-27T16:43:28+00:00,p..o'neil@enron.com,RE: FW: CAISO Notification - MDAS-Online Changes,stokley-c,chris_stokley/murray,maildir/stokley-c/chris_stokley/murray/59.
+2001-06-28T23:36:55+00:00,f..herod@enron.com,RE: Request for Infomration,stokley-c,chris_stokley/projects/ees_/info,maildir/stokley-c/chris_stokley/projects/ees_/info/4.
+2001-06-29T21:24:53+00:00,john.buchanan@enron.com,Waiver Log,blair-l,personnel___prc_2001_year_end,maildir/blair-l/personnel___prc_2001_year_end/4.
+2001-07-01T22:05:00+00:00,susan.landwehr@enron.com,WGA conf call tomorrow,shapiro-r,all_documents,maildir/shapiro-r/all_documents/1675.
+2001-07-02T08:05:00+00:00,susan.landwehr@enron.com,WGA conf call tomorrow,shapiro-r,west,maildir/shapiro-r/west/19.
+2001-07-02T19:43:47+00:00,lillian.villarreal@enron.com,Enron Kids Meeting,hyatt-k,enron_kids,maildir/hyatt-k/enron_kids/7.
+2001-07-02T23:49:19+00:00,bharsh@puget.com,draft e-mail for ad hoc team's recommendations,williams-w3,bill_williams_iii,maildir/williams-w3/bill_williams_iii/786.
+2001-07-03T04:49:00+00:00,zhiyong.wei@enron.com,GTV Weekly Status Update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/97.
+2001-07-03T14:51:28+00:00,smholden@bpa.gov,RE: draft e-mail for ad hoc team's recommendations,williams-w3,bill_williams_iii,maildir/williams-w3/bill_williams_iii/784.
+2001-07-03T23:19:19+00:00,bharsh@puget.com,Ad Hoc Timeline Review Team,williams-w3,bill_williams_iii,maildir/williams-w3/bill_williams_iii/767.
+2001-07-04T14:27:00+00:00,richard.costigan@asm.ca.gov,updated energy timeline,dasovich-j,all_documents,maildir/dasovich-j/all_documents/28284.
+2001-07-10T20:40:56+00:00,kourtney.nelson@enron.com,Creating Customer Finals,williams-w3,bill_williams_iii,maildir/williams-w3/bill_williams_iii/706.
+2001-07-10T23:45:13+00:00,sean.crandall@enron.com,RE: Request for clarificatiobn of FERC order,crandell-s,sent_items,maildir/crandell-s/sent_items/111.
+2001-07-11T00:39:06+00:00,zhiyong.wei@enron.com,GTV project status weekly update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/91.
+2001-07-11T16:58:13+00:00,john.zufferli@enron.com,FW: Automated Dispatch and Messaging System (ADaMS) Implementation De lay,zufferli-j,sent_items,maildir/zufferli-j/sent_items/301.
+2001-07-11T19:08:18+00:00,bill.williams@enron.com,FW: Creating Customer Finals,williams-w3,sent_items,maildir/williams-w3/sent_items/413.
+2001-07-12T08:56:00+00:00,sue.nord@enron.com,CLEC Licensing and Interconnection Agreement Budget and Timeline,shapiro-r,all_documents,maildir/shapiro-r/all_documents/1803.
+2001-07-12T13:30:05+00:00,mark.greenberg@enron.com,RE: Use of EOL Prices,taylor-m,archive/2001_07,maildir/taylor-m/archive/2001_07/11.
+2001-07-12T17:10:49+00:00,steve.nat@enron.com,Competitive Markets Planning Meeting,white-s,meetings,maildir/white-s/meetings/76.
+2001-07-12T19:47:43+00:00,mark.hackney@aps.com,July Agenda and Documents,scholtes-d,stf,maildir/scholtes-d/stf/14.
+2001-07-14T02:37:51+00:00,bharsh@puget.com,RE: July Agenda and Documents,scholtes-d,stf,maildir/scholtes-d/stf/13.
+2001-07-16T13:43:59+00:00,steve.nat@enron.com,Updated: Competitive Markets Planning Meeting,white-s,calendar,maildir/white-s/calendar/96.
+2001-07-16T23:45:34+00:00,virginia.thompson@enron.com,FW: pma's,williams-w3,bill_williams_iii,maildir/williams-w3/bill_williams_iii/641.
+2001-07-17T12:10:00+00:00,cameron@perfect.com,FW: Enron/EnronOnline,dasovich-j,all_documents,maildir/dasovich-j/all_documents/28841.
+2001-07-17T23:18:08+00:00,lynn.blair@enron.com,RE: Old ET&S Timeline,blair-l,sent_items,maildir/blair-l/sent_items/530.
+2001-07-18T16:18:39+00:00,zhiyong.wei@enron.com,GTV project weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/88.
+2001-07-19T22:50:22+00:00,david.owen@enron.com,FW: Bridgeline Application Deficiencies,nemec-g,inbox,maildir/nemec-g/inbox/1051.
+2001-07-20T20:24:45+00:00,aaron@global2000.net,Re: RTO Meeting tidbits,campbell-l,inbox,maildir/campbell-l/inbox/693.
+2001-07-20T20:48:02+00:00,dean.perry@nwpp.org,WMIC RTO Seams TF Report on RTO Scheduling Timelines,scholtes-d,scheduling,maildir/scholtes-d/scheduling/3.
+2001-07-21T14:31:00+00:00,jeff.dasovich@enron.com,updated energy timeline,dasovich-j,all_documents,maildir/dasovich-j/all_documents/28991.
+2001-07-23T19:58:19+00:00,charles.ward@enron.com,El Paso Status on Cornhusker Sale,kitchen-l,_americas/east_power,maildir/kitchen-l/_americas/east_power/134.
+2001-07-23T22:22:57+00:00,chris.stokley@enron.com,RE: CSC UPDATE,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/58.
+2001-07-24T16:34:04+00:00,zhiyong.wei@enron.com,GTV weekly project status report,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/86.
+2001-07-24T20:02:13+00:00,vivian.hart@enron.com,RE: CSC UPDATE,stokley-c,chris_stokley/projects/ees_/metering_and_forcasting,maildir/stokley-c/chris_stokley/projects/ees_/metering_and_forcasting/12.
+2001-07-24T21:02:30+00:00,chris.stokley@enron.com,FW: CSC UPDATE,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/50.
+2001-07-25T14:45:37+00:00,chris.stokley@enron.com,RE: FW: CSC UPDATE,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/42.
+2001-07-25T16:16:18+00:00,chris.stokley@enron.com,RE: FW: CSC UPDATE,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/40.
+2001-07-25T21:49:20+00:00,p..o'neil@enron.com,RE: FW: CSC UPDATE,stokley-c,chris_stokley/murray,maildir/stokley-c/chris_stokley/murray/47.
+2001-07-26T11:10:00+00:00,kristin.walsh@enron.com,California Update 7/26/01,dasovich-j,all_documents,maildir/dasovich-j/all_documents/29133.
+2001-07-26T20:04:32+00:00,l..kennedy@enron.com,RE: Follow up,hyatt-k,personal,maildir/hyatt-k/personal/43.
+2001-07-27T00:25:22+00:00,crcommunications@caiso.com,"CAISO Notification: Revised DRAFT ISO Charge Matrix and Statement File Specification (V13.2) - FERC Order Implementation - to be effective trade date June 21, 2001",williams-w3,bill_williams_iii,maildir/williams-w3/bill_williams_iii/528.
+2001-07-27T00:42:43+00:00,emmanuel.mangin@enron.com,MediaCast - Deactivation Status Meeting,mcconnell-m,calendar,maildir/mcconnell-m/calendar/20.
+2001-07-27T11:22:43+00:00,robert.johnston@enron.com,FW: California Update 7/26/01,whalley-g,markets,maildir/whalley-g/markets/5.
+2001-07-30T16:10:51+00:00,jlgreene@energyadvocates.com,SRP SETTLEMENT PROPOSAL - PRIVILEGED AND CONFIDENTIAL FOR SETTLEM ENT DISCUSSIONS ONLY,tholt-j,janie,maildir/tholt-j/janie/123.
+2001-07-30T18:22:10+00:00,stephanie.miller@enron.com,FW: SRP SETTLEMENT PROPOSAL - PRIVILEGED AND CONFIDENTIAL FOR SETTLEM ENT DISCUSSIONS ONLY,tycholiz-b,inbox,maildir/tycholiz-b/inbox/123.
+2001-07-31T15:01:28+00:00,m..tholt@enron.com,FW: SRP SETTLEMENT PROPOSAL - PRIVILEGED AND CONFIDENTIAL FOR SETTLEM ENT DISCUSSIONS ONLY,tycholiz-b,inbox,maildir/tycholiz-b/inbox/126.
+2001-08-01T13:11:28+00:00,chris.stokley@enron.com,CSC UPDATE ON INTERVAL METER DATA PUSH TO FTP SERVER ON T-1,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/4.
+2001-08-01T13:14:44+00:00,chris.stokley@enron.com,FW: CSC UPDATE ON INTERVAL METER DATA PUSH TO FTP SERVER ON T-1,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/3.
+2001-08-01T22:14:39+00:00,steven.krimsky@enron.com,FW: Letter to Kay Mann,mann-k,florida,maildir/mann-k/florida/62.
+2001-08-01T22:28:00+00:00,kay.mann@enron.com,RE: Letter to Kay Mann,mann-k,florida,maildir/mann-k/florida/63.
+2001-08-03T18:11:01+00:00,f..herod@enron.com,FW: CSC UPDATE ON INTERVAL METER DATA PUSH TO FTP SERVER ON T-1,stokley-c,chris_stokley/projects/ees_/metering_and_forcasting,maildir/stokley-c/chris_stokley/projects/ees_/metering_and_forcasting/27.
+2001-08-03T18:16:53+00:00,chris.stokley@enron.com,FW: CSC UPDATE ON INTERVAL METER DATA PUSH TO FTP SERVER ON T-1,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/340.
+2001-08-03T18:19:18+00:00,chris.stokley@enron.com,RE: CSC UPDATE ON INTERVAL METER DATA PUSH TO FTP SERVER ON T-1,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/339.
+2001-08-06T14:10:59+00:00,elizabeth.sager@enron.com,FW: RTO Development and impact to Commercial Transactions,sager-e,sent_items,maildir/sager-e/sent_items/178.
+2001-08-06T14:37:54+00:00,m..presto@enron.com,RE: RTO Development and impact to Commercial Transactions,presto-k,sent_items,maildir/presto-k/sent_items/635.
+2001-08-06T18:29:57+00:00,chris.stokley@enron.com,RE: CSC UPDATE ON INTERVAL METER DATA PUSH TO FTP SERVER ON T-1,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/330.
+2001-08-06T20:51:39+00:00,kenny.ha@enron.com,RE: Request Escalation for MV90 Interval Data Project,stokley-c,chris_stokley/projects/ees_/intr_month_book,maildir/stokley-c/chris_stokley/projects/ees_/intr_month_book/1.
+2001-08-07T15:23:02+00:00,chris.stokley@enron.com,RE: meter data documentation,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/326.
+2001-08-07T22:09:37+00:00,m..schmidt@enron.com,Enron Mentions,dasovich-j,deleted_items,maildir/dasovich-j/deleted_items/337.
+2001-08-08T12:36:15+00:00,chris.stokley@enron.com,FW: MV90 Interval Data Project,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/320.
+2001-08-14T01:19:00+00:00,nicole.schwartz@enron.com,Re: Maryland Market Entry,ring-r,inbox/eesiresponsesrfp,maildir/ring-r/inbox/eesiresponsesrfp/1.
+2001-08-16T19:46:37+00:00,jmckay@eventamerica.com,EventAmerica Intro & Offer,skilling-j,inbox,maildir/skilling-j/inbox/1412.
+2001-08-16T19:56:51+00:00,e..moscoso@enron.com,Updated: Risk Management Training Meeting,white-s,calendar,maildir/white-s/calendar/80.
+2001-08-17T16:54:52+00:00,d..steffes@enron.com,Timeline + Decision Points + Likely Outcomes - REFUND CASES,steffes-j,sent_items,maildir/steffes-j/sent_items/709.
+2001-08-17T20:56:25+00:00,ray.alvarez@enron.com,RE: Timeline + Decision Points + Likely Outcomes - REFUND CASES,steffes-j,california_issues/ca_refunds,maildir/steffes-j/california_issues/ca_refunds/18.
+2001-08-20T17:28:56+00:00,b..sanders@enron.com,RE: Trico Asset update,sanders-r,sent_items,maildir/sanders-r/sent_items/350.
+2001-08-21T21:33:22+00:00,bill.fortney@enron.com,GTV2 files and update on Zhiyong Wei,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/72.
+2001-08-22T11:23:00+00:00,john.shafer@enron.com,Preliminary Environmental Timeline - Sun Devil,campbell-l,all_documents,maildir/campbell-l/all_documents/506.
+2001-08-22T15:21:23+00:00,gloria.ogenyi@enron.com,"Update: Enron Direct Telesales Initiative in NY, NJ and TX",shapiro-r,retail_markets,maildir/shapiro-r/retail_markets/35.
+2001-08-22T16:23:11+00:00,john.shafer@enron.com,Preliminary Environmental Timeline - Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/26.
+2001-08-23T01:02:31+00:00,paul.kaufman@enron.com,Regulatory timeline,shapiro-r,granite__2_,maildir/shapiro-r/granite__2_/12.
+2001-08-23T11:21:04+00:00,rod.hayslett@enron.com,FW: 2002 Budget Timeline,geaccone-t,inbox,maildir/geaccone-t/inbox/56.
+2001-08-23T20:30:45+00:00,awenner@velaw.com,RE: Regulatory timeline,shapiro-r,granite__2_,maildir/shapiro-r/granite__2_/13.
+2001-08-27T17:17:37+00:00,bill.williams@enron.com,Turret for Ryan,williams-w3,sent_items,maildir/williams-w3/sent_items/284.
+2001-08-27T20:09:29+00:00,karl.jackson@enron.com,FW: 2002 Budget Timeline,geaccone-t,inbox,maildir/geaccone-t/inbox/68.
+2001-08-29T19:10:38+00:00,bill.fortney@enron.com,GTV-2 status files,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/70.
+2001-08-30T16:53:50+00:00,d..steffes@enron.com,FW: Timeline + Decision Points + Likely Outcomes - REFUND CASES,steffes-j,sent_items,maildir/steffes-j/sent_items/8.
+2001-08-30T23:11:28+00:00,tana.jones@enron.com,FW: Please review request by auditors,taylor-m,archive/2001_08,maildir/taylor-m/archive/2001_08/55.
+2001-09-04T15:00:16+00:00,wanda.curry@enron.com,Reconciliation Across Risk Applications,buy-r,inbox,maildir/buy-r/inbox/800.
+2001-09-04T22:53:13+00:00,bill.fortney@enron.com,GTV-2 status files,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/65.
+2001-09-05T13:59:06+00:00,david.port@enron.com,RE: Reconciliation Across Risk Applications,buy-r,inbox,maildir/buy-r/inbox/814.
+2001-09-05T14:34:22+00:00,janet.dietrich@enron.com,Status on Global Products,shankman-j,deleted_items,maildir/shankman-j/deleted_items/507.
+2001-09-05T17:55:00+00:00,mark.pickering@enron.com,FW: Reconciliation Across Risk Applications,buy-r,inbox,maildir/buy-r/inbox/816.
+2001-09-06T01:48:01+00:00,sally.beck@enron.com,RE: Reconciliation Across Risk Applications,buy-r,inbox,maildir/buy-r/inbox/820.
+2001-09-06T02:09:19+00:00,sally.beck@enron.com,FW: Reconciliation Across Risk Applications,white-s,cya,maildir/white-s/cya/21.
+2001-09-06T03:00:52+00:00,wanda.curry@enron.com,FW: Reconciliation Across Risk Applications,buy-r,inbox,maildir/buy-r/inbox/821.
+2001-09-06T12:46:13+00:00,m..presto@enron.com,RE: Support of PJM's Proposal to Implement Northeast RTO,presto-k,sent_items,maildir/presto-k/sent_items/313.
+2001-09-06T17:07:00+00:00,john.shafer@enron.com,Preliminary Environmental Timeline for Sun Devil Project,campbell-l,all_documents,maildir/campbell-l/all_documents/519.
+2001-09-06T17:38:30+00:00,amr.ibrahim@enron.com,Gine Project- Briefing book sections DRAFT,dasovich-j,inbox,maildir/dasovich-j/inbox/51.
+2001-09-06T17:43:55+00:00,john.shelk@enron.com,RE: Gine Project- Briefing book sections DRAFT,dasovich-j,inbox,maildir/dasovich-j/inbox/52.
+2001-09-06T22:07:40+00:00,john.shafer@enron.com,Preliminary Environmental Timeline for Sun Devil Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/73.
+2001-09-07T17:18:09+00:00,dennis.vegas@enron.com,RE: Gine Project- Briefing book sections DRAFT,dasovich-j,inbox,maildir/dasovich-j/inbox/64.
+2001-09-10T18:17:14+00:00,sally.beck@enron.com,FW: RiskTrac project -- Project Green Light,buy-r,inbox,maildir/buy-r/inbox/838.
+2001-09-10T20:34:28+00:00,market_relations@nyiso.com,ICAP Manual and Timeline Notice,campbell-l,inbox,maildir/campbell-l/inbox/148.
+2001-09-10T21:10:43+00:00,donna.greif@enron.com,FW: EES -EDI Summary,nemec-g,inbox,maildir/nemec-g/inbox/333.
+2001-09-14T15:01:19+00:00,laura.luce@enron.com,FW: enovate audit,kitchen-l,_americas/gas,maildir/kitchen-l/_americas/gas/65.
+2001-09-14T17:09:53+00:00,d..steffes@enron.com,"RE: disruptive technology, short and simple and confidential",steffes-j,sent_items,maildir/steffes-j/sent_items/125.
+2001-09-16T21:07:00+00:00,john.shafer@enron.com,RE: Red Rock Air Permits Heads up!,campbell-l,all_documents,maildir/campbell-l/all_documents/531.
+2001-09-17T13:50:03+00:00,barry.tycholiz@enron.com,Travel to Mexico City,tycholiz-b,sent_items,maildir/tycholiz-b/sent_items/18.
+2001-09-17T13:55:18+00:00,jaime.williams@enron.com,RE: Travel to Mexico City,tycholiz-b,inbox,maildir/tycholiz-b/inbox/260.
+2001-09-17T15:31:00+00:00,larry.campbell@enron.com,RE: Red Rock Air Permits Heads up!,campbell-l,all_documents,maildir/campbell-l/all_documents/539.
+2001-09-17T19:56:57+00:00,kelly.kimberly@enron.com,Crisis management/crisis communication,kean-s,pr_crisis_management,maildir/kean-s/pr_crisis_management/14.
+2001-09-18T17:01:59+00:00,lisa.jacobson@enron.com,Bush Administration and Climate Change...,taylor-m,inbox/lisa_j,maildir/taylor-m/inbox/lisa_j/11.
+2001-09-18T20:37:46+00:00,tracy.geaccone@enron.com,2002 timeline,geaccone-t,deleted_items,maildir/geaccone-t/deleted_items/55.
+2001-09-18T22:31:21+00:00,zhiyong.wei@enron.com,GTV Weekly Project Status Report,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/55.
+2001-09-21T12:37:07+00:00,alert@venturewire.com,"VentureWire Alert, Friday, September 21, 2001",dasovich-j,inbox,maildir/dasovich-j/inbox/257.
+2001-09-21T20:14:00+00:00,mrslinda@lplpi.com,FW: Houston Texans Uniform Unveiling and Cheerleader Introduction eve nt,lay-k,inbox,maildir/lay-k/inbox/627.
+2001-09-21T20:27:20+00:00,brian.redmond@enron.com,Texas market analysis,farmer-d,logistics,maildir/farmer-d/logistics/56.
+2001-09-26T16:10:39+00:00,zhiyong.wei@enron.com,GTV weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/53.
+2001-09-26T20:35:36+00:00,lynn.blair@enron.com,RE: MOPS Operating Contract,blair-l,sent_items,maildir/blair-l/sent_items/140.
+2001-09-28T21:36:44+00:00,jcharlton@nyiso.com,ICAP Supplier UCAP and LSE UCAP Requirements,rogers-b,inbox,maildir/rogers-b/inbox/104.
+2001-09-28T22:14:31+00:00,phillip.platter@enron.com,FW: FSP Go-Live 10/13/01,platter-p,sent_items,maildir/platter-p/sent_items/45.
+2001-10-01T20:29:41+00:00,wendy.koh@enron.com,Rates & Revenue Project Kickoff - Business Team,lokey-t,inbox,maildir/lokey-t/inbox/197.
+2001-10-02T22:45:00+00:00,jkollaer@houston.org,Action needed! Center for Houston's Future CEO search,lay-k,inbox,maildir/lay-k/inbox/499.
+2001-10-02T23:58:01+00:00,zhiyong.wei@enron.com,GTV weekly project status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/45.
+2001-10-03T00:03:50+00:00,sally.beck@enron.com,RE: Operational Risk Management,kaminski-v,deleted_items,maildir/kaminski-v/deleted_items/2159.
+2001-10-03T01:50:16+00:00,d..steffes@enron.com,FW: EPSA Second Draft Comments on the Southeast Mediation Report,steffes-j,sent_items,maildir/steffes-j/sent_items/883.
+2001-10-03T15:24:32+00:00,brett.wiggs@enron.com,RE: MHI 501f storage team,kitchen-l,_americas/turbines,maildir/kitchen-l/_americas/turbines/18.
+2001-10-03T21:57:04+00:00,carries@tradefairgroup.com,Natural Gas Infrastructure - Follow-up from Meeting,hyatt-k,power_conf,maildir/hyatt-k/power_conf/16.
+2001-10-03T22:23:11+00:00,career.management.center@anderson.ucla.edu,"Career Opportunity: Director Product Management with ChemConnect in San Francisco, CA.",ruscitti-k,deleted_items,maildir/ruscitti-k/deleted_items/64.
+2001-10-04T01:31:26+00:00,krobb@hunton.com,Draft ICAP WG AGENDA FOR OCt. 5,rogers-b,inbox,maildir/rogers-b/inbox/123.
+2001-10-04T22:39:24+00:00,wendykoeb@springisd.org,RE: paper,davis-d,inbox/wells,maildir/davis-d/inbox/wells/10.
+2001-10-05T21:00:09+00:00,stacey.bolton@enron.com,FW: PJM Mtg Recap,ring-r,eesirenewableenergy,maildir/ring-r/eesirenewableenergy/36.
+2001-10-05T21:24:56+00:00,wendy.koh@enron.com,Updated: Rates & Revenue Project Kickoff - Business Team,lokey-t,calendar,maildir/lokey-t/calendar/4.
+2001-10-08T18:40:50+00:00,fran.chang@enron.com,curve mapping issues on deals,salisbury-h,inbox,maildir/salisbury-h/inbox/485.
+2001-10-08T18:54:13+00:00,zhiyun.yang@enron.com,RE: curve mapping issues on deals,salisbury-h,inbox,maildir/salisbury-h/inbox/484.
+2001-10-09T01:38:44+00:00,fran.chang@enron.com,curve mapping issues on deals RESOLVED,salisbury-h,inbox,maildir/salisbury-h/inbox/480.
+2001-10-09T16:46:03+00:00,paul.dawson@enron.com,FW: BU Briefing For Monday's Announcement,shapiro-r,2002_budget,maildir/shapiro-r/2002_budget/26.
+2001-10-09T21:02:47+00:00,wendykoeb@springisd.org,Re: Good Morning,davis-d,inbox/wells,maildir/davis-d/inbox/wells/9.
+2001-10-09T21:07:43+00:00,dana.davis@enron.com,RE: Good Morning,davis-d,sent_items,maildir/davis-d/sent_items/35.
+2001-10-09T21:33:50+00:00,wendykoeb@springisd.org,RE: Good Morning,davis-d,inbox/wells,maildir/davis-d/inbox/wells/8.
+2001-10-09T21:39:21+00:00,dana.davis@enron.com,RE: Good Morning,davis-d,sent_items,maildir/davis-d/sent_items/34.
+2001-10-09T21:40:41+00:00,wendykoeb@springisd.org,RE: Good Morning,davis-d,inbox/wells,maildir/davis-d/inbox/wells/7.
+2001-10-10T17:10:36+00:00,john.theotonio@nerc.net,Flip Chart notes from the SO Training workshop - Phoenix,semperger-c,scheduling,maildir/semperger-c/scheduling/4.
+2001-10-10T19:19:21+00:00,deborah.cappiello@enron.com,MAPS,watson-k,inbox,maildir/watson-k/inbox/195.
+2001-10-10T21:39:19+00:00,zhiyong.wei@enron.com,GTV project weekly status update,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/38.
+2001-10-10T22:28:40+00:00,marc.phillips@enron.com,TNRCC on ERCs and DERCs,taylor-m,inbox/methanol_plant,maildir/taylor-m/inbox/methanol_plant/13.
+2001-10-10T22:32:53+00:00,kimberly.watson@enron.com,FW: MAPS,watson-k,sent_items,maildir/watson-k/sent_items/402.
+2001-10-10T22:33:39+00:00,kimberly.watson@enron.com,RE: MAPS,watson-k,sent_items,maildir/watson-k/sent_items/403.
+2001-10-11T16:18:15+00:00,pdavidson@socalgas.com,Information Meeting October 18 - WE DON'T DO WINDOWS,blair-l,tw___socal_window_procedure,maildir/blair-l/tw___socal_window_procedure/8.
+2001-10-11T17:11:03+00:00,wendy.koh@enron.com,FW: Rates & Revenue Project Kickoff - Business Team,corman-s,calendar,maildir/corman-s/calendar/9.
+2001-10-11T20:43:33+00:00,bill.williams@enron.com,RE: Homework,williams-w3,sent_items,maildir/williams-w3/sent_items/181.
+2001-10-12T20:08:10+00:00,mark.whitt@enron.com,RE: EPNG Space,whitt-m,sent_items,maildir/whitt-m/sent_items/177.
+2001-10-13T03:42:02+00:00,mlbnew@mail10.rd121.com,MLB.com Newsletter - Playoffs and WorldSeries.com,dean-c,inbox,maildir/dean-c/inbox/99.
+2001-10-14T03:01:26+00:00,heath.schiesser@enron.com,Quick update: status of the Xcelerator,lay-k,inbox,maildir/lay-k/inbox/415.
+2001-10-15T16:46:28+00:00,michael.tribolet@enron.com,RE: ML Power Group-EIX-Update Following Meeting With Management,dasovich-j,inbox,maildir/dasovich-j/inbox/597.
+2001-10-15T16:48:25+00:00,jeff.dasovich@enron.com,RE: ML Power Group-EIX-Update Following Meeting With Management,dasovich-j,sent_items,maildir/dasovich-j/sent_items/592.
+2001-10-15T20:53:04+00:00,greg.piper@enron.com,RE: Reconciliation Across Risk Applications,beck-s,inbox,maildir/beck-s/inbox/521.
+2001-10-15T21:45:11+00:00,lisa.jacobson@enron.com,Japan's Plans to Ratify the Kyoto Protocol......,taylor-m,inbox/lisa_j,maildir/taylor-m/inbox/lisa_j/36.
+2001-10-15T22:16:03+00:00,chris.stokley@enron.com,RE: FW:,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/505.
+2001-10-16T15:14:27+00:00,tracy.geaccone@enron.com,RE: Lay Presentation,geaccone-t,sent_items,maildir/geaccone-t/sent_items/113.
+2001-10-16T16:31:11+00:00,tracy.geaccone@enron.com,RE: Lay Presentation,geaccone-t,sent_items,maildir/geaccone-t/sent_items/116.
+2001-10-16T20:21:22+00:00,kimberly.watson@enron.com,Timeline,watson-k,sent_items,maildir/watson-k/sent_items/447.
+2001-10-16T22:40:14+00:00,lynn.blair@enron.com,RE: Nomination/Confirmation Process,blair-l,sent_items,maildir/blair-l/sent_items/284.
+2001-10-17T00:26:45+00:00,catherine.huynh@enron.com,Enron Metals North America Voluntary Severance,cash-m,inbox,maildir/cash-m/inbox/41.
+2001-10-17T14:05:16+00:00,amita.gosalia@enron.com,FW: Questions,kitchen-l,_americas/julie,maildir/kitchen-l/_americas/julie/1.
+2001-10-17T16:58:11+00:00,greg.trefz@enron.com,FW:,dean-c,inbox,maildir/dean-c/inbox/72.
+2001-10-17T17:14:54+00:00,catherine.huynh@enron.com,North America Voluntary Separation Roll-out,cash-m,deleted_items,maildir/cash-m/deleted_items/101.
+2001-10-17T17:31:40+00:00,sophie.kingsley@enron.com,RE: North America Voluntary Separation Roll-out,cash-m,deleted_items,maildir/cash-m/deleted_items/8.
+2001-10-18T07:21:49+00:00,drew.lynch@enron.com,RE: North America Voluntary Separation Roll-out,cash-m,deleted_items,maildir/cash-m/deleted_items/21.
+2001-10-18T12:51:20+00:00,dave.fuller@enron.com,FW: EPNG Space,tycholiz-b,inbox,maildir/tycholiz-b/inbox/344.
+2001-10-18T14:37:57+00:00,jim.meyn@enron.com,Calpine Pre-pay Update,benson-r,inbox,maildir/benson-r/inbox/155.
+2001-10-18T16:23:55+00:00,paulo.issler@enron.com,FW: Accenture Project,kaminski-v,deleted_items,maildir/kaminski-v/deleted_items/2188.
+2001-10-18T18:50:30+00:00,chris.stokley@enron.com,RE: FW:,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/523.
+2001-10-18T20:31:03+00:00,john.buchanan@enron.com,Revised Timeline,blair-l,inbox,maildir/blair-l/inbox/45.
+2001-10-19T07:07:33+00:00,aopa_news@aopa.org,"AOPA ePilot -- Vol. 3, Issue 43",holst-k,deleted_items,maildir/holst-k/deleted_items/87.
+2001-10-19T10:51:33+00:00,john.buchanan@enron.com,RE: Follow up on the Nomination/Confirmation Process,blair-l,deleted_items,maildir/blair-l/deleted_items/39.
+2001-10-19T13:26:54+00:00,john.buchanan@enron.com,RE: Follow up on the Nomination/Confirmation Process,blair-l,deleted_items,maildir/blair-l/deleted_items/38.
+2001-10-19T14:23:17+00:00,d..steffes@enron.com,RE: Conference Call Today with FERC Staff,steffes-j,sent_items,maildir/steffes-j/sent_items/357.
+2001-10-19T15:12:07+00:00,gloria.ogenyi@enron.com,RE: City Of Coppell Ordinance,steffes-j,deleted_items,maildir/steffes-j/deleted_items/45.
+2001-10-22T14:11:28+00:00,jane.joyce@enron.com,FW: Follow Up Meeting,blair-l,deleted_items,maildir/blair-l/deleted_items/168.
+2001-10-22T16:49:02+00:00,paulo.issler@enron.com,FW: Material for review,kaminski-v,inbox,maildir/kaminski-v/inbox/396.
+2001-10-22T21:40:32+00:00,shelley.corman@enron.com,Partial Day Recall Filing,corman-s,sent_items,maildir/corman-s/sent_items/60.
+2001-10-22T21:48:40+00:00,joe.hartsoe@enron.com,RE: Partial Day Recall Filing,corman-s,inbox,maildir/corman-s/inbox/30.
+2001-10-22T23:11:28+00:00,lynn.blair@enron.com,Re: FW: Follow Up Meeting,blair-l,sent_items,maildir/blair-l/sent_items/315.
+2001-10-23T13:33:49+00:00,jane.joyce@enron.com,RE: FW: Follow Up Meeting,blair-l,deleted_items,maildir/blair-l/deleted_items/161.
+2001-10-23T17:37:19+00:00,jeff.dasovich@enron.com,Letter to Karl,dasovich-j,sent_items,maildir/dasovich-j/sent_items/730.
+2001-10-23T20:17:06+00:00,rogers.herndon@enron.com,RE: ERCOT physical delivery update,presto-k,deleted_items,maildir/presto-k/deleted_items/496.
+2001-10-23T22:52:32+00:00,courtney.votaw@enron.com,Enron Mentions,mckay-b,deleted_items,maildir/mckay-b/deleted_items/93.
+2001-10-23T23:18:07+00:00,m..presto@enron.com,FW: ERCOT physical delivery update,presto-k,sent_items,maildir/presto-k/sent_items/182.
+2001-10-24T16:50:12+00:00,bncom@email.bn.com,Only 8 Days Left to get HUGE SAVINGS!,nemec-g,deleted_items,maildir/nemec-g/deleted_items/19.
+2001-10-24T18:10:44+00:00,craig.buehler@enron.com,Texas Monthly November 2001: How Enron Blew It,schoolcraft-d,inbox,maildir/schoolcraft-d/inbox/26.
+2001-10-24T18:13:23+00:00,craig.buehler@enron.com,Texas Monthly November 2001: How Enron Blew It,mccarty-d,deleted_items,maildir/mccarty-d/deleted_items/128.
+2001-10-24T19:10:54+00:00,suzanne.vann@enron.com,FW: interesting article on Enron,ward-k,deleted_items,maildir/ward-k/deleted_items/112.
+2001-10-24T19:24:18+00:00,lynn.blair@enron.com,RE: FW: Follow Up Meeting,blair-l,sent_items,maildir/blair-l/sent_items/316.
+2001-10-24T19:24:32+00:00,lynn.blair@enron.com,FW: Follow Up Meeting,blair-l,sent_items,maildir/blair-l/sent_items/317.
+2001-10-24T19:30:07+00:00,sally.beck@enron.com,RE: budget questions,beck-s,sent_items,maildir/beck-s/sent_items/308.
+2001-10-24T20:03:23+00:00,john.buchanan@enron.com,RE: Follow Up Meeting,blair-l,deleted_items,maildir/blair-l/deleted_items/71.
+2001-10-24T21:38:14+00:00,houston <.ward@enron.com>,FW: interesting article on Enron,ward-k,sent_items,maildir/ward-k/sent_items/449.
+2001-10-24T21:59:23+00:00,shelley.corman@enron.com,Texas Monthly November 2001: How Enron Blew It,blair-l,deleted_items,maildir/blair-l/deleted_items/149.
+2001-10-24T22:28:01+00:00,slav_fain@yahoo.com,opportunities in Enron,kaminski-v,inbox,maildir/kaminski-v/inbox/737.
+2001-10-25T01:48:26+00:00,lynn.blair@enron.com,RE: Follow Up Meeting,blair-l,sent_items,maildir/blair-l/sent_items/320.
+2001-10-25T11:29:10+00:00,john.buchanan@enron.com,RE: Follow Up Meeting,blair-l,deleted_items,maildir/blair-l/deleted_items/70.
+2001-10-25T14:01:41+00:00,toby.kuehl@enron.com,Texas Monthly November 2001: How Enron Blew It,blair-l,deleted_items,maildir/blair-l/deleted_items/144.
+2001-10-25T15:16:12+00:00,michele.winckowski@enron.com,FW: Article on Enron,ring-r,inbox,maildir/ring-r/inbox/56.
+2001-10-25T18:51:00+00:00,teb.lokey@enron.com,FW: Article on Enron,lokey-t,sent_items,maildir/lokey-t/sent_items/4.
+2001-10-25T18:51:32+00:00,teb.lokey@enron.com,RE: Article on Enron,lokey-t,sent_items,maildir/lokey-t/sent_items/3.
+2001-10-25T20:30:46+00:00,n..gray@enron.com,FW: Texas Monthly (November 2001): How Enron Blew It,taylor-m,inbox,maildir/taylor-m/inbox/195.
+2001-10-25T20:47:41+00:00,phil.polsky@enron.com,Texas Monthly November 2001: How Enron Blew It,tycholiz-b,deleted_items,maildir/tycholiz-b/deleted_items/101.
+2001-10-25T21:08:24+00:00,jeff.dasovich@enron.com,FW: Letter to Karl,dasovich-j,sent_items,maildir/dasovich-j/sent_items/796.
+2001-10-25T22:21:32+00:00,joseph.deffner@enron.com,Re: ERC Financing,kitchen-l,_americas/finance,maildir/kitchen-l/_americas/finance/10.
+2001-10-25T22:34:02+00:00,mary.cook@enron.com,FW: Texas Monthly (November 2001): How Enron Blew It,jones-t,inbox,maildir/jones-t/inbox/551.
+2001-10-25T22:56:50+00:00,tana.jones@enron.com,FW: Texas Monthly (November 2001): How Enron Blew It,heard-m,inbox,maildir/heard-m/inbox/93.
+2001-10-26T16:12:08+00:00,denver.plachy@enron.com,FW: Texas Monthly November 2001: How Enron Blew It,cuilla-m,deleted_items,maildir/cuilla-m/deleted_items/197.
+2001-10-26T19:33:26+00:00,preston.ochsner@enron.com,RE: ERCOT physical delivery update,presto-k,deleted_items,maildir/presto-k/deleted_items/392.
+2001-10-26T23:21:28+00:00,mallik.avs@enron.com,FW: ERCOT physical delivery update,presto-k,deleted_items,maildir/presto-k/deleted_items/383.
+2001-10-27T19:22:17+00:00,f..calger@enron.com,RE: ERC Financing,kitchen-l,_americas/portland,maildir/kitchen-l/_americas/portland/10.
+2001-10-28T01:09:49+00:00,derek.davies@enron.com,Status of Sundace B PPA,lavorato-j,inbox,maildir/lavorato-j/inbox/247.
+2001-10-28T22:01:01+00:00,nancy.bagot@enron.com,Briefing on FERC OEP Facility-Planning Outreach,corman-s,deleted_items,maildir/corman-s/deleted_items/24.
+2001-10-29T13:09:32+00:00,darrell.schoolcraft@enron.com,FW: Texas Monthly November 2001: How Enron Blew It,schoolcraft-d,sent_items,maildir/schoolcraft-d/sent_items/119.
+2001-10-29T13:57:45+00:00,kay.mann@enron.com,Re: FW: Sympathy,mann-k,sent_items,maildir/mann-k/sent_items/158.
+2001-10-29T15:44:26+00:00,inja.chun@enron.com,ENW EBS IT - Weekly Status Report (as of 10/26/01),beck-s,inbox,maildir/beck-s/inbox/462.
+2001-10-29T16:14:56+00:00,recordp@southwestern.edu,RE: FW: Sympathy,mann-k,inbox,maildir/mann-k/inbox/215.
+2001-10-29T17:17:29+00:00,adam.bayer@enron.com,TCO update,mckay-b,inbox,maildir/mckay-b/inbox/9.
+2001-10-29T17:24:24+00:00,brad.mckay@enron.com,RE: TCO update,mckay-b,sent_items,maildir/mckay-b/sent_items/1.
+2001-10-29T21:13:16+00:00,rod.hayslett@enron.com,FW: Insurance,hayslett-r,sent_items,maildir/hayslett-r/sent_items/46.
+2001-10-29T23:04:06+00:00,d..steffes@enron.com,WHOLESALE PROJECTS,steffes-j,sent_items,maildir/steffes-j/sent_items/509.
+2001-10-30T00:32:22+00:00,joe.darensbourg@enron.com,RE. Adaytum Update,geaccone-t,inbox,maildir/geaccone-t/inbox/348.
+2001-10-30T14:43:03+00:00,john.buchanan@enron.com,Timeline,blair-l,inbox,maildir/blair-l/inbox/238.
+2001-10-30T20:28:10+00:00,d..steffes@enron.com,RE: Update on Timing of Proceedings,steffes-j,sent_items,maildir/steffes-j/sent_items/1170.
+2001-10-30T20:39:11+00:00,leslie.lawner@enron.com,RE: Update on Timing of Proceedings,steffes-j,ferc/ferc_code_of_conduct_nopr,maildir/steffes-j/ferc/ferc_code_of_conduct_nopr/1.
+2001-10-31T02:04:35+00:00,steve.walton@enron.com,RE: Update on Timing of Proceedings,steffes-j,ferc/ferc_west_infrastructure,maildir/steffes-j/ferc/ferc_west_infrastructure/1.
+2001-10-31T22:06:38+00:00,tracy.geaccone@enron.com,RE: revised timeline,geaccone-t,sent_items,maildir/geaccone-t/sent_items/250.
+2001-10-31T22:31:25+00:00,dtyson@adaytum.com,RE: revised timeline,geaccone-t,inbox,maildir/geaccone-t/inbox/400.
+2001-11-01T17:00:35+00:00,dave.perrino@enron.com,RE: Update on Timing of Proceedings,steffes-j,ferc/ferc_westconnect,maildir/steffes-j/ferc/ferc_westconnect/1.
+2001-11-01T21:18:16+00:00,stacey.bolton@enron.com,RE: Enron Wind,taylor-m,inbox/lisa_j,maildir/taylor-m/inbox/lisa_j/34.
+2001-11-01T23:36:04+00:00,fali@adaytum.com,Project Update,geaccone-t,inbox,maildir/geaccone-t/inbox/409.
+2001-11-02T16:32:16+00:00,tracy.geaccone@enron.com,RE: Project Update,geaccone-t,sent_items,maildir/geaccone-t/sent_items/254.
+2001-11-02T16:39:34+00:00,laura.luce@enron.com,Budgeting/Organizational,kitchen-l,_americas/gas,maildir/kitchen-l/_americas/gas/19.
+2001-11-02T16:58:55+00:00,fali@adaytum.com,RE: Project Update,geaccone-t,inbox,maildir/geaccone-t/inbox/413.
+2001-11-02T16:59:35+00:00,tracy.geaccone@enron.com,RE: Project Update,geaccone-t,sent_items,maildir/geaccone-t/sent_items/255.
+2001-11-02T17:04:16+00:00,fali@adaytum.com,RE: Project Update,geaccone-t,inbox,maildir/geaccone-t/inbox/414.
+2001-11-02T20:39:21+00:00,eva.rainer@enron.com,Napoleonville Items,nemec-g,inbox,maildir/nemec-g/inbox/1620.
+2001-11-03T20:50:13+00:00,michelle.cash@enron.com,RE: Voluntary Separation Program Update,cash-m,sent_items,maildir/cash-m/sent_items/424.
+2001-11-05T14:23:16+00:00,l..day@enron.com,FW: Changes to Day-Ahead Scheduling Timeline,forney-j,inbox,maildir/forney-j/inbox/101.
+2001-11-06T15:18:58+00:00,joseph.deffner@enron.com,Fw: RE: Cash Vs. LC,kitchen-l,_americas/esvl,maildir/kitchen-l/_americas/esvl/611.
+2001-11-06T16:04:44+00:00,tk.lohman@enron.com,FW: Texas Monthly November 2001: How Enron Blew It,brawner-s,deleted_items,maildir/brawner-s/deleted_items/243.
+2001-11-06T17:28:00+00:00,f..brawner@enron.com,FW: Texas Monthly November 2001: How Enron Blew It,brawner-s,sent_items,maildir/brawner-s/sent_items/74.
+2001-11-06T20:28:59+00:00,susan.lindberg@enron.com,FW: Update on Timing of Proceedings,steffes-j,inbox,maildir/steffes-j/inbox/242.
+2001-11-07T04:52:41+00:00,mike.curry@enron.com,QSE - Changes to Day-Ahead Scheduling Timeline,forney-j,inbox,maildir/forney-j/inbox/113.
+2001-11-08T02:52:49+00:00,tajmajulie@aol.com,Uy ve,buy-r,inbox,maildir/buy-r/inbox/424.
+2001-11-09T17:04:04+00:00,d..steffes@enron.com,RE: Past Due Process,steffes-j,sent_items,maildir/steffes-j/sent_items/1298.
+2001-11-09T18:09:09+00:00,gloria.ogenyi@enron.com,RE: Past Due Process,steffes-j,credit_issues,maildir/steffes-j/credit_issues/32.
+2001-11-09T18:30:44+00:00,karen.denne@enron.com,Merger Communication Materials,lay-k,inbox,maildir/lay-k/inbox/1769.
+2001-11-09T19:17:51+00:00,sally.beck@enron.com,FW: Merger Communication Materials,beck-s,sent_items,maildir/beck-s/sent_items/488.
+2001-11-09T23:06:04+00:00,karen.denne@enron.com,Final Communication Materials,kitchen-l,_americas/sec,maildir/kitchen-l/_americas/sec/23.
+2001-11-09T23:07:28+00:00,j..kean@enron.com,FW: Merger Communication Materials,kean-s,sent_items,maildir/kean-s/sent_items/557.
+2001-11-11T21:12:53+00:00,no.address@enron.com,RE: Communication Materials for you,kitchen-l,_americas/esvl,maildir/kitchen-l/_americas/esvl/576.
+2001-11-11T23:42:54+00:00,martin.thomas@enron.com,RE: Communication Materials for you,kitchen-l,_americas/esvl,maildir/kitchen-l/_americas/esvl/575.
+2001-11-12T14:25:59+00:00,m..schmidt@enron.com,Enron Mentions - 11/09/01-11/10/01,kitchen-l,_americas/sec_media,maildir/kitchen-l/_americas/sec_media/40.
+2001-11-12T17:17:48+00:00,issuealert@scientech.com,Dynegy and Enron Announce Merger,kean-s,dynegy_transaction,maildir/kean-s/dynegy_transaction/4.
+2001-11-12T17:17:48+00:00,issuealert@scientech.com,Dynegy and Enron Announce Merger,quenet-j,inbox,maildir/quenet-j/inbox/3.
+2001-11-12T22:39:23+00:00,courtney.votaw@enron.com,Enron Mentions,kitchen-l,_americas/sec_media,maildir/kitchen-l/_americas/sec_media/37.
+2001-11-13T16:31:00+00:00,matt.anderson@enron.com,SPR Update,shankman-j,deleted_items,maildir/shankman-j/deleted_items/606.
+2001-11-14T15:51:26+00:00,j..kean@enron.com,FW: Final Communication Materials,kean-s,sent_items,maildir/kean-s/sent_items/569.
+2001-11-14T18:12:06+00:00,stanley.horton@enron.com,Just checking in,horton-s,sent_items,maildir/horton-s/sent_items/105.
+2001-11-14T20:36:44+00:00,kimberly.watson@enron.com,RE: TW Negotiated rate with USGT,watson-k,sent_items,maildir/watson-k/sent_items/979.
+2001-11-14T20:51:32+00:00,j.kaminski@enron.com,FW: Follow-up: Yesterday's Meeting,kaminski-v,sent_items,maildir/kaminski-v/sent_items/1327.
+2001-11-15T13:39:08+00:00,kay.miller@enron.com,RE: TW Negotiated rate with USGT,rapp-b,inbox,maildir/rapp-b/inbox/279.
+2001-11-15T21:36:29+00:00,salzate@houston.org,Publications Are Here!,lay-k,inbox,maildir/lay-k/inbox/1867.
+2001-11-17T03:04:21+00:00,panacea1@swbell.net,Update on Kristi and Greg,nemec-g,inbox,maildir/nemec-g/inbox/1759.
+2001-11-19T11:13:00+00:00,enron.announcements@enron.com,ETS Year-end Performance Evaluation Process,campbell-l,all_documents,maildir/campbell-l/all_documents/610.
+2001-11-19T15:35:04+00:00,tom.hoatson@enron.com,FW: pjm-emc FW: PJM West Day Ahead Market Trials,benson-r,deleted_items,maildir/benson-r/deleted_items/78.
+2001-11-19T15:55:42+00:00,beth.apollo@enron.com,RE: Telesis Agreed Upon Procedures,cash-m,deleted_items,maildir/cash-m/deleted_items/395.
+2001-11-19T17:13:40+00:00,no.address@enron.com,ETS Year-end Performance Evaluation Process,blair-l,personnel___prc_2001_year_end,maildir/blair-l/personnel___prc_2001_year_end/12.
+2001-11-20T01:05:53+00:00,deverell@fluid.com,Re: Favor,dasovich-j,inbox,maildir/dasovich-j/inbox/1749.
+2001-11-20T11:20:11+00:00,energy@1stgmc.net,Utilities Biweekly Report,dean-c,deleted_items,maildir/dean-c/deleted_items/374.
+2001-11-21T00:11:44+00:00,sarah.novosel@enron.com,Timeline for FERC Proceedings,steffes-j,inbox,maildir/steffes-j/inbox/328.
+2001-11-21T20:31:52+00:00,newsletter@paperloop.com,"paperloop.com's daily news for Wednesday, Nov. 21, 2001",causholli-m,deleted_items,maildir/causholli-m/deleted_items/484.
+2001-11-25T21:14:38+00:00,postmaster@bc-corpmail01.bruncorp.com,Undeliverable message,kean-s,deleted_items,maildir/kean-s/deleted_items/434.
+2001-11-26T15:49:46+00:00,brent.hendry@enron.com,FW: Enron: Year-End Unwind of Project Valhalla and Project NOLly,taylor-m,inbox,maildir/taylor-m/inbox/346.
+2001-11-26T15:51:51+00:00,stephanie.miller@enron.com,PGT 2003 Expansion Filing,tycholiz-b,inbox,maildir/tycholiz-b/inbox/582.
+2001-11-26T18:58:13+00:00,twaggoner@ercot.com,RE: ERCOT Retail Transition to Open Market - Meeting 11/27/01,dean-c,deleted_items,maildir/dean-c/deleted_items/413.
+2001-11-26T20:16:45+00:00,fran.chang@enron.com,Status on DART product development,crandell-s,inbox,maildir/crandell-s/inbox/99.
+2001-11-27T01:58:02+00:00,cara.semperger@enron.com,RE: DART product,crandell-s,inbox,maildir/crandell-s/inbox/97.
+2001-11-27T16:10:09+00:00,kirk.mcdaniel@enron.com,RE: Updates to our Video Production Timeframes and Scope,cash-m,inbox,maildir/cash-m/inbox/337.
+2001-11-27T16:25:36+00:00,sheri.a.righi@accenture.com,RE: Updates to our Video Production Timeframes and Scope,cash-m,inbox,maildir/cash-m/inbox/339.
+2001-11-27T22:05:59+00:00,mary.draemer@enron.com,Confirmations - Transwestern with El Paso,blair-l,inbox,maildir/blair-l/inbox/115.
+2001-12-04T16:18:50+00:00,lynn.blair@enron.com,RE: SoCalGas Response to TW Protest of AL 2837-A,blair-l,sent_items,maildir/blair-l/sent_items/735.
+2001-12-07T01:28:49+00:00,dmarkey@pdq.net,after the busy weekend is Monday...,sager-e,inbox,maildir/sager-e/inbox/425.
+2001-12-14T20:47:08+00:00,mary.draemer@enron.com,EDI Confirmations Between Transwestern and El Paso,blair-l,inbox,maildir/blair-l/inbox/153.
+2001-12-19T22:09:37+00:00,larry.campbell@enron.com,RE: Perfromance Final Evaluations,campbell-l,sent_items,maildir/campbell-l/sent_items/120.
+2001-12-20T16:43:22+00:00,e-mail.center@wsj.com,TECH ALERT: The Year in Technology 2001,allen-p,deleted_items,maildir/allen-p/deleted_items/50.
+2001-12-30T02:53:03+00:00,enerfaxtext@enerfax.com,Natural Gas Futures Rally on Short-Covering,townsend-j,inbox,maildir/townsend-j/inbox/209.
+2001-12-30T02:53:03+00:00,enerfaxtext@enerfax.com,Natural Gas Futures Rally on Short-Covering,kaminski-v,deleted_items,maildir/kaminski-v/deleted_items/1052.
+2001-12-30T03:00:52+00:00,enerfax@msn.com,Enerfax Daily's free gas & power prices & info text Natural Gas Futures Rally on Short-Covering,lucci-p,deleted_items,maildir/lucci-p/deleted_items/469.
+2001-12-30T03:00:52+00:00,enerfax@msn.com,Enerfax Daily's free gas & power prices & info text Natural Gas Futures Rally on Short-Covering,blair-l,deleted_items,maildir/blair-l/deleted_items/443.
+2001-12-31T15:53:03+00:00,mike.riedel@enron.com,RE: Perfromance Final Evaluations,campbell-l,inbox,maildir/campbell-l/inbox/1277.
+2002-01-02T18:36:15+00:00,sally.beck@enron.com,,beck-s,sent_items,maildir/beck-s/sent_items/56.
+2002-01-03T21:56:00+00:00,richard.a.stuckey@ssmb.com,Re: List of Topn 50 counterparties,kitchen-l,_americas/esvl,maildir/kitchen-l/_americas/esvl/111.
+2002-01-04T00:41:54+00:00,louise.kitchen@enron.com,RE: List of Topn 50 counterparties,kitchen-l,sent_items,maildir/kitchen-l/sent_items/415.
+2002-01-04T12:31:29+00:00,scott.l.flood@ssmb.com,Re: FW: SSMB lawyer's request,kitchen-l,_americas/esvl,maildir/kitchen-l/_americas/esvl/104.
+2002-01-04T14:11:00+00:00,louise.kitchen@enron.com,RE: FW: SSMB lawyer's request,kitchen-l,sent_items,maildir/kitchen-l/sent_items/410.
+2002-01-04T15:11:57+00:00,richard.a.stuckey@ssmb.com,RE: FW: SSMB lawyer's request,kitchen-l,_americas/esvl,maildir/kitchen-l/_americas/esvl/103.
+2002-01-04T20:38:02+00:00,louise.kitchen@enron.com,RE: FW: SSMB lawyer's request,kitchen-l,sent_items,maildir/kitchen-l/sent_items/396.
+2002-01-04T22:04:18+00:00,louise.kitchen@enron.com,Here's who owns www.citienergy.com,kitchen-l,sent_items,maildir/kitchen-l/sent_items/394.
+2002-01-04T23:52:36+00:00,theresa.hess@enron.com,NOPR on GISB Standards,corman-s,inbox/naesb,maildir/corman-s/inbox/naesb/2.
+2002-01-08T02:44:29+00:00,m..presto@enron.com,FW:,presto-k,sent_items,maildir/presto-k/sent_items/134.
+2002-01-10T16:55:49+00:00,glen.hass@enron.com,Summary of SoCalGas Unbundling Customer Meeting,lokey-t,inbox,maildir/lokey-t/inbox/728.
+2002-01-10T21:10:22+00:00,mitch.robinson@enron.com,Q&A,kitchen-l,_americas/netco_eol,maildir/kitchen-l/_americas/netco_eol/77.
+2002-01-11T17:59:22+00:00,karen.denne@enron.com,Enron Mentions - 1/11,martin-t,inbox,maildir/martin-t/inbox/116.
+2002-01-14T05:13:28+00:00,robert.gerry@enron.com,WSJ article on UBS acquisition,griffith-j,deleted_items,maildir/griffith-j/deleted_items/304.
+2002-01-14T19:15:11+00:00,h..lewis@enron.com,FW: WSJ article on UBS acquisition,lewis-a,sent_items,maildir/lewis-a/sent_items/3.
+2002-01-14T20:50:35+00:00,doug.gilbert-smith@enron.com,RE: qse,gilbertsmith-d,deleted_items,maildir/gilbertsmith-d/deleted_items/108.
+2002-01-14T21:12:09+00:00,charles.yeung@enron.com,RE: qse,gilbertsmith-d,inbox,maildir/gilbertsmith-d/inbox/128.
+2002-01-14T21:19:12+00:00,doug.gilbert-smith@enron.com,RE: qse,gilbertsmith-d,deleted_items,maildir/gilbertsmith-d/deleted_items/107.
+2002-01-17T17:07:21+00:00,a..martin@enron.com,The Natives are Getting Restless,martin-t,sent_items,maildir/martin-t/sent_items/27.
+2002-01-17T17:17:49+00:00,john.lavorato@enron.com,RE: The Natives are Getting Restless,martin-t,inbox,maildir/martin-t/inbox/100.
+2002-01-17T19:37:29+00:00,a..martin@enron.com,RE: The Natives are Getting Restless,martin-t,sent_items,maildir/martin-t/sent_items/26.
+2002-01-18T17:52:41+00:00,sarah.palmer@enron.com,Enron Mentions -- 01/18/02,martin-t,inbox,maildir/martin-t/inbox/98.
+2002-01-18T21:10:53+00:00,terrie.james@enron.com,Employee Meeting,lay-k,inbox,maildir/lay-k/inbox/1120.
+2002-01-22T15:11:24+00:00,sarah.palmer@enron.com,Enron Mentions (major papers only) -- 01/22/02-01/21/02,martin-t,inbox,maildir/martin-t/inbox/94.
+2002-01-22T18:29:33+00:00,sarah.palmer@enron.com,Enron Mentions -- 01/22/02-01/21/02,martin-t,inbox,maildir/martin-t/inbox/90.
+2002-01-23T22:49:37+00:00,mary.barker@ubsw.com,FW: UBSW/Enron Intergation Energy Program Team Meeting/Conference C all,kitchen-l,_americas/netco_restart,maildir/kitchen-l/_americas/netco_restart/34.
+2002-01-24T15:45:10+00:00,louise.kitchen@enron.com,Re: FW: Research Library,kitchen-l,sent_items,maildir/kitchen-l/sent_items/147.
+2002-01-24T16:51:00+00:00,j.kaminski@enron.com,FW: FW: Research Library,kaminski-v,sent_items,maildir/kaminski-v/sent_items/49.
+2002-01-24T20:43:00+00:00,insynconline.6bgnrw6x.d@insync-palm.com,The Palm Voice Volume 5 January 2002,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/173.
+2002-01-24T21:31:22+00:00,kbergman@ercot.com,"Retail Market Qualification Testing Pre-Orientation Meeting Notice - Feb 7, 2002",presto-k,deleted_items,maildir/presto-k/deleted_items/194.
+2002-01-24T21:31:22+00:00,kbergman@ercot.com,"Retail Market Qualification Testing Pre-Orientation Meeting Notice - Feb 7, 2002",ring-r,deleted_items,maildir/ring-r/deleted_items/272.
+2002-01-24T22:00:42+00:00,john.zufferli@enron.com,Canadian function currency,zufferli-j,sent_items,maildir/zufferli-j/sent_items/39.
+2002-01-25T07:00:23+00:00,insynconline.6szpmb55.d@insync-palm.com,The Palm Voice Volume 5 January 2002,lavorato-j,old_inbox,maildir/lavorato-j/old_inbox/89.
+2002-01-25T16:37:01+00:00,sarah.palmer@enron.com,Enron Mentions -- 01/25/02,martin-t,deleted_items,maildir/martin-t/deleted_items/37.
+2002-01-26T04:24:54+00:00,vkaminski@aol.com,Fwd: The Palm Voice Volume 5 January 2002,kaminski-v,deleted_items,maildir/kaminski-v/deleted_items/105.
+2002-01-28T20:24:14+00:00,kimberly.watson@enron.com,FW: TransPecos LOI,watson-k,sent_items,maildir/watson-k/sent_items/696.
+2002-01-28T20:49:30+00:00,david.forster@enron.com,Online Launch Plan Update,benson-r,inbox,maildir/benson-r/inbox/27.
+2002-01-28T20:50:04+00:00,david.forster@enron.com,FW: Online Launch Plan Update,kitchen-l,_americas/netco_eol,maildir/kitchen-l/_americas/netco_eol/36.
+2002-01-28T20:55:34+00:00,laura.luce@enron.com,FW: Online Launch Plan Update,mims-thurston-p,inbox,maildir/mims-thurston-p/inbox/64.
+2002-01-29T08:56:19+00:00,dfuller@caiso.com,MD02 Revised Draft - Comprehensive Design Proposal and Timeline,williams-w3,inbox,maildir/williams-w3/inbox/88.
+2002-01-29T14:40:42+00:00,sarah.palmer@enron.com,Enron Mentions -- 01/29/02,martin-t,inbox,maildir/martin-t/inbox/73.
+2002-01-29T19:14:56+00:00,andrew.champion@enron.com,Summary of meeting items on Day1 Netco RisktRAC preparations,keiser-k,inbox,maildir/keiser-k/inbox/164.
+2002-01-29T23:06:41+00:00,casey.evans@enron.com,RE: Summary of meeting items on Day1 Netco RisktRAC preparations,white-s,inbox,maildir/white-s/inbox/103.
+2002-01-30T00:41:37+00:00,casey.evans@enron.com,RE: Summary of meeting items on Day1 Netco RisktRAC preparations,keiser-k,inbox,maildir/keiser-k/inbox/147.
+2002-01-30T13:39:07+00:00,suzanne.calcagno@enron.com,Meeting Location & Agenda,neal-s,deleted_items,maildir/neal-s/deleted_items/105.
+2002-01-30T18:21:10+00:00,doug.gilbert-smith@enron.com,RE: UBS Sign-Off on ERCOT Docs,gilbertsmith-d,sent_items,maildir/gilbertsmith-d/sent_items/10.
+2002-01-30T18:45:55+00:00,d..steffes@enron.com,RE: UBS Sign-Off on ERCOT Docs,gilbertsmith-d,inbox,maildir/gilbertsmith-d/inbox/83.
+2002-01-30T19:47:18+00:00,beth.barrett@ubsw.com,"FW: AGENDA: UBS Warburg/""Energy"" integration meeting Thurs. 31 Ja n., 9:00 CST, 10:00 EST",kitchen-l,_americas/netco_restart,maildir/kitchen-l/_americas/netco_restart/20.
+2002-01-30T21:44:36+00:00,l..day@enron.com,RE: QSE project timeline,gilbertsmith-d,inbox,maildir/gilbertsmith-d/inbox/75.
+2002-01-30T23:24:57+00:00,david.portz@enron.com,RE: UBS Sign-Off on ERCOT Docs,presto-k,deleted_items,maildir/presto-k/deleted_items/137.
+2002-01-30T23:40:27+00:00,d..steffes@enron.com,RE: UBS Sign-Off on ERCOT Docs,presto-k,deleted_items,maildir/presto-k/deleted_items/135.
+2002-01-31T13:31:02+00:00,beth.barrett@ubsw.com,UPDATED TIMELINE CHART,kitchen-l,_americas/netco_restart,maildir/kitchen-l/_americas/netco_restart/18.
+2002-01-31T14:44:10+00:00,d..steffes@enron.com,RE: UBS Sign-Off on ERCOT Docs,presto-k,deleted_items,maildir/presto-k/deleted_items/124.
+2002-01-31T15:04:25+00:00,david.portz@enron.com,RE: UBS Sign-Off on ERCOT Docs,gilbertsmith-d,inbox,maildir/gilbertsmith-d/inbox/68.
+2002-01-31T15:06:41+00:00,d..steffes@enron.com,RE: UBS Sign-Off on ERCOT Docs,gilbertsmith-d,inbox,maildir/gilbertsmith-d/inbox/67.
+2002-01-31T19:02:38+00:00,david.roensch@enron.com,Project Tracking Number,schoolcraft-d,inbox/junk,maildir/schoolcraft-d/inbox/junk/179.
+2002-02-01T19:39:28+00:00,timothy.jones@enron.com,FW: Project Tracking Number,schoolcraft-d,inbox/junk,maildir/schoolcraft-d/inbox/junk/150.
+2002-02-01T21:20:00+00:00,mark.bridges@ubsw.com,"AGENDA: UBS Warburg/""Energy"" integration meeting Tues. 5 Feb., 9 :00 CST, 10:00 EST",kitchen-l,_americas/netco_restart,maildir/kitchen-l/_americas/netco_restart/15.
+2002-02-01T21:48:14+00:00,jennifer.mcquade@enron.com,UBSWenergy Launch Meeting,benson-r,deleted_items,maildir/benson-r/deleted_items/9.
+2002-02-01T22:16:24+00:00,jennifer.mcquade@enron.com,FW: UBSWenergy Launch Meeting- CORRECTION,benson-r,deleted_items,maildir/benson-r/deleted_items/8.
+2002-02-01T22:55:32+00:00,bob.shults@enron.com,Simulation Tentative Timeline,white-s,inbox,maildir/white-s/inbox/55.
+2002-02-01T23:26:06+00:00,samantha.law@enron.com,FW: Testing Request,white-s,inbox,maildir/white-s/inbox/54.
+2002-02-02T01:31:28+00:00,m..presto@enron.com,FW: UBSWenergy Launch Meeting,presto-k,sent_items,maildir/presto-k/sent_items/40.
+2002-02-04T15:37:15+00:00,frank.vickers@enron.com,FW: UBSWenergy Launch Meeting- CORRECTION,mims-thurston-p,inbox,maildir/mims-thurston-p/inbox/42.
+2002-02-04T18:30:58+00:00,will.smith@enron.com,RE: quick question regarding EOL Administration,white-s,inbox,maildir/white-s/inbox/48.
+2002-02-04T18:37:47+00:00,john.postlethwaite@enron.com,FW: quick question regarding EOL Administration,white-s,deleted_items,maildir/white-s/deleted_items/46.
+2002-02-04T18:52:24+00:00,john.postlethwaite@enron.com,RE: quick question regarding EOL Administration,white-s,deleted_items,maildir/white-s/deleted_items/45.
+2002-02-04T19:35:19+00:00,casey.evans@enron.com,RE: quick question regarding EOL Administration,white-s,deleted_items,maildir/white-s/deleted_items/44.
+2002-02-05T17:45:17+00:00,kbergman@ercot.com,"REMINDER - DEADLINE For Letter of Intent - Retail Market Qualification Testing Pre-Orientation Meeting Notice - Feb 7, 2002",presto-k,deleted_items,maildir/presto-k/deleted_items/37.
+2002-02-05T17:45:17+00:00,kbergman@ercot.com,"REMINDER - DEADLINE For Letter of Intent - Retail Market Qualification Testing Pre-Orientation Meeting Notice - Feb 7, 2002",ring-r,eesimarketstexas,maildir/ring-r/eesimarketstexas/2.
+2002-02-07T16:05:12+00:00,john.keiser@enron.com,Business plan outline and time table,lokey-t,inbox,maildir/lokey-t/inbox/977.
+2002-02-11T16:37:06+00:00,kevin.hyatt@enron.com,Az Public Service update on Sun Devil,hyatt-k,sent_items,maildir/hyatt-k/sent_items/84.
+2002-02-11T20:19:38+00:00,eric.gadd@enron.com,RE: Az Public Service update on Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/124.
+2002-02-11T20:39:32+00:00,kevin.hyatt@enron.com,Arizona Public Service & Sun Devil,hyatt-k,sent_items,maildir/hyatt-k/sent_items/91.
+2002-02-12T22:19:50+00:00,market_relations@nyiso.com,NYISO - Initial Spring 2002 TCC Auction Bid and Offer Forms,rogers-b,deleted_items,maildir/rogers-b/deleted_items/202.
+2002-02-13T19:48:37+00:00,cara.vaughan@enron.com,MOPS Update,schoolcraft-d,inbox/junk,maildir/schoolcraft-d/inbox/junk/455.
+2002-02-13T20:01:20+00:00,darrell.schoolcraft@enron.com,RE: MOPS Update,schoolcraft-d,sent_items,maildir/schoolcraft-d/sent_items/416.
+2002-02-13T20:06:21+00:00,cara.vaughan@enron.com,RE: MOPS Update,schoolcraft-d,inbox/junk,maildir/schoolcraft-d/inbox/junk/454.
+2002-02-14T18:12:37+00:00,chris.greaney@enron.com,RE: MOPS Update,schoolcraft-d,inbox/junk,maildir/schoolcraft-d/inbox/junk/441.
+2002-02-14T21:48:58+00:00,kevin.hyatt@enron.com,weekly update 2/15,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/120.
+2002-02-14T21:53:05+00:00,steven.harris@enron.com,RE: weekly update 2/15,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/332.
+2002-02-15T16:42:08+00:00,timothy.jones@enron.com,"FW: Project Tracking Number - ""CORRECTION""",schoolcraft-d,inbox/junk,maildir/schoolcraft-d/inbox/junk/426.
+2002-02-19T15:01:25+00:00,kevin.hyatt@enron.com,FW: weekly update 2/15,hyatt-k,sent_items,maildir/hyatt-k/sent_items/116.
+2002-02-20T16:13:25+00:00,tim.bowler@enron.com,RE: 'Progress Summary' updates,scott-s,inbox,maildir/scott-s/inbox/375.
+2002-02-21T15:08:57+00:00,energybulletin@platts.com,Platts Energy Bulletin,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/373.
+2002-03-01T14:01:49+00:00,david.roensch@enron.com,DRA Pigging,schoolcraft-d,deleted_items,maildir/schoolcraft-d/deleted_items/695.
+2002-03-12T23:15:27+00:00,theresa.hess@enron.com,RRS - Proposed Accounting Timeline,corman-s,inbox,maildir/corman-s/inbox/46.
+2002-03-25T20:12:43+00:00,kimberly.watson@enron.com,FW: TransPecos KMI LOI,watson-k,sent_items,maildir/watson-k/sent_items/867.
+2002-04-29T19:43:28+00:00,p..o'neil@enron.com,FW: CAISO NOTICE: Conference Call - DA Market Timeline Issues,gang-l,deleted_items,maildir/gang-l/deleted_items/322.
+2002-05-29T09:39:00+00:00,kurt.anderson@enron.com,Re: FW: GEWE reporting and follow-up,fischer-m,all_documents,maildir/fischer-m/all_documents/251.
+2002-06-21T14:28:40+00:00,robin.barbe@enron.com,FW: account manager/director position for transwestern pipeline co.,germany-c,inbox,maildir/germany-c/inbox/27.

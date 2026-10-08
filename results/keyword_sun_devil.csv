@@ -1,0 +1,345 @@
+date_utc,sender,subject,mailbox,folder,path
+1980-01-01T00:00:00+00:00,larry.campbell@enron.com,RE: Red Rock Air Permits Heads up!,campbell-l,all_documents,maildir/campbell-l/all_documents/532.
+2000-07-17T11:59:00+00:00,kevin.hyatt@enron.com,Read it and WEEP,lokay-m,all_documents,maildir/lokay-m/all_documents/162.
+2000-11-19T07:17:00+00:00,brettlawler@hotmail.com,,bass-e,all_documents,maildir/bass-e/all_documents/408.
+2000-12-21T18:56:00+00:00,osualum@orst.edu,Fiesta Bowl Goodies,guzman-m,all_documents,maildir/guzman-m/all_documents/1424.
+2001-02-20T15:50:00+00:00,mary.hain@enron.com,Re: RTO West/PLCG [Fwd: Market Based Transmission Expansion],hain-m,all_documents,maildir/hain-m/all_documents/1012.
+2001-03-21T10:34:00+00:00,miyung.buster@enron.com,Energy Issues,hain-m,all_documents,maildir/hain-m/all_documents/673.
+2001-04-10T10:40:00+00:00,miyung.buster@enron.com,Energy Issues,kean-s,all_documents,maildir/kean-s/all_documents/5243.
+2001-05-11T17:14:00+00:00,ann.schmidt@enron.com,Enron Mentions,dasovich-j,all_documents,maildir/dasovich-j/all_documents/12382.
+2001-05-29T08:58:00+00:00,jmunoz@mcnallytemple.com,IEP News 5/29,dasovich-j,all_documents,maildir/dasovich-j/all_documents/13122.
+2001-06-07T13:25:48+00:00,eric.faucheaux@enron.com,Project Sun Devil.xls,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/1.
+2001-06-13T10:52:00+00:00,miyung.buster@enron.com,Energy Issues,dasovich-j,all_documents,maildir/dasovich-j/all_documents/27799.
+2001-06-14T11:26:00+00:00,angela.wilson@enron.com,Energy Issues,dasovich-j,all_documents,maildir/dasovich-j/all_documents/27832.
+2001-07-06T19:34:13+00:00,rlmatt01@hotmail.com,Sun Devil Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/2.
+2001-07-16T19:45:38+00:00,kevin.hyatt@enron.com,FW: Cost of Svc meeting for Sun Devil Project,lokey-t,calendar,maildir/lokey-t/calendar/20.
+2001-07-18T14:38:41+00:00,ronald.matthews@enron.com,Sun Devil Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/4.
+2001-07-19T20:50:19+00:00,ronald.matthews@enron.com,Sun Devil Pipeline Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/3.
+2001-07-26T04:25:32+00:00,john.shafer@enron.com,RE: Project Sun Devil EIS,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/19.
+2001-07-30T14:29:11+00:00,kimberly.watson@enron.com,Staff Meet Aug 1,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/1009.
+2001-07-30T15:02:24+00:00,kevin.hyatt@enron.com,Project Sun Devil Description,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/1008.
+2001-07-30T15:39:48+00:00,kevin.hyatt@enron.com,FW: Project Sun Devil Description,geaccone-t,inbox,maildir/geaccone-t/inbox/5.
+2001-07-31T10:21:00+00:00,larry.campbell@enron.com,Re: Project Sun Devil EIS,campbell-l,all_documents,maildir/campbell-l/all_documents/487.
+2001-07-31T15:21:01+00:00,larry.campbell@enron.com,Re: Project Sun Devil EIS,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/21.
+2001-08-02T12:29:02+00:00,rod.hayslett@enron.com,FW: Sun Devil D R A F T and meeting notice,geaccone-t,inbox,maildir/geaccone-t/inbox/17.
+2001-08-02T12:37:07+00:00,john.shafer@enron.com,FW: Phone Conversation with TNC,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/22.
+2001-08-03T17:52:10+00:00,keith.petersen@enron.com,RE: Sun Devil open season draft,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/7.
+2001-08-06T01:35:25+00:00,john.shafer@enron.com,RE: Phone Conversation with TNC - Sun Devil Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/23.
+2001-08-07T22:16:55+00:00,kimberly.watson@enron.com,FW: Sun Devil,watson-k,sent_items,maildir/watson-k/sent_items/110.
+2001-08-09T15:47:56+00:00,michelle.lokay@enron.com,Sun Devil Expansion,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/986.
+2001-08-09T16:15:03+00:00,michelle.lokay@enron.com,Sun Devil Expansion,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/985.
+2001-08-09T19:29:29+00:00,michelle.lokay@enron.com,Sun Devil Expansion,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/982.
+2001-08-09T20:03:49+00:00,michelle.lokay@enron.com,Sun Devil Expansion,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/981.
+2001-08-09T23:01:54+00:00,kimberly.watson@enron.com,Transwestern Sun Devil Open Season Document,watson-k,sent_items,maildir/watson-k/sent_items/126.
+2001-08-10T15:27:35+00:00,kevin.hyatt@enron.com,FW: Sun Devil Marketing,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/977.
+2001-08-10T17:16:58+00:00,eric.gadd@enron.com,Re: FW: Sun Devil Marketing,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/24.
+2001-08-10T18:19:53+00:00,kimberly.watson@enron.com,TW Sun Devil Expansion,watson-k,sent_items,maildir/watson-k/sent_items/132.
+2001-08-11T02:31:31+00:00,john.shafer@enron.com,RE: Phone Conversation with TNC - Sun Devil Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/12.
+2001-08-13T07:03:37+00:00,ketchekl@bp.com,RE: TW Sun Devil Expansion,watson-k,big_sandy___caithness,maildir/watson-k/big_sandy___caithness/9.
+2001-08-13T15:21:04+00:00,kimberly.watson@enron.com,TW Sun Devil Expansion,watson-k,sent_items,maildir/watson-k/sent_items/136.
+2001-08-13T18:41:15+00:00,kimberly.watson@enron.com,TW Sun Devil Expansion,watson-k,sent_items,maildir/watson-k/sent_items/141.
+2001-08-14T16:24:29+00:00,bjost@huberlaw.com,Re: Sun Devil Expansion,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/970.
+2001-08-15T15:54:18+00:00,stephanie.miller@enron.com,Transwestern - Sun Devil Project,ward-k,pipeline,maildir/ward-k/pipeline/1.
+2001-08-15T16:05:51+00:00,houston <.ward@enron.com>,FW: Transwestern - Sun Devil Project,ward-k,sent_items,maildir/ward-k/sent_items/222.
+2001-08-15T17:57:09+00:00,kimberly.watson@enron.com,TW Sun Devil Expansion Package,watson-k,sent_items,maildir/watson-k/sent_items/150.
+2001-08-15T20:14:58+00:00,stephanie.miller@enron.com,FW: TW Sun Devil Expansion Package,tycholiz-b,inbox,maildir/tycholiz-b/inbox/165.
+2001-08-15T21:07:02+00:00,houston <.ward@enron.com>,FW: TW Sun Devil Expansion Package,ward-k,sent_items,maildir/ward-k/sent_items/224.
+2001-08-15T21:07:37+00:00,houston <.ward@enron.com>,FW: Transwestern - Sun Devil Project,ward-k,sent_items,maildir/ward-k/sent_items/225.
+2001-08-16T14:32:49+00:00,kimberly.watson@enron.com,TW Sun Devil Expansion Project,watson-k,sent_items,maildir/watson-k/sent_items/155.
+2001-08-17T17:15:39+00:00,ketchekl@bp.com,,watson-k,big_sandy___caithness,maildir/watson-k/big_sandy___caithness/8.
+2001-08-20T15:10:41+00:00,susan.wadle@enron.com,Sun Devil Team introductory get together,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/960.
+2001-08-20T19:48:20+00:00,ron.matthews@enron.com,Sun Devil Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/14.
+2001-08-21T02:26:35+00:00,kimberly.watson@enron.com,RE: Sun Devil Team introductory get together,watson-k,sent_items,maildir/watson-k/sent_items/166.
+2001-08-21T11:20:27+00:00,mark.stach@mirant.com,RE: Sun Devil volume,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/15.
+2001-08-21T13:20:47+00:00,eric.gadd@enron.com,RE: Proposed meeting,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/16.
+2001-08-21T15:03:06+00:00,john.shafer@enron.com,Sun Devil Project - Preliminary Scoping and Fatal Flaw Analysis,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/25.
+2001-08-21T20:44:23+00:00,ron.matthews@enron.com,Sun Devil Project - Level B Request,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/17.
+2001-08-22T11:23:00+00:00,john.shafer@enron.com,Preliminary Environmental Timeline - Sun Devil,campbell-l,all_documents,maildir/campbell-l/all_documents/506.
+2001-08-22T16:23:11+00:00,john.shafer@enron.com,Preliminary Environmental Timeline - Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/26.
+2001-08-22T20:05:21+00:00,ron.matthews@enron.com,"Sun Devil Project - Level B Request ""REVISED""",schoolcraft-d,inbox,maildir/schoolcraft-d/inbox/1.
+2001-08-22T20:51:52+00:00,glen.hass@enron.com,RE: Transwestern Sun Devil Expansion,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/27.
+2001-08-22T20:53:41+00:00,spatti@ensr.com,Sun Devil Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/29.
+2001-08-27T15:22:08+00:00,kevin.hyatt@enron.com,Sun Devil Project Phoenix terminus,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/32.
+2001-08-27T21:09:50+00:00,spatti@ensr.com,RE: Project Sun Devil and Red Rock Mainline Expansion Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/33.
+2001-08-28T23:20:23+00:00,eric.gadd@enron.com,FW: High Schools for Habitat Article in the Bugle(September-October 2001),hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/37.
+2001-08-28T23:21:42+00:00,eric.gadd@enron.com,FW: FW: High Schools for Habitat Article in the Bugle (September-October 2001),hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/36.
+2001-08-28T23:24:17+00:00,eric.gadd@enron.com,"FW: Endangered Species Surveys, Red Rock Expansion",hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/35.
+2001-08-29T19:37:08+00:00,paul.cherry@enron.com,Re: Sun Devil Marketing.xls,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/45.
+2001-08-29T20:34:03+00:00,doug.cebryk@enron.com,RE: Sun Devil Pipeline Lengths,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/46.
+2001-08-29T22:30:34+00:00,tony.pryor@enron.com,Sun Devil Contracts,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/59.
+2001-08-29T23:38:59+00:00,kimberly.watson@enron.com,Sun Devil Expansion,watson-k,sent_items,maildir/watson-k/sent_items/235.
+2001-08-30T15:15:55+00:00,tony.pryor@enron.com,Sun Devil - - Negotiated Rate Contract,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/58.
+2001-08-30T18:51:21+00:00,jane.scelzo@enron.com,Sun Devil Fatal Flaw Analysis/Aff. W.O.,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/41.
+2001-08-30T19:26:03+00:00,ron.matthews@enron.com,RE: Sun Devil Pipeline Lengths,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/942.
+2001-08-30T22:45:05+00:00,tony.pryor@enron.com,Sun Devil Max Rate Contract,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/60.
+2001-08-31T08:33:00+00:00,john.shafer@enron.com,Sun Devil - Helicopter Fly-Over of Routes,campbell-l,all_documents,maildir/campbell-l/all_documents/515.
+2001-08-31T11:36:00+00:00,larry.campbell@enron.com,Re: Sun Devil - Helicopter Fly-Over of Routes,campbell-l,all_documents,maildir/campbell-l/all_documents/517.
+2001-08-31T13:33:11+00:00,john.shafer@enron.com,Sun Devil - Helicopter Fly-Over of Routes,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/47.
+2001-08-31T16:36:44+00:00,larry.campbell@enron.com,Re: Sun Devil - Helicopter Fly-Over of Routes,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/580.
+2001-08-31T16:58:22+00:00,doug.cebryk@enron.com,RE: Sun Devil Pipeline Lengths,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/940.
+2001-08-31T21:13:40+00:00,louis.soldano@enron.com,Navajo ROW - Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/44.
+2001-08-31T21:55:16+00:00,bryan.reinecke@enron.com,Sun Devil Project Comparisons To El Paso,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/55.
+2001-08-31T21:56:16+00:00,kevin.hyatt@enron.com,Sun Devil Open Season Results --CONFIDENTIAL--,watson-k,sun_devil_expansion,maildir/watson-k/sun_devil_expansion/1.
+2001-09-04T11:55:23+00:00,rod.hayslett@enron.com,FW: Sun Devil Open Season Results --CONFIDENTIAL--,geaccone-t,inbox,maildir/geaccone-t/inbox/111.
+2001-09-04T12:30:36+00:00,kevin.hyatt@enron.com,RE: Navajo ROW - Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/48.
+2001-09-05T02:48:47+00:00,john.shafer@enron.com,RE: Draft 2 - TW Sun Devil Successful Open Season Press Release,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/49.
+2001-09-05T17:38:34+00:00,bryan.reinecke@enron.com,Revised Cost Estimate for El Paso Sun Devil Competitive Estimate,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/54.
+2001-09-05T18:08:54+00:00,kevin.hyatt@enron.com,RE: Additional Questions from Eric,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/50.
+2001-09-05T23:27:02+00:00,eric.gadd@enron.com,Kinder Morgan - Sonoran Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/51.
+2001-09-06T14:32:50+00:00,gina.taylor@enron.com,RE: Draft 4 - TW Sun Devil Successful Open Season Press Release,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/52.
+2001-09-06T15:49:37+00:00,gina.taylor@enron.com,Press Release for your Review - TW's Sun Devil Expansion,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/53.
+2001-09-06T17:07:00+00:00,john.shafer@enron.com,Preliminary Environmental Timeline for Sun Devil Project,campbell-l,all_documents,maildir/campbell-l/all_documents/519.
+2001-09-06T22:07:40+00:00,john.shafer@enron.com,Preliminary Environmental Timeline for Sun Devil Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/73.
+2001-09-07T18:37:00+00:00,spatti@ensr.com,"RE: Endangered Species Surveys, Red Rock Expansion",campbell-l,all_documents,maildir/campbell-l/all_documents/528.
+2001-09-07T19:02:47+00:00,eric.gadd@enron.com,FW: Kinder Morgan - Sonoran Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/72.
+2001-09-10T20:24:51+00:00,eric.gadd@enron.com,RE: Construction Cams,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/61.
+2001-09-11T13:06:58+00:00,m..schmidt@enron.com,Enron Mentions,dasovich-j,inbox,maildir/dasovich-j/inbox/124.
+2001-09-12T17:00:43+00:00,paul.cherry@enron.com,Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/94.
+2001-09-13T13:20:06+00:00,doug.cebryk@enron.com,RE: Schedule for Preliminary Cost Estimate,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/64.
+2001-09-13T14:10:59+00:00,doug.cebryk@enron.com,RE: GITA GIS for Oil and Gas meeting,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/63.
+2001-09-16T00:26:44+00:00,whatsnew@launch.com,Don't miss chance to meet & see LIT + hear their new stream!,campbell-l,inbox,maildir/campbell-l/inbox/210.
+2001-09-16T21:07:00+00:00,john.shafer@enron.com,RE: Red Rock Air Permits Heads up!,campbell-l,all_documents,maildir/campbell-l/all_documents/531.
+2001-09-17T15:31:00+00:00,larry.campbell@enron.com,RE: Red Rock Air Permits Heads up!,campbell-l,all_documents,maildir/campbell-l/all_documents/539.
+2001-09-18T11:54:00+00:00,spatti@ensr.com,FW: Preliminary Environmental Cost Estimate,campbell-l,all_documents,maildir/campbell-l/all_documents/542.
+2001-09-18T13:10:47+00:00,doug.cebryk@enron.com,RE: Additional Cost Estimate - Sun Devil Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/65.
+2001-09-18T14:51:08+00:00,kimberly.watson@enron.com,RE: White Cliffs Trailer Park Area Gas Request,watson-k,sent_items,maildir/watson-k/sent_items/289.
+2001-09-18T15:38:07+00:00,john.shafer@enron.com,RE: Additional Cost Estimate - Sun Devil Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/66.
+2001-09-18T16:33:03+00:00,doug.cebryk@enron.com,RE: Additional Cost Estimate - Sun Devil Project,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/68.
+2001-09-19T21:05:00+00:00,spatti@ensr.com,T&E species update - Red Rock Mainline Expansion,campbell-l,all_documents,maildir/campbell-l/all_documents/547.
+2001-09-19T21:41:08+00:00,john.shafer@enron.com,FW: Confidentiality of Sun Devil???,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/69.
+2001-09-20T18:48:46+00:00,john.shafer@enron.com,RE: Confidentiality of Sun Devil???,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/70.
+2001-09-20T21:27:52+00:00,spatti@ensr.com,RE: REVISED Preliminary Cost Estimate for Environmental through Construction Phase - Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/245.
+2001-09-21T13:53:39+00:00,spatti@ensr.com,Agencies and NGOs already contacted for Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/76.
+2001-09-21T16:06:22+00:00,spatti@ensr.com,RE: Additional Agency Correspondence,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/77.
+2001-09-21T16:12:44+00:00,doug.cebryk@enron.com,RE: Agencies and NGOs already contacted for Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/81.
+2001-09-21T21:39:22+00:00,doug.cebryk@enron.com,Costs/Activities to FERC Filing- Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/78.
+2001-09-21T22:37:32+00:00,spatti@ensr.com,Land Use Categories and Constraints along the proposed Sun Devil Route,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/79.
+2001-09-24T12:56:36+00:00,jschmidt@ensr.com,RE: Further Strategic Planning - Environmental,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/80.
+2001-09-24T17:20:55+00:00,spatti@ensr.com,Navajo ROW costs,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/82.
+2001-09-24T20:24:21+00:00,teb.lokey@enron.com,FW: Sun Devil project,geaccone-t,inbox,maildir/geaccone-t/inbox/191.
+2001-09-24T22:14:06+00:00,tracy.geaccone@enron.com,FW: Sun Devil project,geaccone-t,deleted_items,maildir/geaccone-t/deleted_items/128.
+2001-09-25T15:10:18+00:00,doug.cebryk@enron.com,Sun Devil Estimate,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/85.
+2001-09-25T19:10:00+00:00,spatti@ensr.com,RE: Review Draft - Sundevil Fatal Flaw Analysis/Briefing Report,campbell-l,all_documents,maildir/campbell-l/all_documents/557.
+2001-09-25T23:10:00+00:00,spatti@ensr.com,RE: Review Draft - Sundevil Fatal Flaw Analysis/Briefing Report,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/88.
+2001-09-26T11:51:00+00:00,larry.campbell@enron.com,RE: Review Draft - Sundevil Fatal Flaw Analysis/Briefing Report,campbell-l,all_documents,maildir/campbell-l/all_documents/560.
+2001-09-26T15:03:45+00:00,maurice.gilbert@enron.com,RE: Salt storage,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/89.
+2001-09-26T16:08:39+00:00,ron.matthews@enron.com,Sun DEvil Expansion Project,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/908.
+2001-09-26T16:51:12+00:00,larry.campbell@enron.com,RE: Review Draft - Sundevil Fatal Flaw Analysis/Briefing Report,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/90.
+2001-09-27T13:35:57+00:00,ets <.nelson@enron.com>,EGS & Industry Mentions,lokey-t,inbox,maildir/lokey-t/inbox/243.
+2001-09-27T15:14:38+00:00,sarah.haden@enron.com,Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/91.
+2001-09-27T21:03:38+00:00,kimberly.watson@enron.com,FW: Sun Devil Open Season Results --CONFIDENTIAL--,watson-k,sent_items,maildir/watson-k/sent_items/355.
+2001-09-27T23:08:20+00:00,jalstad@ensr.com,Sun Devil Projet - Final Cash Flow Estimate; Alternative Analysis; and Agua Fria National Monument,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/93.
+2001-09-28T16:10:54+00:00,larry.campbell@enron.com,RE: Review Draft - Sundevil Fatal Flaw Analysis/Briefing Report,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/92.
+2001-09-28T19:41:02+00:00,kevin.hyatt@enron.com,No Sun Devil update meeting Monday 10/1,lokey-t,inbox,maildir/lokey-t/inbox/209.
+2001-09-28T23:42:15+00:00,eric.gadd@enron.com,Asset Development - Weekly Report,mccarty-d,inbox/alaska_gas,maildir/mccarty-d/inbox/alaska_gas/7.
+2001-10-01T22:04:21+00:00,lindy.donoho@enron.com,Transwestern Slides,donoho-l,sent_items,maildir/donoho-l/sent_items/36.
+2001-10-02T18:54:55+00:00,ets <.nelson@enron.com>,Sun Devil eBiz blurb,hyatt-k,personal,maildir/hyatt-k/personal/252.
+2001-10-03T16:10:31+00:00,ron.matthews@enron.com,Sun Devil Cost Reconciliation,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/95.
+2001-10-07T17:08:11+00:00,kimberly.watson@enron.com,RE: No Sun Devil update meeting Monday 10/1,watson-k,sent_items,maildir/watson-k/sent_items/377.
+2001-10-08T13:45:13+00:00,david.roensch@enron.com,Gallup Final Docs,watson-k,inbox,maildir/watson-k/inbox/183.
+2001-10-08T18:40:07+00:00,kimberly.watson@enron.com,FW: Gallup Final Docs,ybarbo-p,transwestern,maildir/ybarbo-p/transwestern/5.
+2001-10-08T19:26:17+00:00,kevin.hyatt@enron.com,Sun Devil meeting,lokey-t,inbox,maildir/lokey-t/inbox/144.
+2001-10-08T19:29:35+00:00,kevin.hyatt@enron.com,RE: No Sun Devil update meeting Monday 10/1,watson-k,deleted_items,maildir/watson-k/deleted_items/78.
+2001-10-08T22:24:59+00:00,kimberly.watson@enron.com,RE: No Sun Devil update meeting Monday 10/1,watson-k,sent_items,maildir/watson-k/sent_items/384.
+2001-10-08T22:33:13+00:00,kimberly.watson@enron.com,RE: No Sun Devil update meeting Monday 10/1,watson-k,sent_items,maildir/watson-k/sent_items/385.
+2001-10-08T23:04:16+00:00,eric.gadd@enron.com,Sun Devil,mccarty-d,deleted_items,maildir/mccarty-d/deleted_items/37.
+2001-10-08T23:22:56+00:00,tracy.geaccone@enron.com,RE: ETS SLIDES,geaccone-t,sent_items,maildir/geaccone-t/sent_items/82.
+2001-10-09T15:27:24+00:00,tracy.geaccone@enron.com,FW: ETS SLIDES,geaccone-t,sent_items,maildir/geaccone-t/sent_items/86.
+2001-10-09T15:27:57+00:00,tracy.geaccone@enron.com,FW: ETS SLIDES,geaccone-t,sent_items,maildir/geaccone-t/sent_items/87.
+2001-10-09T16:04:16+00:00,kimberly.watson@enron.com,FW: ETS SLIDES,watson-k,sent_items,maildir/watson-k/sent_items/391.
+2001-10-09T16:24:30+00:00,danny.mccarty@enron.com,FW: Sun Devil,mccarty-d,sent_items,maildir/mccarty-d/sent_items/43.
+2001-10-09T16:27:44+00:00,lindy.donoho@enron.com,RE: ETS SLIDES,donoho-l,sent_items,maildir/donoho-l/sent_items/25.
+2001-10-09T20:23:19+00:00,tracy.geaccone@enron.com,FW: ETS SLIDES,watson-k,deleted_items,maildir/watson-k/deleted_items/66.
+2001-10-10T15:01:20+00:00,steven.harris@enron.com,RE: Sun Devil,mccarty-d,inbox/tw,maildir/mccarty-d/inbox/tw/1.
+2001-10-15T15:24:42+00:00,kevin.hyatt@enron.com,Location change - Sun Devil weekly meeting,lokey-t,deleted_items,maildir/lokey-t/deleted_items/55.
+2001-10-15T15:46:16+00:00,teb.lokey@enron.com,FW: Location change - Sun Devil weekly meeting,lokey-t,sent_items,maildir/lokey-t/sent_items/13.
+2001-10-15T19:16:08+00:00,kevin.hyatt@enron.com,Revised meeting location for Sun Devil update (again),lokey-t,deleted_items,maildir/lokey-t/deleted_items/53.
+2001-10-15T19:26:12+00:00,teb.lokey@enron.com,FW: Revised meeting location for Sun Devil update (again),lokey-t,sent_items,maildir/lokey-t/sent_items/12.
+2001-10-17T14:34:34+00:00,blair.lichtenwalter@enron.com,Levelized Sun Devil Rates,lokey-t,inbox,maildir/lokey-t/inbox/104.
+2001-10-22T12:11:02+00:00,susan.wadle@enron.com,Sun Devil Meeting,watson-k,inbox,maildir/watson-k/inbox/228.
+2001-10-22T14:15:27+00:00,susan.wadle@enron.com,EB15C1 for Monday's Sun Devil Meeting from 3-4,lokey-t,inbox,maildir/lokey-t/inbox/92.
+2001-10-22T14:25:14+00:00,teb.lokey@enron.com,RE: EB15C1 for Monday's Sun Devil Meeting from 3-4,lokey-t,sent_items,maildir/lokey-t/sent_items/8.
+2001-10-22T15:58:54+00:00,kimberly.watson@enron.com,RE: Sun Devil Meeting,watson-k,sent_items,maildir/watson-k/sent_items/479.
+2001-10-22T15:59:20+00:00,kimberly.watson@enron.com,RE: Sun Devil Meeting,watson-k,sent_items,maildir/watson-k/sent_items/480.
+2001-10-22T16:11:17+00:00,lorraine.lindberg@enron.com,RE: TW Salt Dome Storage,watson-k,inbox,maildir/watson-k/inbox/235.
+2001-10-22T18:58:40+00:00,kimberly.watson@enron.com,Tentative: Sun Devil Meeting in EB1336 - Kevin Hyatt hosting,watson-k,sent_items,maildir/watson-k/sent_items/484.
+2001-10-22T19:08:19+00:00,teb.lokey@enron.com,FW: EB15C1 for Monday's Sun Devil Meeting from 3-4,lokey-t,sent_items,maildir/lokey-t/sent_items/7.
+2001-10-24T16:50:12+00:00,ron.matthews@enron.com,Mainline Expansion Scenarios,harris-s,deleted_items,maildir/harris-s/deleted_items/208.
+2001-10-24T21:19:54+00:00,tdickers@westerngas.com,wrong number,hyatt-k,inbox,maildir/hyatt-k/inbox/31.
+2001-10-24T21:58:44+00:00,rod.hayslett@enron.com,"Kevin Hyatt, J.Centilli re Rates Struc for Sun Devil",hayslett-r,sent_items,maildir/hayslett-r/sent_items/27.
+2001-10-24T22:10:01+00:00,tracy.geaccone@enron.com,"Accepted: Kevin Hyatt, J.Centilli re Rates Struc for Sun Devil",geaccone-t,sent_items,maildir/geaccone-t/sent_items/187.
+2001-10-25T14:32:29+00:00,kevin.hyatt@enron.com,RE: wrong number,hyatt-k,sent_items,maildir/hyatt-k/sent_items/249.
+2001-10-25T14:41:02+00:00,kevin.hyatt@enron.com,RE: Sun Devil Weekly Meeting,hyatt-k,sent_items,maildir/hyatt-k/sent_items/250.
+2001-10-26T15:14:07+00:00,kevin.hyatt@enron.com,Conference speaker confirmed,hyatt-k,sent_items,maildir/hyatt-k/sent_items/256.
+2001-10-26T21:39:58+00:00,kevin.hyatt@enron.com,weekly update 10/26,hyatt-k,sent_items,maildir/hyatt-k/sent_items/260.
+2001-10-26T21:50:33+00:00,kevin.hyatt@enron.com,Sun Devil Talking Points for Albuquerque,hyatt-k,sent_items,maildir/hyatt-k/sent_items/261.
+2001-10-29T18:30:40+00:00,kevin.hyatt@enron.com,postponed Sun Devil update for Monday 10/29,lokey-t,inbox,maildir/lokey-t/inbox/5.
+2001-10-29T19:40:24+00:00,eric.gadd@enron.com,SUN DEVIL MTG. Cost Allocation and Rate Design,lokey-t,inbox,maildir/lokey-t/inbox/4.
+2001-10-29T21:15:13+00:00,steven.harris@enron.com,RE: TransPecos,harris-s,deleted_items,maildir/harris-s/deleted_items/289.
+2001-10-29T21:19:04+00:00,eric.gadd@enron.com,FW: Sun Devil Mtg. - Cost allocation and Rate design,harris-s,inbox,maildir/harris-s/inbox/51.
+2001-10-30T17:29:12+00:00,eric.gadd@enron.com,Sun Devil,hyatt-k,inbox,maildir/hyatt-k/inbox/33.
+2001-10-30T21:57:46+00:00,kevin.hyatt@enron.com,FW: Sun Devil MOU Draft1,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/590.
+2001-11-02T19:04:35+00:00,kevin.hyatt@enron.com,weekly update 11/2,hyatt-k,sent_items,maildir/hyatt-k/sent_items/272.
+2001-11-07T14:04:55+00:00,m..schmidt@enron.com,Enron Mentions,dasovich-j,inbox,maildir/dasovich-j/inbox/1561.
+2001-11-07T21:51:10+00:00,kevin.hyatt@enron.com,Sun Devil Fuel,hyatt-k,sent_items,maildir/hyatt-k/sent_items/280.
+2001-11-07T22:06:19+00:00,kevin.hyatt@enron.com,Sun Devil Fuel,hyatt-k,sent_items,maildir/hyatt-k/sent_items/281.
+2001-11-07T22:20:44+00:00,kevin.hyatt@enron.com,Sun Devil delivery pressure,hyatt-k,sent_items,maildir/hyatt-k/sent_items/283.
+2001-11-08T14:11:32+00:00,ron.matthews@enron.com,RE: Sun Devil delivery pressure,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/100.
+2001-11-08T18:09:54+00:00,kevin.hyatt@enron.com,RE: Sun Devil delivery pressure,hyatt-k,sent_items,maildir/hyatt-k/sent_items/285.
+2001-11-08T23:23:13+00:00,kevin.hyatt@enron.com,Weekly update 11/9,hyatt-k,sent_items,maildir/hyatt-k/sent_items/288.
+2001-11-08T23:27:10+00:00,kevin.hyatt@enron.com,Sun Devil update meeting Monday 11/12 cancelled,hyatt-k,sent_items,maildir/hyatt-k/sent_items/289.
+2001-11-08T23:37:10+00:00,kevin.hyatt@enron.com,SFV Rate Design for Sun Devil,hyatt-k,sent_items,maildir/hyatt-k/sent_items/290.
+2001-11-09T13:14:33+00:00,kimberly.watson@enron.com,RE: Sun Devil update meeting Monday 11/12 cancelled,watson-k,sent_items,maildir/watson-k/sent_items/946.
+2001-11-09T22:15:08+00:00,v.dickerson@enron.com,SW Pipeline Corp.,hyatt-k,inbox,maildir/hyatt-k/inbox/38.
+2001-11-12T15:57:19+00:00,eric.gadd@enron.com,RE: SFV Rate Design for Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/97.
+2001-11-13T22:12:28+00:00,ron.matthews@enron.com,Sun Devil Project - Fuel Study,hyatt-k,inbox,maildir/hyatt-k/inbox/40.
+2001-11-14T21:34:47+00:00,kevin.hyatt@enron.com,Sun Devil to Panda line pressure,hyatt-k,sent_items,maildir/hyatt-k/sent_items/301.
+2001-11-15T13:55:21+00:00,maurice.gilbert@enron.com,FW: Salt storage,hyatt-k,projects,maildir/hyatt-k/projects/55.
+2001-11-16T22:38:06+00:00,eric.gadd@enron.com,Re: FW: Sun Devil/Sonoran Pipeline,hyatt-k,inbox,maildir/hyatt-k/inbox/42.
+2001-11-17T00:59:54+00:00,eric.gadd@enron.com,Asset development weekly letter,mccarty-d,inbox/asset_development,maildir/mccarty-d/inbox/asset_development/1.
+2001-11-17T01:10:49+00:00,david.roensch@enron.com,FW: TW Waste Heat Recovery Projects,watson-k,inbox,maildir/watson-k/inbox/514.
+2001-11-19T20:33:35+00:00,kevin.hyatt@enron.com,Sun Devil Update no meeting 11/19 or 11/26,hyatt-k,sent_items,maildir/hyatt-k/sent_items/309.
+2001-11-26T19:14:46+00:00,v.dickerson@enron.com,FW: Sun Devil/Sonoran Pipeline,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/104.
+2001-11-26T20:21:57+00:00,doug.cebryk@enron.com,RE: Sun Devil meeting is on for 11/26 3pm in 15c1,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/554.
+2001-11-27T14:32:35+00:00,susan.wadle@enron.com,PLEASE NOTE!!!!!,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/576.
+2001-11-27T15:38:19+00:00,v.dickerson@enron.com,Meeting w/ Rob Kilmer,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/575.
+2001-11-27T15:55:14+00:00,lorraine.lindberg@enron.com,RE: Confidentiality Agreement,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/99.
+2001-11-27T19:57:59+00:00,kevin.hyatt@enron.com,CONFIDENTIAL: Enron Sun Devil Term sheet,hyatt-k,sent_items,maildir/hyatt-k/sent_items/322.
+2001-11-27T20:42:15+00:00,rkboone@duke-energy.com,Re: CONFIDENTIAL: Enron Sun Devil Term sheet,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/610.
+2001-11-27T21:21:55+00:00,kevin.hyatt@enron.com,Duke Energy update,hyatt-k,sent_items,maildir/hyatt-k/sent_items/323.
+2001-11-28T14:41:00+00:00,kevin.hyatt@enron.com,FW: CONFIDENTIAL: Enron Sun Devil Term sheet,hyatt-k,sent_items,maildir/hyatt-k/sent_items/325.
+2001-11-29T20:40:13+00:00,michelle.lokay@enron.com,RE: Sun Devil to Panda line pressure,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/1630.
+2001-12-03T16:27:47+00:00,tim.murphy@elpaso.com,FW: The Five Levels of Drinking,whitt-m,inbox,maildir/whitt-m/inbox/69.
+2001-12-04T14:49:37+00:00,kevin.hyatt@enron.com,Confidentiality Agrmt w/ NBPL,rapp-b,inbox,maildir/rapp-b/inbox/174.
+2001-12-10T17:19:01+00:00,kimberly.watson@enron.com,RE: Financing Arrangements,watson-k,sent_items,maildir/watson-k/sent_items/517.
+2001-12-10T17:23:23+00:00,robert.guthrie@enron.com,RE: Sun Devil Pre-paid contracts,hyatt-k,inbox,maildir/hyatt-k/inbox/1.
+2001-12-11T22:06:56+00:00,kevin.hyatt@enron.com,FW: Sun Devil Pipeline L.P.1.ppt,hyatt-k,sent_items,maildir/hyatt-k/sent_items/8.
+2001-12-13T02:38:46+00:00,kay.miller@enron.com,RE: List of potential impacts to NNG if TW or NNG is included in a Bankruptcy Filing.,mccarty-d,inbox/tw,maildir/mccarty-d/inbox/tw/8.
+2001-12-14T15:38:55+00:00,kevin.hyatt@enron.com,RE: Resume,hyatt-k,sent_items,maildir/hyatt-k/sent_items/18.
+2001-12-17T18:50:12+00:00,kevin.hyatt@enron.com,sun devil weekly meeting update,lokey-t,inbox,maildir/lokey-t/inbox/615.
+2001-12-17T19:47:30+00:00,susan.wadle@enron.com,RE: sun devil weekly meeting update,lokey-t,inbox,maildir/lokey-t/inbox/617.
+2001-12-19T07:13:54+00:00,kevin.hyatt@enron.com,TW fuel value at risk,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/63.
+2001-12-21T02:40:35+00:00,eric.gadd@enron.com,Asset Development - Weekly letter,mccarty-d,deleted_items,maildir/mccarty-d/deleted_items/278.
+2001-12-21T02:58:16+00:00,eric.gadd@enron.com,FW: 2001 Year-end Accomplishments,mccarty-d,inbox/2001_prc_ets_mid_year,maildir/mccarty-d/inbox/2001_prc_ets_mid_year/9.
+2001-12-21T17:12:57+00:00,eric.gadd@enron.com,Fw: RE: Meeting with APS,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/31.
+2002-01-03T22:06:25+00:00,kevin.hyatt@enron.com,Weekly Update 1/4,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/108.
+2002-01-03T22:19:00+00:00,kevin.hyatt@enron.com,Sun Devil Pipeline storage service,schoolcraft-d,inbox,maildir/schoolcraft-d/inbox/41.
+2002-01-04T19:31:31+00:00,kimberly.watson@enron.com,RE: Trans Pecos Meeting,watson-k,sent_items,maildir/watson-k/sent_items/586.
+2002-01-06T20:12:56+00:00,eric.gadd@enron.com,Sun Devil,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/39.
+2002-01-07T15:33:22+00:00,ron.matthews@enron.com,Sun Devil Alterative - Revision #10,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/116.
+2002-01-07T16:30:00+00:00,ron.matthews@enron.com,Sun Devil Design Conditions,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/115.
+2002-01-07T20:21:14+00:00,kevin.hyatt@enron.com,Sun Devil Update moved to Tues 3:30 pm 15c1,lokey-t,inbox,maildir/lokey-t/inbox/698.
+2002-01-07T21:02:41+00:00,doug.cebryk@enron.com,RE: Sun Devil Alterative - Revision #10,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/237.
+2002-01-09T01:33:23+00:00,kevin.hyatt@enron.com,Agenda for meeting on Thursday with Tom Carlson,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/58.
+2002-01-10T19:21:09+00:00,bruce.tuttle@enron.com,Sun Devil conf call at 9:00 am Friday 01-11,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/24.
+2002-01-11T14:52:41+00:00,kevin.hyatt@enron.com,RE: Sun Devil conf call at 9:00 am Friday 01-11,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/57.
+2002-01-11T20:11:13+00:00,kevin.hyatt@enron.com,weekly update 1/11,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/107.
+2002-01-14T19:29:22+00:00,kevin.hyatt@enron.com,Sun Devil update moved to tues 1/15,lokey-t,inbox,maildir/lokey-t/inbox/762.
+2002-01-14T19:44:26+00:00,kevin.hyatt@enron.com,Sun Devil levelized accounting and FASB,lokey-t,inbox,maildir/lokey-t/inbox/763.
+2002-01-16T22:03:06+00:00,kevin.hyatt@enron.com,weekly Sun Devil update meeting,lokey-t,inbox,maildir/lokey-t/inbox/795.
+2002-01-16T22:07:18+00:00,bruce.tuttle@enron.com,Sun Devil Structure thing,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/125.
+2002-01-17T13:21:46+00:00,ron.matthews@enron.com,RE: weekly Sun Devil update meeting,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/106.
+2002-01-20T19:50:59+00:00,reefrashman@houston.rr.com,Fw: Message from Marine Recon in Afganistan,semperger-c,deleted_items,maildir/semperger-c/deleted_items/184.
+2002-01-23T00:02:51+00:00,kevin.hyatt@enron.com,FERC application cost for Sun Devil,hyatt-k,sent_items,maildir/hyatt-k/sent_items/49.
+2002-01-23T17:12:29+00:00,doug.cebryk@enron.com,RE: FERC application cost for Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/110.
+2002-01-23T19:34:06+00:00,a..howard@enron.com,TransPecos and Sun Devil,watson-k,e_mail_bin,maildir/watson-k/e_mail_bin/326.
+2002-01-23T19:42:09+00:00,kimberly.watson@enron.com,RE: TransPecos and Sun Devil,watson-k,sent_items,maildir/watson-k/sent_items/677.
+2002-01-23T19:45:55+00:00,a..howard@enron.com,RE: TransPecos and Sun Devil,watson-k,e_mail_bin,maildir/watson-k/e_mail_bin/325.
+2002-01-23T19:56:21+00:00,kimberly.watson@enron.com,RE: TransPecos and Sun Devil,watson-k,sent_items,maildir/watson-k/sent_items/678.
+2002-01-24T15:27:55+00:00,eric.gadd@enron.com,RE: TransPecos and Sun Devil,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/163.
+2002-01-24T15:46:10+00:00,kevin.hyatt@enron.com,SD Mgmt update2 Dec-01.ppt,hyatt-k,sent_items,maildir/hyatt-k/sent_items/54.
+2002-01-25T15:29:44+00:00,kevin.hyatt@enron.com,Weekly update 1/25,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/111.
+2002-01-25T15:35:03+00:00,kevin.hyatt@enron.com,FW: Sun Devil Weekly update 1/25,hyatt-k,sent_items,maildir/hyatt-k/sent_items/56.
+2002-01-28T16:24:54+00:00,a..howard@enron.com,ArcLight conf call,watson-k,e_mail_bin,maildir/watson-k/e_mail_bin/324.
+2002-01-28T21:31:20+00:00,kimberly.watson@enron.com,RE: ArcLight conf call,watson-k,sent_items,maildir/watson-k/sent_items/698.
+2002-01-29T21:06:04+00:00,kimberly.watson@enron.com,RE: ArcLight conf call,watson-k,sent_items,maildir/watson-k/sent_items/712.
+2002-01-29T21:54:58+00:00,a..howard@enron.com,RE: ArcLight conf call,watson-k,e_mail_bin,maildir/watson-k/e_mail_bin/323.
+2002-01-29T22:49:03+00:00,ron.matthews@enron.com,Sun Devil Cases,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/112.
+2002-01-30T12:44:56+00:00,eric.gadd@enron.com,Updated: Sun Devil Rates and Accounting meeting with Eric Gadd - please advise of your availability to Susan X31878 or return invitation,lokey-t,inbox,maildir/lokey-t/inbox/909.
+2002-01-31T00:00:12+00:00,a..howard@enron.com,TW project information,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/217.
+2002-01-31T14:22:07+00:00,kevin.hyatt@enron.com,RE: TW project information,hyatt-k,sent_items,maildir/hyatt-k/sent_items/59.
+2002-01-31T14:23:35+00:00,a..howard@enron.com,RE: TW project information,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/219.
+2002-01-31T17:48:47+00:00,kimberly.watson@enron.com,FW: TW project information,watson-k,sent_items,maildir/watson-k/sent_items/718.
+2002-01-31T18:35:33+00:00,kevin.hyatt@enron.com,Sun Devil,hyatt-k,sent_items,maildir/hyatt-k/sent_items/60.
+2002-01-31T19:05:15+00:00,a..howard@enron.com,Re: Sun Devil,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/236.
+2002-01-31T20:25:32+00:00,ron.matthews@enron.com,Sun Devil Expansion Options,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/118.
+2002-01-31T21:08:50+00:00,a..howard@enron.com,RE: Sun Devil,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/235.
+2002-01-31T23:00:02+00:00,kevin.hyatt@enron.com,meet w/ E Gadd on new Sun Devil case economics,hyatt-k,sent_items,maildir/hyatt-k/sent_items/62.
+2002-02-01T17:39:28+00:00,kevin.hyatt@enron.com,Sun Devil update 2/1,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/113.
+2002-02-01T19:27:17+00:00,kevin.hyatt@enron.com,Sun Devil Pipeline,hyatt-k,sent_items,maildir/hyatt-k/sent_items/63.
+2002-02-01T20:58:18+00:00,a..howard@enron.com,Sun Devil,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/234.
+2002-02-01T21:00:24+00:00,kevin.hyatt@enron.com,RE: Sun Devil,hyatt-k,sent_items,maildir/hyatt-k/sent_items/64.
+2002-02-04T20:57:25+00:00,kevin.hyatt@enron.com,Revised Sun Devil term sheet,hyatt-k,sent_items,maildir/hyatt-k/sent_items/68.
+2002-02-05T17:17:25+00:00,kevin.hyatt@enron.com,Sun Devil meeting today cancelled,lokey-t,inbox,maildir/lokey-t/inbox/956.
+2002-02-05T19:31:36+00:00,kevin.hyatt@enron.com,SD model,hyatt-k,sent_items,maildir/hyatt-k/sent_items/72.
+2002-02-05T21:18:09+00:00,a..howard@enron.com,Re: SD model,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/255.
+2002-02-05T22:19:57+00:00,kevin.hyatt@enron.com,RE: SD model,hyatt-k,sent_items,maildir/hyatt-k/sent_items/73.
+2002-02-08T16:25:44+00:00,kevin.hyatt@enron.com,FW: Sun Devil Pipeline - open season,hyatt-k,sent_items,maildir/hyatt-k/sent_items/76.
+2002-02-08T20:29:39+00:00,kevin.hyatt@enron.com,FW: ANNUAL NORTH AMERICAN SUPPLY MOVEMENT,hyatt-k,sent_items,maildir/hyatt-k/sent_items/77.
+2002-02-08T20:38:04+00:00,eric.gadd@enron.com,RE: ANNUAL NORTH AMERICAN SUPPLY MOVEMENT,hyatt-k,market_intel,maildir/hyatt-k/market_intel/41.
+2002-02-11T14:19:24+00:00,kevin.hyatt@enron.com,vacation day,hyatt-k,sent_items,maildir/hyatt-k/sent_items/83.
+2002-02-11T16:37:06+00:00,kevin.hyatt@enron.com,Az Public Service update on Sun Devil,hyatt-k,sent_items,maildir/hyatt-k/sent_items/84.
+2002-02-11T17:43:55+00:00,eric.gadd@enron.com,RE: vacation day,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/281.
+2002-02-11T18:06:45+00:00,kevin.hyatt@enron.com,RE: Hello,hyatt-k,sent_items,maildir/hyatt-k/sent_items/87.
+2002-02-11T19:09:57+00:00,djunus2000@yahoo.com,RE: Hello,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/287.
+2002-02-11T19:54:01+00:00,kevin.hyatt@enron.com,RE: Hello,hyatt-k,sent_items,maildir/hyatt-k/sent_items/90.
+2002-02-11T20:19:38+00:00,eric.gadd@enron.com,RE: Az Public Service update on Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/124.
+2002-02-11T20:39:32+00:00,kevin.hyatt@enron.com,Arizona Public Service & Sun Devil,hyatt-k,sent_items,maildir/hyatt-k/sent_items/91.
+2002-02-11T21:39:53+00:00,kevin.hyatt@enron.com,TW Sun Devil open season,hyatt-k,sent_items,maildir/hyatt-k/sent_items/92.
+2002-02-12T00:12:54+00:00,eric.gadd@enron.com,Sun Devil Capex,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/298.
+2002-02-14T21:05:35+00:00,eric.gadd@enron.com,RE: sun devil shipper credit proposal,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/121.
+2002-02-14T21:48:58+00:00,kevin.hyatt@enron.com,weekly update 2/15,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/120.
+2002-02-14T21:53:05+00:00,steven.harris@enron.com,RE: weekly update 2/15,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/332.
+2002-02-19T15:01:25+00:00,kevin.hyatt@enron.com,FW: weekly update 2/15,hyatt-k,sent_items,maildir/hyatt-k/sent_items/116.
+2002-02-19T18:51:01+00:00,eric.gadd@enron.com,Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/142.
+2002-02-19T19:12:55+00:00,kevin.hyatt@enron.com,Sun Devil meeting,hyatt-k,sent_items,maildir/hyatt-k/sent_items/123.
+2002-02-19T19:12:58+00:00,kimberly.watson@enron.com,Out of Office AutoReply: Sun Devil meeting,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/345.
+2002-02-20T04:38:54+00:00,eric.gadd@enron.com,Re: Sun Devil meeting,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/348.
+2002-02-20T15:04:29+00:00,james.centilli@enron.com,Horsepower Requirements,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/127.
+2002-02-20T16:00:01+00:00,ron.matthews@enron.com,Sun Devil Btu Content,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/356.
+2002-02-20T16:22:52+00:00,kevin.hyatt@enron.com,Sun Devil backhaul rate to Phoenix,hyatt-k,sent_items,maildir/hyatt-k/sent_items/124.
+2002-02-20T16:26:14+00:00,james.centilli@enron.com,RE: Sun Devil backhaul rate to Phoenix,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/355.
+2002-02-20T16:30:34+00:00,kevin.hyatt@enron.com,RE: Sun Devil backhaul rate to Phoenix,hyatt-k,sent_items,maildir/hyatt-k/sent_items/125.
+2002-02-20T17:04:19+00:00,kevin.hyatt@enron.com,RE: Sun Devil Btu Content,hyatt-k,sent_items,maildir/hyatt-k/sent_items/126.
+2002-02-20T17:14:53+00:00,susan.wadle@enron.com,Invitation to a Sun Devil Meeting 2/21 at 1:30,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/358.
+2002-02-20T21:57:07+00:00,ron.matthews@enron.com,FW: Sun Devil Fuel Use - Revised 02/20/02,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/126.
+2002-02-21T15:40:20+00:00,susan.wadle@enron.com,RE: Invitation to a Sun Devil Meeting 2/21 at 1:30,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/375.
+2002-02-25T13:49:50+00:00,eric.gadd@enron.com,Sun Devil - Fuel Retention,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/421.
+2002-02-26T22:20:28+00:00,james.centilli@enron.com,RE: Sun Devil,donoho-l,inbox/junk_file,maildir/donoho-l/inbox/junk_file/360.
+2002-02-26T22:54:55+00:00,lindy.donoho@enron.com,RE: Sun Devil,donoho-l,sent_items,maildir/donoho-l/sent_items/136.
+2002-02-26T22:56:57+00:00,eric.gadd@enron.com,RE: Sun Devil,donoho-l,inbox/junk_file,maildir/donoho-l/inbox/junk_file/358.
+2002-02-26T22:58:50+00:00,eric.gadd@enron.com,FW: Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/141.
+2002-02-26T23:10:49+00:00,jeanette.doll@enron.com,FW: Sun Devil Surcharges,donoho-l,inbox/junk_file,maildir/donoho-l/inbox/junk_file/357.
+2002-02-26T23:43:42+00:00,eric.gadd@enron.com,Sun Devil - Pinnacle West term sheet,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/128.
+2002-02-27T16:21:50+00:00,kevin.hyatt@enron.com,RE: Sun Devil - Pinnacle West term sheet,hyatt-k,sent_items,maildir/hyatt-k/sent_items/156.
+2002-02-27T21:13:45+00:00,eric.gadd@enron.com,RE: Electric Power Conference 2002,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/433.
+2002-02-27T22:20:14+00:00,kevin.hyatt@enron.com,FW: Electric Power Conference 2002,hyatt-k,sent_items,maildir/hyatt-k/sent_items/162.
+2002-02-28T15:18:47+00:00,eric.gadd@enron.com,Sun Devil - project model,hyatt-k,inbox,maildir/hyatt-k/inbox/11.
+2002-02-28T15:39:45+00:00,eric.gadd@enron.com,Sun Devil - next steps,hyatt-k,inbox,maildir/hyatt-k/inbox/12.
+2002-02-28T17:18:32+00:00,paul.rehrig@harrisgroup.com,Sun Devil Expansion,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/446.
+2002-02-28T20:05:25+00:00,eric.gadd@enron.com,FW: Sun Devil,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/445.
+2002-02-28T20:06:46+00:00,eric.gadd@enron.com,FW: Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/130.
+2002-02-28T20:28:28+00:00,kevin.hyatt@enron.com,FW: Sun Devil,hyatt-k,sent_items,maildir/hyatt-k/sent_items/166.
+2002-02-28T21:01:38+00:00,kevin.hyatt@enron.com,RE: Sun Devil Expansion,hyatt-k,sent_items,maildir/hyatt-k/sent_items/167.
+2002-03-01T13:55:02+00:00,ron.matthews@enron.com,RE: Sun Devil - ambient temperature affect on pipeline capacity,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/131.
+2002-03-01T14:01:57+00:00,kevin.hyatt@enron.com,RE: Electric Power Conference 2002 - St. Louis,hyatt-k,sent_items,maildir/hyatt-k/sent_items/169.
+2002-03-01T16:11:42+00:00,kevin.hyatt@enron.com,ETS Asset Development weekly update - 3/1/02,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/132.
+2002-03-01T16:12:28+00:00,kevin.hyatt@enron.com,FW: ETS Asset Development weekly update - 3/1/02,hyatt-k,sent_items,maildir/hyatt-k/sent_items/170.
+2002-03-01T20:30:10+00:00,lindy.donoho@enron.com,RE: TW business plan,donoho-l,sent_items,maildir/donoho-l/sent_items/141.
+2002-03-04T17:05:23+00:00,kevin.hyatt@enron.com,TW Sun Devil Project,hyatt-k,sent_items,maildir/hyatt-k/sent_items/178.
+2002-03-05T16:46:05+00:00,kevin.hyatt@enron.com,FW: Transwestern Sun Devil Project,hyatt-k,sent_items,maildir/hyatt-k/sent_items/185.
+2002-03-05T16:47:14+00:00,kevin.hyatt@enron.com,FW: Sun Devil Cost Recovery Model,hyatt-k,sent_items,maildir/hyatt-k/sent_items/186.
+2002-03-08T15:07:39+00:00,ron.matthews@enron.com,Sun Devil Fuel Use - 1000 MMcf/d Expansion Scenario,hyatt-k,inbox,maildir/hyatt-k/inbox/15.
+2002-03-08T16:51:04+00:00,kevin.hyatt@enron.com,weekly update 3/8,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/134.
+2002-03-08T17:03:55+00:00,e..rosenberg@enron.com,FW: Sun Devil Cost Sheet,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/137.
+2002-03-08T17:05:17+00:00,eric.gadd@enron.com,"Sun Devil - ""to do"" list",hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/135.
+2002-03-08T21:20:32+00:00,ron.matthews@enron.com,RE: Sun Devil Cost Sheet,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/147.
+2002-03-09T00:24:31+00:00,kevin.hyatt@enron.com,Sun Devil project costs,hyatt-k,sent_items,maildir/hyatt-k/sent_items/201.
+2002-03-11T19:45:53+00:00,ron.matthews@enron.com,RE: Sun Devil Cost Sheet,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/148.
+2002-03-14T19:59:27+00:00,kevin.hyatt@enron.com,RE: Sun Devil presentation,hyatt-k,sent_items,maildir/hyatt-k/sent_items/206.
+2002-03-15T17:40:24+00:00,kevin.hyatt@enron.com,Weekly update 3/15,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/140.
+2002-03-18T19:50:03+00:00,kevin.hyatt@enron.com,SouthWest Gas ROW,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/145.
+2002-03-18T21:15:57+00:00,eric.gadd@enron.com,FW: Sun Devil Cost Sheet,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/146.
+2002-03-19T13:52:03+00:00,susan.wadle@enron.com,RE: Sun Devil Cost Sheet,hyatt-k,inbox,maildir/hyatt-k/inbox/19.
+2002-03-22T13:56:29+00:00,kevin.hyatt@enron.com,RE: El Paso Full Requirements Customers,hyatt-k,sent_items,maildir/hyatt-k/sent_items/224.
+2002-03-25T20:26:27+00:00,lorraine.lindberg@enron.com,FW: SouthWest Gas ROW,donoho-l,inbox,maildir/donoho-l/inbox/218.

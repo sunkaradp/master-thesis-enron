@@ -1,0 +1,156 @@
+date_utc,sender,subject,mailbox,folder,path
+2000-06-14T07:25:00+00:00,mbaldwin@igservice.com,RE: Late Exhibit Draft,scott-s,all_documents,maildir/scott-s/all_documents/350.
+2000-06-27T16:22:00+00:00,jeffery.fawcett@enron.com,"Caithness Big Sandy, LLC. Project",lokay-m,all_documents,maildir/lokay-m/all_documents/76.
+2000-06-27T17:15:00+00:00,drew.fossum@enron.com,"Re: Caithness Big Sandy, LLC. Project",fossum-d,all_documents,maildir/fossum-d/all_documents/1125.
+2000-06-28T08:57:00+00:00,drew.fossum@enron.com,"Re: Caithness Big Sandy, LLC. Project",fossum-d,all_documents,maildir/fossum-d/all_documents/368.
+2000-07-21T12:36:00+00:00,jeffery.fawcett@enron.com,Caithness Big Sandy LLC,lokay-m,all_documents,maildir/lokay-m/all_documents/192.
+2000-07-21T16:15:00+00:00,susan.scott@enron.com,Caithness Big Sandy LLC,scott-s,all_documents,maildir/scott-s/all_documents/463.
+2000-07-23T21:59:00+00:00,drew.fossum@enron.com,Re: Caithness Big Sandy LLC,fossum-d,all_documents,maildir/fossum-d/all_documents/420.
+2000-07-26T16:06:00+00:00,susan.scott@enron.com,Re: Caithness Big Sandy LLC,scott-s,all_documents,maildir/scott-s/all_documents/472.
+2000-07-27T15:04:00+00:00,lorna.brennan@enron.com,Southern Trails Receives Final Approval,lokay-m,all_documents,maildir/lokay-m/all_documents/222.
+2000-08-02T09:19:00+00:00,kevin.hyatt@enron.com,Strategy Meeting today at 2pm,lokay-m,all_documents,maildir/lokay-m/all_documents/247.
+2000-10-17T14:40:00+00:00,susan.scott@enron.com,Questar Southern Trails,scott-s,all_documents,maildir/scott-s/all_documents/621.
+2000-10-26T10:44:00+00:00,susan.scott@enron.com,Southern Trails,scott-s,all_documents,maildir/scott-s/all_documents/643.
+2000-10-26T10:54:00+00:00,susan.scott@enron.com,Questar Southern Trails,scott-s,all_documents,maildir/scott-s/all_documents/644.
+2000-11-07T12:49:00+00:00,roger.yang@enron.com,Re: Fwd: SoCalGas' Response to Protests/Comments to its AL 2966,dasovich-j,all_documents,maildir/dasovich-j/all_documents/3135.
+2000-11-07T13:26:00+00:00,douglass@arterhadden.com,Fwd: SoCalGas' Response to Protests/Comments to its AL 2966,dasovich-j,all_documents,maildir/dasovich-j/all_documents/3133.
+2001-01-02T13:17:00+00:00,andrew.miles@enron.com,Southern Trails,griffith-j,all_documents,maildir/griffith-j/all_documents/148.
+2001-01-08T12:04:00+00:00,andrew.miles@enron.com,Re: Southern Trails,griffith-j,all_documents,maildir/griffith-j/all_documents/177.
+2001-01-21T20:38:00+00:00,pmadpr@worldnet.att.net,PowerMarketers.com Daily Power Report for 22 January 2001,symes-k,all_documents,maildir/symes-k/all_documents/1211.
+2001-02-07T04:22:00+00:00,jeffery.fawcett@enron.com,Big Sandy Project,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/599.
+2001-03-13T08:38:00+00:00,elliot.mainzer@enron.com,Yellowstone Ski Traverse - Update from Leg 4,symes-k,all_documents,maildir/symes-k/all_documents/2438.
+2001-03-30T16:31:04+00:00,jeffery.fawcett@enron.com,Big Sandy Project,hyatt-k,deleted_items,maildir/hyatt-k/deleted_items/602.
+2001-04-01T19:09:00+00:00,drew.fossum@enron.com,Re: Big Sandy Project,fossum-d,all_documents,maildir/fossum-d/all_documents/1703.
+2001-04-02T05:09:00+00:00,drew.fossum@enron.com,Re: Big Sandy Project,fossum-d,_sent_mail,maildir/fossum-d/_sent_mail/1290.
+2001-04-02T08:29:00+00:00,ann.schmidt@enron.com,Enron Mentions - 04/02/01,dasovich-j,all_documents,maildir/dasovich-j/all_documents/10539.
+2001-04-02T09:35:00+00:00,ann.schmidt@enron.com,Enron Mentions - 03/31/01 - 04/01/01,dasovich-j,all_documents,maildir/dasovich-j/all_documents/10540.
+2001-04-02T10:05:00+00:00,miyung.buster@enron.com,Energy Issues,kean-s,all_documents,maildir/kean-s/all_documents/5355.
+2001-04-27T10:18:00+00:00,shelley.corman@enron.com,RE: Some Background on California Gas Price Spikes--The Other Side of the Story,kean-s,all_documents,maildir/kean-s/all_documents/5086.
+2001-04-30T17:38:00+00:00,owner-eveningmba@haas.berkeley.edu,Janet Yellen Named to the Academy of Arts and Sciences,dasovich-j,all_documents,maildir/dasovich-j/all_documents/11890.
+2001-05-01T18:48:18+00:00,jeffery.fawcett@enron.com,Big Sandy Project pressure information,hyatt-k,projects,maildir/hyatt-k/projects/28.
+2001-05-07T20:12:43+00:00,lorna.brennan@enron.com,"Questar Holding 3 Open Seasons, North, South and Storage",hyatt-k,market_intel,maildir/hyatt-k/market_intel/14.
+2001-05-07T20:27:19+00:00,lorna.brennan@enron.com,Another California Pipeline Expansion Plan Announced by PG&E Northwest,hyatt-k,market_intel,maildir/hyatt-k/market_intel/13.
+2001-05-10T20:17:09+00:00,lindy.donoho@enron.com,ST Confidentiality Agreement,hyatt-k,projects,maildir/hyatt-k/projects/30.
+2001-05-11T09:38:33+00:00,eric.gadd@enron.com,Re: Pacer Pipeline,hyatt-k,projects,maildir/hyatt-k/projects/35.
+2001-05-16T20:29:46+00:00,mansoor.abdmoulaie@enron.com,TW/ Questar interconnects in two locations,hyatt-k,deleted_items/so_trails,maildir/hyatt-k/deleted_items/so_trails/1.
+2001-05-31T07:52:00+00:00,ann.schmidt@enron.com,Enron Mentions,dasovich-j,all_documents,maildir/dasovich-j/all_documents/13237.
+2001-05-31T08:00:00+00:00,jmunoz@mcnallytemple.com,IEP News 5/31,dasovich-j,all_documents,maildir/dasovich-j/all_documents/13240.
+2001-06-06T23:13:25+00:00,lorna.brennan@enron.com,Did you See this Article on SoCal today?,hyatt-k,deleted_items/so_trails,maildir/hyatt-k/deleted_items/so_trails/3.
+2001-06-13T10:52:00+00:00,miyung.buster@enron.com,Energy Issues,dasovich-j,all_documents,maildir/dasovich-j/all_documents/27799.
+2001-06-29T07:37:00+00:00,ann.schmidt@enron.com,Enron Mentions,dasovich-j,all_documents,maildir/dasovich-j/all_documents/28211.
+2001-07-19T16:56:48+00:00,jean.mcfarland@enron.com,RE: Southern Trails Pipeline - Purchase Offer,watson-k,questar,maildir/watson-k/questar/6.
+2001-07-31T16:05:00+00:00,kimberly.watson@enron.com,Southern Trails,watson-k,sent_items,maildir/watson-k/sent_items/65.
+2001-08-03T14:44:46+00:00,lorna.brennan@enron.com,"Article on SoCal ""Peaking"" Rate",hyatt-k,deleted_items/so_trails,maildir/hyatt-k/deleted_items/so_trails/5.
+2001-08-03T15:54:32+00:00,kimberly.watson@enron.com,"FW: Article on SoCal ""Peaking"" Rate",watson-k,sent_items,maildir/watson-k/sent_items/94.
+2001-08-08T15:17:32+00:00,lorna.brennan@enron.com,FW: Southern Trails Article on Western Leg,hyatt-k,deleted_items/so_trails,maildir/hyatt-k/deleted_items/so_trails/7.
+2001-08-09T14:41:52+00:00,kimberly.watson@enron.com,FW: Southern Trails Article on Western Leg,watson-k,sent_items,maildir/watson-k/sent_items/117.
+2001-08-09T16:27:42+00:00,lorna.brennan@enron.com,Kinder Morgan Makes Some Expansion Announcements for Rockies,hyatt-k,market_intel,maildir/hyatt-k/market_intel/29.
+2001-08-14T02:52:23+00:00,david.roensch@enron.com,Southern Trails/Regent Power Plant,watson-k,inbox,maildir/watson-k/inbox/58.
+2001-08-14T21:52:13+00:00,glen.hass@enron.com,RLS/Peaking Rate Tariff,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/967.
+2001-08-16T13:03:07+00:00,m..schmidt@enron.com,Enron Mentions,dasovich-j,deleted_items,maildir/dasovich-j/deleted_items/261.
+2001-08-16T22:37:47+00:00,kimberly.watson@enron.com,FW: Blanco Site Visit - August 21,watson-k,sent_items,maildir/watson-k/sent_items/158.
+2001-09-14T22:08:04+00:00,stephen.dowd@enron.com,,mccarty-d,inbox/weekly_bullets,maildir/mccarty-d/inbox/weekly_bullets/1.
+2001-09-18T13:56:18+00:00,kimberly.watson@enron.com,FW: Southern Trails,watson-k,sent_items,maildir/watson-k/sent_items/284.
+2001-09-18T15:34:28+00:00,kimberly.watson@enron.com,RE: Southern Trails,watson-k,sent_items,maildir/watson-k/sent_items/290.
+2001-09-20T21:27:52+00:00,spatti@ensr.com,RE: REVISED Preliminary Cost Estimate for Environmental through Construction Phase - Sun Devil,hyatt-k,projects/sun_devil,maildir/hyatt-k/projects/sun_devil/245.
+2001-09-27T19:21:35+00:00,stephanie.miller@enron.com,RE: Regulatory Updates - General Updates,dasovich-j,inbox,maildir/dasovich-j/inbox/365.
+2001-09-27T19:30:11+00:00,jeff.dasovich@enron.com,RE: Regulatory Updates - General Updates,dasovich-j,sent_items,maildir/dasovich-j/sent_items/334.
+2001-09-27T19:32:31+00:00,stephanie.miller@enron.com,RE: Regulatory Updates - General Updates,dasovich-j,inbox,maildir/dasovich-j/inbox/367.
+2001-09-27T19:32:54+00:00,jeff.dasovich@enron.com,RE: Regulatory Updates - General Updates,dasovich-j,sent_items,maildir/dasovich-j/sent_items/335.
+2001-10-12T15:07:05+00:00,mark.mcconnell@enron.com,Bullets,watson-k,deleted_items,maildir/watson-k/deleted_items/99.
+2001-10-15T15:58:07+00:00,mark.mcconnell@enron.com,Southern Trails letter of interest,lokey-t,deleted_items,maildir/lokey-t/deleted_items/54.
+2001-10-15T19:29:14+00:00,kimberly.watson@enron.com,Southern Trails,watson-k,sent_items,maildir/watson-k/sent_items/437.
+2001-10-16T13:32:54+00:00,danny.mccarty@enron.com,RE: Southern Trails letter of interest,mccarty-d,sent_items,maildir/mccarty-d/sent_items/51.
+2001-10-16T20:49:47+00:00,mark.mcconnell@enron.com,Questar Southern Trails Due Diligence,harris-s,deleted_items,maildir/harris-s/deleted_items/110.
+2001-10-16T21:32:46+00:00,eric.gadd@enron.com,RE: Questar Southern Trails Due Diligence,watson-k,inbox,maildir/watson-k/inbox/211.
+2001-10-16T22:18:23+00:00,kimberly.watson@enron.com,FW: Questar Southern Trails Due Diligence,harris-s,deleted_items,maildir/harris-s/deleted_items/112.
+2001-10-17T12:14:10+00:00,rod.hayslett@enron.com,RE: Questar Southern Trails Due Diligence,harris-s,deleted_items,maildir/harris-s/deleted_items/109.
+2001-10-17T14:31:54+00:00,mark.mcconnell@enron.com,RE: Questar Southern Trails Due Diligence,harris-s,deleted_items,maildir/harris-s/deleted_items/113.
+2001-10-17T23:05:54+00:00,kimberly.watson@enron.com,Language for Amendment on Confidentiality Agmt.,watson-k,sent_items,maildir/watson-k/sent_items/452.
+2001-10-18T15:28:21+00:00,tracy.geaccone@enron.com,RE: Questar Southern Trails Due Diligence,geaccone-t,sent_items,maildir/geaccone-t/sent_items/132.
+2001-10-18T16:38:02+00:00,james.centilli@enron.com,Southern Trails Project,geaccone-t,deleted_items,maildir/geaccone-t/deleted_items/26.
+2001-10-18T16:41:58+00:00,kimberly.watson@enron.com,RE: Questar Southern Trails Due Diligence,geaccone-t,deleted_items,maildir/geaccone-t/deleted_items/25.
+2001-10-19T05:12:39+00:00,michael.ratner@enron.com,RE: Southern Trails Project,geaccone-t,deleted_items,maildir/geaccone-t/deleted_items/40.
+2001-10-19T15:42:56+00:00,james.centilli@enron.com,FW: Southern Trails Project,geaccone-t,deleted_items,maildir/geaccone-t/deleted_items/66.
+2001-10-19T15:52:16+00:00,tracy.geaccone@enron.com,RE: Southern Trails Project,geaccone-t,sent_items,maildir/geaccone-t/sent_items/153.
+2001-10-19T15:57:03+00:00,james.centilli@enron.com,RE: Southern Trails Project,geaccone-t,deleted_items,maildir/geaccone-t/deleted_items/64.
+2001-10-19T16:00:39+00:00,tracy.geaccone@enron.com,RE: Southern Trails Project,geaccone-t,sent_items,maildir/geaccone-t/sent_items/154.
+2001-10-19T16:26:01+00:00,james.centilli@enron.com,FW: Southern Trails Project,geaccone-t,deleted_items,maildir/geaccone-t/deleted_items/65.
+2001-10-19T21:41:15+00:00,mark.mcconnell@enron.com,Questar Southern Trail West Leg due diligence meeting,harris-s,deleted_items,maildir/harris-s/deleted_items/114.
+2001-10-19T22:12:19+00:00,mark.mcconnell@enron.com,FW: Questar Southern Trail West Leg due diligence meeting,mcconnell-m,sent_items,maildir/mcconnell-m/sent_items/24.
+2001-10-20T02:41:00+00:00,mark.mcconnell@enron.com,Questar Southern Trail West Leg due diligence meeting,rapp-b,inbox,maildir/rapp-b/inbox/9.
+2001-10-20T17:58:41+00:00,kimberly.watson@enron.com,FW: Questar Southern Trail West Leg due diligence meeting,lokey-t,deleted_items,maildir/lokey-t/deleted_items/14.
+2001-10-20T18:01:17+00:00,kimberly.watson@enron.com,FW: Questar Southern Trail West Leg due diligence meeting,watson-k,sent_items,maildir/watson-k/sent_items/466.
+2001-10-20T18:10:39+00:00,kimberly.watson@enron.com,RE: Questar Southern Trail West Leg due diligence meeting,watson-k,sent_items,maildir/watson-k/sent_items/467.
+2001-10-22T12:01:40+00:00,greek.rice@enron.com,RE: Questar Southern Trail West Leg due diligence meeting,mcconnell-m,tw_projects/southern_trails,maildir/mcconnell-m/tw_projects/southern_trails/18.
+2001-10-22T14:21:16+00:00,teb.lokey@enron.com,FW: Questar Southern Trail West Leg due diligence meeting,lokey-t,sent_items,maildir/lokey-t/sent_items/9.
+2001-10-22T15:58:28+00:00,mark.mcconnell@enron.com,RE: Questar Southern Trail West Leg due diligence meeting,mcconnell-m,sent_items,maildir/mcconnell-m/sent_items/23.
+2001-10-22T15:59:35+00:00,mark.mcconnell@enron.com,RE: Questar Southern Trail West Leg due diligence meeting,mcconnell-m,sent_items,maildir/mcconnell-m/sent_items/22.
+2001-10-22T16:07:48+00:00,greek.rice@enron.com,RE: Questar Southern Trail West Leg due diligence meeting,mcconnell-m,tw_projects/southern_trails,maildir/mcconnell-m/tw_projects/southern_trails/17.
+2001-10-22T23:10:01+00:00,mark.mcconnell@enron.com,Southern Trails Data Request List,lokey-t,inbox,maildir/lokey-t/inbox/88.
+2001-10-22T23:42:21+00:00,don.hawkins@enron.com,Southern Trails Due Diligence,watson-k,inbox,maildir/watson-k/inbox/242.
+2001-10-23T00:08:48+00:00,don.hawkins@enron.com,FW: Southern Trails Data Request List,mcconnell-m,deleted_items,maildir/mcconnell-m/deleted_items/24.
+2001-10-23T12:16:40+00:00,teb.lokey@enron.com,FW: Southern Trails Data Request List,lokey-t,sent_items,maildir/lokey-t/sent_items/6.
+2001-10-23T12:24:22+00:00,warren.schick@enron.com,RE: Southern Trails Data Request List,mcconnell-m,tw_projects/southern_trails,maildir/mcconnell-m/tw_projects/southern_trails/15.
+2001-10-23T12:58:27+00:00,bob.chandler@enron.com,FW: Southern Trails Data Request List,mcconnell-m,tw_projects/southern_trails,maildir/mcconnell-m/tw_projects/southern_trails/14.
+2001-10-23T14:11:33+00:00,larry.gleffe@enron.com,Southern Trails Due Diligence,watson-k,inbox,maildir/watson-k/inbox/246.
+2001-10-23T17:32:51+00:00,stephen.dowd@enron.com,RE: Southern Trails Data Request List,mcconnell-m,tw_projects/southern_trails,maildir/mcconnell-m/tw_projects/southern_trails/12.
+2001-10-23T18:37:42+00:00,larry.gleffe@enron.com,FW: Southern Trails Due Diligence,watson-k,inbox,maildir/watson-k/inbox/251.
+2001-10-23T21:37:36+00:00,lorna.brennan@enron.com,Southern Trails Cancels Calif Part of Pipeline Conversion,harris-s,deleted_items,maildir/harris-s/deleted_items/176.
+2001-10-23T21:53:50+00:00,steven.harris@enron.com,RE: Southern Trails Cancels Calif Part of Pipeline Conversion,harris-s,deleted_items,maildir/harris-s/deleted_items/177.
+2001-10-23T22:09:55+00:00,lorna.brennan@enron.com,RE: Southern Trails Cancels Calif Part of Pipeline Conversion,harris-s,deleted_items,maildir/harris-s/deleted_items/175.
+2001-10-24T13:14:52+00:00,w..mcgowan@enron.com,FW: Southern Trails Cancels Calif Part of Pipeline Conversion,watson-k,inbox,maildir/watson-k/inbox/253.
+2001-10-24T18:57:46+00:00,mark.mcconnell@enron.com,RE: Southern Trails Due Diligence -SEE ANSWER AT THE BOTTOM,mcconnell-m,sent_items,maildir/mcconnell-m/sent_items/13.
+2001-10-24T19:55:30+00:00,james.centilli@enron.com,RE: Southern Trails Data Request List,mcconnell-m,tw_projects/southern_trails,maildir/mcconnell-m/tw_projects/southern_trails/9.
+2001-10-24T20:05:19+00:00,ld.stephens@enron.com,"RE: Southern Trails Due Diligence - Location, time etc.",watson-k,inbox,maildir/watson-k/inbox/259.
+2001-10-24T20:30:43+00:00,mark.mcconnell@enron.com,"RE: Southern Trails Due Diligence - Location, time etc.",watson-k,deleted_items,maildir/watson-k/deleted_items/171.
+2001-10-24T20:32:56+00:00,ld.stephens@enron.com,Southern Trails Data Request List- additions to the list,mcconnell-m,tw_projects/southern_trails,maildir/mcconnell-m/tw_projects/southern_trails/7.
+2001-10-25T15:33:47+00:00,mark.mcconnell@enron.com,Questar Southern Trails Data Room OCT 29 - 30 (Monday and Tuesday),harris-s,deleted_items,maildir/harris-s/deleted_items/225.
+2001-10-25T15:34:13+00:00,morris.brassfield@enron.com,Out of Office AutoReply: Questar Southern Trails Data Room OCT 29 - 30 (Monday and Tuesday),mcconnell-m,inbox,maildir/mcconnell-m/inbox/46.
+2001-10-25T15:58:16+00:00,stephen.dowd@enron.com,RE: Questar Southern Trails Data Room OCT 29 - 30 (Monday and Tuesday),mcconnell-m,tw_projects/southern_trails,maildir/mcconnell-m/tw_projects/southern_trails/5.
+2001-10-26T14:11:14+00:00,bob.chandler@enron.com,RE: Questar Southern Trails Data Room OCT 29 - 30 (Monday and Tuesday),watson-k,inbox,maildir/watson-k/inbox/281.
+2001-10-26T14:50:43+00:00,mark.mcconnell@enron.com,RE: Questar Southern Trails Data Room OCT 29 - 30 (Monday and Tuesday),mcconnell-m,tw_projects/southern_trails,maildir/mcconnell-m/tw_projects/southern_trails/3.
+2001-10-26T15:08:24+00:00,mark.mcconnell@enron.com,FW: Questar Southern Trails Data Room OCT 29 - 30 (Monday and Tuesday),mcconnell-m,tw_projects/southern_trails,maildir/mcconnell-m/tw_projects/southern_trails/2.
+2001-10-26T17:59:32+00:00,kimberly.watson@enron.com,RE: Questar Southern Trails Data Room OCT 29 - 30 (Monday and Tuesday),watson-k,sent_items,maildir/watson-k/sent_items/506.
+2001-10-26T20:55:54+00:00,mark.mcconnell@enron.com,Data Room Interviews and initial meetings for Southern Trails,watson-k,inbox,maildir/watson-k/inbox/291.
+2001-11-02T17:19:03+00:00,glen.hass@enron.com,SoCal Windowing -- FW: SCG Advice 2837-A Filed Today,blair-l,tw___socal_window_procedure,maildir/blair-l/tw___socal_window_procedure/16.
+2001-11-02T18:27:41+00:00,larry.gleffe@enron.com,Questar Southern Trails Pipeline Due Diligence,watson-k,questar,maildir/watson-k/questar/43.
+2001-11-06T20:56:45+00:00,denise.lagesse@enron.com,Interconnect Agr - Questar Southern Trails,watson-k,questar,maildir/watson-k/questar/44.
+2001-11-09T13:11:29+00:00,m..schmidt@enron.com,Enron Mentions,kitchen-l,_americas/sec_media,maildir/kitchen-l/_americas/sec_media/42.
+2001-11-13T01:18:45+00:00,david.roensch@enron.com,Conf. Call,watson-k,inbox,maildir/watson-k/inbox/473.
+2001-11-15T21:12:49+00:00,ron.matthews@enron.com,"Questar Southern Trails Interconnect - San Juan Co., NM",watson-k,inbox,maildir/watson-k/inbox/507.
+2001-11-16T01:57:55+00:00,david.roensch@enron.com,"Questar Southern Trails Interconnect - San Juan Co., NM",watson-k,inbox,maildir/watson-k/inbox/510.
+2001-11-16T14:40:09+00:00,kimberly.watson@enron.com,"FW: Questar Southern Trails Interconnect - San Juan Co., NM",donoho-l,inbox,maildir/donoho-l/inbox/128.
+2001-11-16T15:57:53+00:00,denise.lagesse@enron.com,FW: Interconnect Agr - Questar Southern Trails,watson-k,questar,maildir/watson-k/questar/46.
+2001-11-16T20:59:41+00:00,stephen.dowd@enron.com,Corp Dev Weekly Report,mccarty-d,inbox,maildir/mccarty-d/inbox/92.
+2001-11-26T15:35:39+00:00,kimberly.watson@enron.com,"FW: Questar Southern Trails Interconnect - San Juan Co., NM",watson-k,sent_items,maildir/watson-k/sent_items/1004.
+2001-11-26T21:43:37+00:00,ron.matthews@enron.com,Questar - Blanco Hub Schematic,watson-k,inbox,maildir/watson-k/inbox/555.
+2001-11-27T16:02:22+00:00,kimberly.watson@enron.com,FW: INTERCONNECT AND OPERATING AGREEMENT,watson-k,sent_items,maildir/watson-k/sent_items/1012.
+2001-11-27T20:51:34+00:00,kimberly.watson@enron.com,FW: Questar - Blanco Hub Schematic,watson-k,sent_items,maildir/watson-k/sent_items/1018.
+2001-11-27T21:00:38+00:00,kimberly.watson@enron.com,Questar I/C Agreement,harris-s,deleted_items,maildir/harris-s/deleted_items/529.
+2001-11-27T22:00:23+00:00,kimberly.watson@enron.com,FW: Questar I/C Agreement,watson-k,sent_items,maildir/watson-k/sent_items/1020.
+2001-11-27T22:26:44+00:00,kimberly.watson@enron.com,Southern Trails Interconnect Agreement,watson-k,sent_items,maildir/watson-k/sent_items/1021.
+2001-11-27T22:29:39+00:00,kimberly.watson@enron.com,FW: Questar - Blanco Hub Schematic,watson-k,sent_items,maildir/watson-k/sent_items/1022.
+2001-11-28T15:17:28+00:00,c..giron@enron.com,"FW: COME EARLY, BE LOUD, STAY LATE",giron-d,sent_items,maildir/giron-d/sent_items/223.
+2002-01-11T17:29:44+00:00,kimberly.watson@enron.com,FW: Attachment A - Payment Schedule,lokey-t,inbox,maildir/lokey-t/inbox/739.
+2002-01-11T17:35:56+00:00,tracy.geaccone@enron.com,RE: Attachment A - Payment Schedule,lokey-t,inbox,maildir/lokey-t/inbox/740.
+2002-01-11T17:40:05+00:00,kimberly.watson@enron.com,RE: Attachment A - Payment Schedule,watson-k,sent_items,maildir/watson-k/sent_items/631.
+2002-01-11T17:48:27+00:00,teb.lokey@enron.com,RE: Attachment A - Payment Schedule,lokey-t,sent_items,maildir/lokey-t/sent_items/98.
+2002-01-11T21:42:30+00:00,ron.matthews@enron.com,RE: Attachment A - Payment Schedule,watson-k,questar,maildir/watson-k/questar/26.
+2002-01-17T23:09:47+00:00,bill.rapp@enron.com,RE: Interconnect Agreement - Questar Southern Trails,watson-k,questar,maildir/watson-k/questar/34.
+2002-01-17T23:10:47+00:00,kimberly.watson@enron.com,RE: Interconnect Agreement - Questar Southern Trails,watson-k,sent_items,maildir/watson-k/sent_items/662.
+2002-01-18T13:00:48+00:00,darrell.schoolcraft@enron.com,RE: Interconnect Agreement - Questar Southern Trails,schoolcraft-d,sent_items,maildir/schoolcraft-d/sent_items/374.
+2002-01-18T17:21:50+00:00,teb.lokey@enron.com,RE: Interconnect Agreement - Questar Southern Trails,lokey-t,sent_items,maildir/lokey-t/sent_items/113.
+2002-01-18T19:37:49+00:00,kimberly.watson@enron.com,RE: Interconnect Agreement - Questar Southern Trails,lokey-t,inbox,maildir/lokey-t/inbox/814.
+2002-01-22T04:09:18+00:00,mail@onetravel.com,"Hot deals to Palm Beach, Colorado, Bahamas and more!",scott-s,deleted_items,maildir/scott-s/deleted_items/118.
+2002-01-22T18:29:33+00:00,sarah.palmer@enron.com,Enron Mentions -- 01/22/02-01/21/02,martin-t,inbox,maildir/martin-t/inbox/90.
+2002-01-23T10:55:06+00:00,david.roensch@enron.com,Interconnect Agreement - Questar Southern Trails,watson-k,questar,maildir/watson-k/questar/29.
+2002-01-25T21:53:18+00:00,jodis@questar.com,Tax ID & Dunns #,watson-k,questar,maildir/watson-k/questar/15.
+2002-01-28T14:11:03+00:00,dennis.lee@enron.com,Credit Request,donoho-l,inbox/junk_file,maildir/donoho-l/inbox/junk_file/98.
+2002-01-31T16:54:43+00:00,sarah.palmer@enron.com,Enron Mentions -- 01/31/02,martin-t,inbox,maildir/martin-t/inbox/53.
+2002-02-04T18:01:14+00:00,gaylenh@questar.com,TW interconnect to Southern TRails,watson-k,questar,maildir/watson-k/questar/21.
+2002-02-05T15:28:02+00:00,kimberly.watson@enron.com,FW: TW interconnect to Southern TRails,watson-k,sent_items,maildir/watson-k/sent_items/743.
+2002-02-13T20:24:08+00:00,bill.rapp@enron.com,Southern Trails Interconnect Agreement Amendment,watson-k,questar,maildir/watson-k/questar/35.
+2002-03-15T19:19:31+00:00,tdickers@westerngas.com,Fwd: NWP System Notice - System Operations,lokay-m,tw_commercial_group,maildir/lokay-m/tw_commercial_group/1818.
+2002-03-15T19:37:22+00:00,michelle.lokay@enron.com,RE: NWP System Notice - System Operations,lokay-m,sent_items,maildir/lokay-m/sent_items/148.
+2002-03-25T20:54:03+00:00,kimberly.watson@enron.com,FW: TW interconnect to Southern TRails,watson-k,sent_items,maildir/watson-k/sent_items/873.

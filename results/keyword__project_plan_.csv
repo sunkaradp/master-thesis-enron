@@ -1,0 +1,61 @@
+date_utc,sender,subject,mailbox,folder,path
+2000-06-30T10:21:00+00:00,anjam.ahmad@enron.com,Re: MG Metals: Additional Areas to Look at,kaminski-v,all_documents,maildir/kaminski-v/all_documents/5397.
+2000-07-18T08:27:00+00:00,scott.earnest@enron.com,MG Middle Office Integration : Fortnightly Newsletter,beck-s,all_documents,maildir/beck-s/all_documents/1811.
+2000-07-19T19:45:00+00:00,patrick.cagney@enron.com,Report Council Mtg 49c4,hayslett-r,all_documents,maildir/hayslett-r/all_documents/134.
+2000-07-24T10:38:00+00:00,mike.jordan@enron.com,MG Middle Office Integration Issues and timetable,beck-s,all_documents,maildir/beck-s/all_documents/1783.
+2000-07-25T10:25:00+00:00,phil.redman@enron.com,Re: MG Middle Office Integration Issues and timetable,beck-s,all_documents,maildir/beck-s/all_documents/1774.
+2000-09-20T09:49:00+00:00,hunter.shively@enron.com,Enron Transport Capacity Projects - Kickoff Meeting,shively-h,all_documents,maildir/shively-h/all_documents/158.
+2000-10-08T20:01:00+00:00,john.lavorato@enron.com,Consolidated positions: Issues & To Do list,lavorato-j,all_documents,maildir/lavorato-j/all_documents/474.
+2000-10-09T14:00:00+00:00,phillip.allen@enron.com,Consolidated positions: Issues & To Do list,allen-p,all_documents,maildir/allen-p/all_documents/101.
+2000-10-09T14:16:00+00:00,phillip.allen@enron.com,Consolidated positions: Issues & To Do list,allen-p,all_documents,maildir/allen-p/all_documents/100.
+2000-10-19T17:49:00+00:00,owner-alumnijobs@haas.berkeley.edu,Jobs for Haas Alumni 10/19/00,dasovich-j,all_documents,maildir/dasovich-j/all_documents/2528.
+2000-10-26T11:06:00+00:00,mary.solmonson@enron.com,Re: Livelink,beck-s,all_documents,maildir/beck-s/all_documents/1122.
+2000-11-09T17:55:00+00:00,owner-alumnijobs@haas.berkeley.edu,Jobs for Haas Alumni 11/9/00,dasovich-j,all_documents,maildir/dasovich-j/all_documents/3324.
+2000-12-11T09:59:00+00:00,steven.leppard@enron.com,Re: EnergyDesk,kaminski-v,all_documents,maildir/kaminski-v/all_documents/5864.
+2000-12-18T17:36:00+00:00,vince.kaminski@enron.com,Re: EnergyDesk,kaminski-v,all_documents,maildir/kaminski-v/all_documents/2576.
+2001-02-06T15:22:00+00:00,zhiyong.wei@enron.com,RE: Executive report viewer,beck-s,all_documents,maildir/beck-s/all_documents/374.
+2001-03-05T10:29:00+00:00,marie.hejka@enron.com,Information Management Weekly Milestones Report - 3/02/01,kean-s,all_documents,maildir/kean-s/all_documents/5654.
+2001-04-12T14:36:16+00:00,rod.hayslett@enron.com,RE: JOB FUNCTION LIST,geaccone-t,gpg,maildir/geaccone-t/gpg/7.
+2001-04-20T07:49:00+00:00,ann.schmidt@enron.com,Enron Mentions,dasovich-j,all_documents,maildir/dasovich-j/all_documents/11318.
+2001-04-21T05:26:00+00:00,zhiyong.wei@enron.com,GTV II Phase II Inception Document,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/123.
+2001-04-23T07:34:00+00:00,jeffrey.gossett@enron.com,GTV II Phase II Inception Document,beck-s,all_documents,maildir/beck-s/all_documents/2813.
+2001-04-23T17:34:00+00:00,jeffrey.gossett@enron.com,GTV II Phase II Inception Document,beck-s,inbox,maildir/beck-s/inbox/267.
+2001-04-23T20:03:00+00:00,dave.nommensen@enron.com,RE: GTV II Phase II Inception Document,kitchen-l,_americas/it,maildir/kitchen-l/_americas/it/121.
+2001-05-03T10:02:43+00:00,james.new@enron.com,RiskTrac issues as @ COB 1/5/01,beck-s,deleted_items,maildir/beck-s/deleted_items/192.
+2001-05-04T13:38:00+00:00,david.port@enron.com,RE: RiskTrac issues as @ COB 1/5/01,beck-s,inbox,maildir/beck-s/inbox/279.
+2001-05-09T16:48:14+00:00,hillis@enron.com,Conf Call: Sao Paulo,lavorato-j,calendar,maildir/lavorato-j/calendar/8.
+2001-05-16T13:28:00+00:00,people@venturewire.com,"VentureWire People, Wednesday, May 16, 2001",dasovich-j,all_documents,maildir/dasovich-j/all_documents/12616.
+2001-05-17T11:36:00+00:00,people@venturewire.com,"VentureWire People, Thursday, May 17, 2001",dasovich-j,all_documents,maildir/dasovich-j/all_documents/12672.
+2001-05-18T12:05:00+00:00,people@venturewire.com,"VentureWire People, Friday, May 18, 2001",dasovich-j,all_documents,maildir/dasovich-j/all_documents/12717.
+2001-05-21T12:56:00+00:00,people@venturewire.com,"VentureWire People, Monday, May 21, 2001",dasovich-j,all_documents,maildir/dasovich-j/all_documents/12800.
+2001-05-22T11:20:00+00:00,people@venturewire.com,"VentureWire People, Tuesday, May 22, 2001",dasovich-j,all_documents,maildir/dasovich-j/all_documents/12855.
+2001-05-23T11:56:00+00:00,people@venturewire.com,"VentureWire People, Wednesday, May 23, 2001",dasovich-j,all_documents,maildir/dasovich-j/all_documents/12959.
+2001-05-24T12:52:00+00:00,people@venturewire.com,"VentureWire People, Thursday, May 24, 2001",dasovich-j,all_documents,maildir/dasovich-j/all_documents/13045.
+2001-05-25T12:44:00+00:00,people@venturewire.com,"VentureWire People, Friday, May 25, 2001",dasovich-j,all_documents,maildir/dasovich-j/all_documents/13082.
+2001-06-25T14:39:57+00:00,john.zufferli@enron.com,FW: ESBI Alberta Ltd. - Stakeholder Development of EAL Tariff 2002 an d 2003 -200X Meeting,zufferli-j,sent_items,maildir/zufferli-j/sent_items/324.
+2001-07-10T17:27:37+00:00,neil.bresnan@enron.com,Re: Tariff Curvces Project Plan,stokley-c,chris_stokley/projects/ees_/info,maildir/stokley-c/chris_stokley/projects/ees_/info/10.
+2001-07-11T20:45:19+00:00,michael.frazier@enron.com,Meeting you would be interested in,stokley-c,chris_stokley/projects/ees_/metering_and_forcasting,maildir/stokley-c/chris_stokley/projects/ees_/metering_and_forcasting/23.
+2001-07-11T22:33:06+00:00,chris.stokley@enron.com,RE: Meeting you would be interested in,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/77.
+2001-07-11T22:34:13+00:00,chris.stokley@enron.com,FW: Meeting you would be interested in,stokley-c,chris_stokley/sent,maildir/stokley-c/chris_stokley/sent/76.
+2001-07-23T19:49:44+00:00,lynn.blair@enron.com,RE: Meeting with Marketing,blair-l,sent_items,maildir/blair-l/sent_items/550.
+2001-07-25T11:57:46+00:00,lynn.blair@enron.com,FW: Meeting with Marketing,blair-l,sent_items,maildir/blair-l/sent_items/563.
+2001-08-07T03:40:28+00:00,rick.johnson@enron.com,Recap - July 30 meeting /,cash-m,n_form,maildir/cash-m/n_form/12.
+2001-10-03T00:03:50+00:00,sally.beck@enron.com,RE: Operational Risk Management,kaminski-v,deleted_items,maildir/kaminski-v/deleted_items/2159.
+2001-10-17T14:46:26+00:00,ramona.betancourt@enron.com,RE: TMS SQL2K migration,blair-l,deleted_items,maildir/blair-l/deleted_items/216.
+2001-10-17T18:16:56+00:00,hasan.kedwaii@enron.com,RE: TMS SQL2K migration,blair-l,deleted_items,maildir/blair-l/deleted_items/210.
+2001-10-18T14:38:12+00:00,hasan.kedwaii@enron.com,RE: TMS reports,blair-l,deleted_items,maildir/blair-l/deleted_items/198.
+2001-10-18T15:01:36+00:00,lynn.blair@enron.com,RE: TMS reports,blair-l,sent_items,maildir/blair-l/sent_items/305.
+2001-10-19T16:26:24+00:00,jayant.kumar@esca.com,Re: New Zones,forney-j,inbox,maildir/forney-j/inbox/13.
+2001-10-19T20:13:03+00:00,hasan.kedwaii@enron.com,Business Object Reports,blair-l,deleted_items,maildir/blair-l/deleted_items/174.
+2001-10-23T16:34:11+00:00,debra.bailey@enron.com,EES/WHS Systems Integration Team Status-Directive from IT Offsite Mtg. 10/12,presto-k,deleted_items,maildir/presto-k/deleted_items/509.
+2001-10-29T15:44:26+00:00,inja.chun@enron.com,ENW EBS IT - Weekly Status Report (as of 10/26/01),beck-s,inbox,maildir/beck-s/inbox/462.
+2001-11-16T23:07:03+00:00,jim_piro@pgn.com,Weekly Report for November 16,horton-s,deleted_items,maildir/horton-s/deleted_items/263.
+2001-11-17T00:59:54+00:00,eric.gadd@enron.com,Asset development weekly letter,mccarty-d,inbox/asset_development,maildir/mccarty-d/inbox/asset_development/1.
+2001-11-19T19:09:44+00:00,d.alexander@enron.com,RE: Spreads/Curves Status,kuykendall-t,deleted_items,maildir/kuykendall-t/deleted_items/144.
+2001-11-19T19:28:13+00:00,tori.kuykendall@enron.com,FW: Spreads/Curves Status,grigsby-m,deleted_items,maildir/grigsby-m/deleted_items/358.
+2001-11-19T23:50:35+00:00,mike.grigsby@enron.com,RE: Spreads/Curves Status,grigsby-m,sent_items,maildir/grigsby-m/sent_items/183.
+2001-11-20T13:57:27+00:00,tori.kuykendall@enron.com,RE: Spreads/Curves Status,grigsby-m,deleted_items,maildir/grigsby-m/deleted_items/365.
+2002-01-07T22:23:50+00:00,georgeanne.hodges@enron.com,FW: Project Plan Full Treasury Systems,kitchen-l,_americas/netco_restart,maildir/kitchen-l/_americas/netco_restart/51.
+2002-01-14T18:43:20+00:00,liz.prior@enron.com,FW: Fort Nelson Plant Redesign,dorland-c,inbox,maildir/dorland-c/inbox/61.
+2002-01-30T21:44:36+00:00,l..day@enron.com,RE: QSE project timeline,gilbertsmith-d,inbox,maildir/gilbertsmith-d/inbox/75.
+2002-02-01T22:48:55+00:00,debra.bailey@enron.com,Minutes & Actions from today's UBS Start Up coordination meeting,baughman-d,ubsw_energy/enron_to_ubs_trans,maildir/baughman-d/ubsw_energy/enron_to_ubs_trans/1.
