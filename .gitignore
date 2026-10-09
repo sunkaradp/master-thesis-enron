@@ -16,3 +16,5 @@ __pycache__/
 *.fls
 *.synctex(busy)
 *.xdv
+results/sun_devil_emails.txt
+results/sun_devil_ground_truth.md
