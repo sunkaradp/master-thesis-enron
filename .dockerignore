@@ -1,0 +1,7 @@
+.venv
+.git
+data
+results
+thesis
+notebooks
+__pycache__
