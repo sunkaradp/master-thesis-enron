@@ -1,0 +1,4 @@
+project,mailbox,folder,query,folder_emails,keyword_hits_corpus,found,missed,recall,keyword_hits_same_mailbox_outside_folder
+sun_devil,hyatt-k,projects/sun_devil,"""sun devil"" OR sundevil*",152,341,106,46,0.697,112
+red_rock,campbell-l,redrock_mainline_expansion,"""red rock"" OR redrock*",77,401,17,60,0.221,18
+southern_trails,mcconnell-m,tw_projects/southern_trails,"""southern trails""",36,139,26,10,0.722,11
