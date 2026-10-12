@@ -1,0 +1,60 @@
+﻿\chapter{Results}
+\label{ch:results}
+
+\section{Preliminary Results on Sun Devil}
+
+The first experiments were run on the mailbox of the Sun Devil project manager (1,772 unique emails) against the validation reference set of 264 emails.
+
+\subsection{Keyword Search}
+
+Table~\ref{tab:keyword} compares keyword search on the project name with the employee folders of three projects.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Project & Folder emails & Found by keywords & Recall \\
+\midrule
+Sun Devil & 152 & 106 & 69.7\% \\
+Red Rock & 77 & 17 & 22.1\% \\
+Southern Trails & 36 & 26 & 72.2\% \\
+\bottomrule
+\end{tabular}
+\caption{Recall of keyword search against employee project folders.}
+\label{tab:keyword}
+\end{table}
+
+The missed emails fall into three groups. For Sun Devil, they are mostly early market research from before the project had its name. For Red Rock, the emails use other working names such as ``TW Mainline Expansion'' or name the equipment. For Southern Trails, they are about the partner Questar and its data room. Keyword search also produces false hits, for example sports newsletters about the Arizona State Sun Devils college teams.
+
+\subsection{Content Clustering and Hybrid}
+
+Table~\ref{tab:cluster} shows the first results of Method A and a combination with keyword search.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Method & Emails & Precision & Recall & Keyword-miss recall \\
+\midrule
+Keyword & 218 & 100.0\% & 82.6\% & 0.0\% \\
+Clustering ($k=20$) & 211 & 84.8\% & 67.8\% & 34.8\% \\
+Keyword + clustering & 266 & 88.0\% & 88.6\% & 34.8\% \\
+\bottomrule
+\end{tabular}
+\caption{First results on the Sun Devil mailbox.}
+\label{tab:cluster}
+\end{table}
+
+Clustering finds about a third of the project emails that never mention the project name. Most of its false positives are emails about neighbouring projects of the same business unit, such as Red Rock or gas storage projects. Some of them are in fact real Sun Devil emails that are missing from the reference set, so the true precision is likely higher.
+
+\section{Benchmark Self-Check}
+% TODO: Dabhol vs random baseline (Phase 1)
+
+\section{Comparison of Methods}
+% TODO: A, B, C vs random baseline on 4 projects x 3 runs, difference to baseline with range
+
+\section{Cost and Latency}
+% TODO: cost and time per run and method
+
+\section{Validation of the Benchmark}
+% TODO: does the held-out answer rate agree with folder-based recall?

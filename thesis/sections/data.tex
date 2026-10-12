@@ -1,0 +1,61 @@
+﻿\chapter{Data}
+\label{ch:data}
+
+\section{The Enron Dataset}
+
+The data for this thesis is the Enron email corpus~\cite{klimt2004}. The emails were made public by the Federal Energy Regulatory Commission during its investigation into the company. I use the release of Carnegie Mellon University from 7 May 2015, which is the version most research works with. The corpus is organised as one folder per employee, called a mailbox, and inside each mailbox the folders the employee used, such as the inbox, sent items or folders they created themselves.
+
+The raw archive contains around 517,000 email files. Many of them are duplicates, because the same message is stored in the mailbox of the sender and of every recipient, and often in more than one folder. After removing duplicates, around 255,000 unique emails from 150 mailboxes remain, covering the years 1999 to 2002.
+% TODO: confirm the unique count with the aicoo preliminary study
+
+The corpus has three limits that matter for this thesis. It contains no attachments, only their file names in the email text. The threading is unreliable, because replies are not always linked to the message they answer. And there are no project labels: nothing in the data says which project an email belongs to.
+
+\section{Preprocessing}
+
+I load the archive into a database with one row per email file. For each email I keep the mailbox, the folder, the message ID, the date converted to UTC, the sender, the recipients in To, Cc and Bcc, the subject and the plain text body. Duplicates are identified with a hash over the subject and the body, so that every analysis can count unique emails instead of copies. A full-text index over subject and body supports keyword search. For development I use SQLite. As planned in the exposé, the final pipeline uses PostgreSQL with the pgvector extension, which also stores the embeddings of Method A.
+
+\section{Coverage over Time}
+
+The number of emails in the corpus changes strongly over time. In October 2001 the corpus contains 27,434 unique emails, in January 2002 still 16,060, but in March 2002 only 2,900 and in April 2002 only 952. The drop in 2002 is caused by the way the mailboxes were collected, not by the business itself.
+
+This has two consequences for the analysis. First, activity of a project over time is always reported relative to the size of the corpus, as emails per 1,000 emails in the same month. Second, no conclusions are drawn about project activity after March 2002, because the corpus does not cover that period well enough.
+
+\section{Known Projects in the Enron Dataset}
+
+The evaluation uses four reference projects, shown in Table~\ref{tab:projects}. The Dabhol power plant set was selected by hand in the aicoo preliminary study. For the other three projects, Enron employees created their own folders in their mailboxes, which I use for validation (Section~\ref{sec:folders}).
+
+\begin{table}[h]
+\centering
+\begin{tabular}{llr}
+\toprule
+Project & Source of the reference set & Emails \\
+\midrule
+Dabhol & aicoo preliminary study & 800+ \\
+Sun Devil & folder \texttt{projects/sun\_devil} (hyatt-k) & 152 \\
+Red Rock & folder \texttt{redrock\_mainline\_expansion} (campbell-l) & 77 \\
+Southern Trails & folder \texttt{tw\_projects/southern\_trails} (mcconnell-m) & 36 \\
+\bottomrule
+\end{tabular}
+\caption{Reference projects. Email counts are unique emails in the folder.}
+\label{tab:projects}
+\end{table}
+% TODO: confirm the four projects with aicoo
+
+Sun Devil was a natural gas pipeline expansion of Transwestern Pipeline Company into Arizona, planned in 2001 and 2002. Red Rock was an earlier expansion of the Transwestern mainline, and Southern Trails a pipeline that Transwestern looked at together with Questar. Three of the four projects come from the same business unit. This makes the task harder, because the methods have to separate projects that share people, places and vocabulary.
+
+\section{Employee Folders as Validation Data}
+\label{sec:folders}
+
+Folders that employees created for a project are the closest thing to a label that the corpus offers. They are not a complete gold standard, however. A folder only contains the emails one person received or sent, and only the ones this person chose to file. For Sun Devil, the folder of the project manager holds 152 emails, but his mailbox contains 112 further emails that mention the project outside the folder. I checked a random sample of 30 of them by hand, and all 30 were real project emails (95\% Wilson interval: 88.6 to 100 percent). The folder therefore covers only around 58 percent of the Sun Devil emails in its own mailbox.
+
+For this reason the folders are used only to validate the benchmark, not as ground truth for the main results. The reference set for validation is the union of the folder and the verified keyword hits in the same mailbox, which gives 264 emails for Sun Devil.
+
+\section{Additional Material}
+
+For Sun Devil, the original environmental project timeline was found as an attachment in the EDRM version 2 of the Enron data, published on Hugging Face under the CC BY 3.0 US licence (source: ZL Technologies, Inc.). It plans the work from September 2001 to the filing with the regulator in June 2002. This document is used only as validation material, for example to check whether facts such as planned dates appear in a generated wiki. Attachments are not used as input for extraction and stay out of scope.
+% TODO: written OK from first supervisor for using the EDRM material
+
+\section{Ethical Considerations}
+
+The Enron corpus is public and has been used in research for many years. It still contains personal information about real people who are alive today, such as names and private messages. I therefore keep the code repository private, do not publish raw emails, and quote only short parts of emails where needed. No new personal data is collected and there are no human participants. Email text is sent to the APIs of OpenAI, Google Gemini and Anthropic for embeddings, wiki generation, question generation, judging and code assistance. I submitted the SRH ethics notification form for this work.
+% TODO: update the last sentence once the form is actually submitted

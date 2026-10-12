@@ -1,3 +1,58 @@
-\chapter{Introduction}
-\section{The Enron Dataset}
-\section{Known Projects in the Enron Dataset}
+﻿\chapter{Introduction}
+\label{ch:introduction}
+
+\section{Motivation}
+
+A large part of project work in companies happens in email. Decisions, dates, open questions and responsibilities are discussed in messages and replies, and only a small part of this ends up in formal documents. When someone later needs to understand what happened in a project, for example a new team member, an auditor or a tool that should summarise the project, the history has to be rebuilt from the mailboxes of the people involved.
+
+The Enron email corpus~\cite{klimt2004} shows this situation well. It contains around 255,000 emails from 150 mailboxes between 1999 and 2002, written by real employees about real business. It includes real projects, for example the Dabhol power plant in India, which is discussed in more than 800 emails across 66 mailboxes. At the same time, the corpus shows how little of this project work exists in structured form. In a first analysis of the attachment names mentioned in the emails, only 11 Microsoft Project files appear in the whole corpus. The plans, changes and status of most projects were communicated by email.
+
+Getting this information back is difficult. Emails are not tagged by project. The messages of one project are spread over many mailboxes and many months, and they are mixed with unrelated mail such as newsletters, internal announcements and other projects. Earlier work on email mostly looks either at single threads, which is too narrow to capture a project, or at broad topics, which is too vague. The project level sits between the two and has not been studied much on a public corpus, mainly because there is no ground truth to check results against.
+
+\section{Problem Statement}
+
+The obvious way to collect the emails of a project is to search for its name. In a first test on the Enron corpus I compared keyword search with project folders that Enron employees created themselves in their mailboxes. Keyword search found only between 22 and 72 percent of the emails in these folders. It missed emails from before the project had its name, emails that used other working names for the same project, and emails that were about partners or technical details without naming the project.
+
+The employee folders are not a complete reference either. For the Sun Devil pipeline project, one employee kept a folder with 152 emails, but his mailbox contains more than 100 further emails about the same project outside this folder. A manual check of a random sample of 30 of these emails showed that all of them were real project emails. Even the people working on a project did not file all of its emails.
+
+This leads to two problems. First, the emails of a project have to be extracted from an unlabelled corpus with methods that go beyond keyword search. Second, the quality of such an extracted set has to be measured, although there is no complete hand-labelled gold standard, and building one by hand for every project is not realistic.
+
+\section{Research Question}
+
+The central research question of this thesis is:
+
+\begin{quote}
+How accurately can the emails of a single coherent project be extracted from an unlabelled corporate email corpus, and to what extent can the quality of the extracted set be measured through the usefulness of an LLM-generated project wiki built from it?
+\end{quote}
+
+It is divided into four sub-questions:
+
+\begin{enumerate}
+  \item How can the quality of an extracted project email set be measured without a hand-labelled gold standard?
+  \item How much better does a wiki built from a real project set answer questions about its own held-out emails than a wiki built from a random set of the same size?
+  \item How can candidate project email sets be extracted from an unlabelled corpus with methods of increasing complexity: embedding-based content clustering, graph clustering over participants and time, and LLM-assisted assignment?
+  \item By how much does each extraction method beat the random baseline across several projects and repeated runs, and at what cost?
+\end{enumerate}
+
+\section{Approach}
+
+The approach has two parts: extracting a project email set, and judging its quality indirectly.
+
+For the extraction I use three methods of increasing complexity. Method A clusters emails by their content using sentence embeddings~\cite{reimers2019}. Method B builds a graph of senders, recipients and time and finds communities in it with the Louvain method~\cite{blondel2008}. Method C uses a large language model to decide whether borderline emails belong to a project.
+
+For the evaluation, an LLM builds a small wiki from four fifths of an extracted set. From the remaining fifth, which the wiki builder never sees, a separate model writes questions about facts in single emails, such as who decided something, when it happened or which amount was agreed. A reader model answers these questions using only the wiki, and a judge model marks each answer as correct or incorrect. The share of correct answers is the held-out answer rate. The idea behind it is simple: a real project set holds enough consistent information to answer questions about its own held-out emails, while a random set of the same size does not. Every method is therefore reported as its difference to a random baseline. This idea builds on recent work on LLM-generated wikis~\cite{huerta2026,tang2025} and on fact-based answer evaluation~\cite{pradeep2024}.
+
+\section{Contributions}
+
+This thesis makes the following contributions:
+
+\begin{itemize}
+  \item It defines the task of extracting the email set of a single project from an unlabelled public corpus.
+  \item It proposes the held-out answer rate as a way to measure the quality of an extracted set without a hand-labelled gold standard, and checks it against project folders that employees created themselves.
+  \item It compares three extraction methods against a random baseline on four reference projects, with three repeated runs each, including cost and latency.
+  \item It provides a reproducible pipeline, packaged with Docker and run on a Kubernetes cluster, that others can use to repeat all results.
+\end{itemize}
+
+\section{Structure of the Thesis}
+
+Chapter~\ref{ch:related} describes related work on the Enron corpus, text clustering, community detection and LLM-generated wikis. Chapter~\ref{ch:data} introduces the Enron dataset, the preprocessing and the known projects used as reference. Chapter~\ref{ch:method} explains the three extraction methods and the evaluation with the held-out answer rate. Chapter~\ref{ch:results} presents the results of all methods against the random baseline. Chapter~\ref{ch:discussion} discusses which method works for which kind of project, together with failure cases and limitations. Chapter~\ref{ch:conclusion} answers the research questions and gives an outlook on future work.
