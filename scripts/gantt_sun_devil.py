@@ -33,8 +33,8 @@ def main():
         else:
             ax.barh(i, end - start, left=start, height=0.6, color="0.6", edgecolor="black")
 
-    ax.axvline(mdates.date2num(BANKRUPTCY), color="black", linestyle="--", linewidth=1)
-    ax.text(mdates.date2num(BANKRUPTCY) + 3, -0.8, "Enron bankruptcy filing", fontsize=8)
+    ax.axvline(mdates.date2num(BANKRUPTCY), color="black", linestyle="--", linewidth=1, label="Enron bankruptcy filing (2 Dec 2001)")
+    ax.legend(loc="lower left", fontsize=8)
 
     ax.set_yticks(range(len(rows)))
     ax.set_yticklabels([r["task"] for r in rows], fontsize=9)
