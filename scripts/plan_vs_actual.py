@@ -80,6 +80,11 @@ def main():
     ax2.bar([mdates.date2num(d) + 15 for d, _, _ in counts], [p for _, p, _ in counts],
             width=24, color="0.35")
     ax2.set_ylabel("Sun Devil emails", fontsize=9)
+    ax3 = ax2.twinx()
+    ax3.plot([mdates.date2num(d) + 15 for d, _, _ in counts],
+             [1000 * p / t if t else 0 for _, p, t in counts],
+             color="black", marker="o", markersize=4, linewidth=1)
+    ax3.set_ylabel("per 1,000 emails (line)", fontsize=9)
 
     for a in (ax, ax2):
         a.axvline(mdates.date2num(BANKRUPTCY), color="black", linestyle="--", linewidth=1,
@@ -102,3 +107,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
