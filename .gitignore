@@ -18,3 +18,7 @@ __pycache__/
 *.xdv
 results/sun_devil_emails.txt
 results/sun_devil_ground_truth.md
+
+.env
+*.key
+secrets/
