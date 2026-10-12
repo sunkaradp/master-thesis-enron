@@ -1,0 +1,5 @@
+# ML dependencies (Python 3.13). Not installed in CI.
+sentence-transformers==6.1.0
+scikit-learn==1.9.1
+torch==2.14.1
+matplotlib
