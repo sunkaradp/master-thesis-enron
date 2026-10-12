@@ -1,0 +1,4 @@
+Labeled sample: 30 (y = 30, n = 0)
+Precision of keyword hits outside the folder: 100.0%
+95% Wilson interval: 88.6% - 100.0%
+Estimated real Sun Devil emails Hyatt did not file: 112 of 112 (99 - 112)
