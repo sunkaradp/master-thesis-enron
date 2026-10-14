@@ -33,10 +33,8 @@ def main():
     preds = load_sets(data / "predictions.csv", ["method", "project"])
 
     rows = []
-    for (method, project), pred in preds.items():
-        if project not in gold:
-            print(f"skip {method}/{project}: no gold set")
-            continue
+    for method, project in [(m, p) for m in sorted({m for m, _ in preds}) for p in gold]:
+        pred = preds.get((method, project), set())
         g = gold[project]
         pred = pred & universe.get(project, pred)
         tp, p, r, f1 = prf(pred, g)
