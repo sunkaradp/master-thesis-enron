@@ -1,0 +1,5 @@
+method,precision,recall,f1
+keyword,0.486,0.697,0.573
+keyword+cluster,0.440,0.717,0.545
+cluster,0.462,0.638,0.536
+random,0.019,0.019,0.019

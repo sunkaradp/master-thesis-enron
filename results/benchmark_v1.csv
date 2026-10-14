@@ -1,0 +1,10 @@
+method,project,n_pred,n_gold,tp,precision,recall,f1,f1_std
+random,portland_general,37,37,0.490,0.013,0.013,0.013,0.017
+random,project_stanley,31,31,0.140,0.005,0.005,0.005,0.012
+random,project_summer,51,51,0.070,0.001,0.001,0.001,0.005
+random,southern_trails,36,36,0.340,0.009,0.009,0.009,0.014
+random,sun_devil_campbell,7,7,0.000,0.000,0.000,0.000,0.000
+keyword,sun_devil_hyatt,218,152,106.000,0.486,0.697,0.573,0.000
+keyword+cluster,sun_devil_hyatt,248,152,109.000,0.440,0.717,0.545,0.000
+cluster,sun_devil_hyatt,210,152,97.000,0.462,0.638,0.536,0.000
+random,sun_devil_hyatt,152,152,13.150,0.087,0.087,0.087,0.024
