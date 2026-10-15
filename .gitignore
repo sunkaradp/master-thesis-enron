@@ -22,3 +22,5 @@ results/sun_devil_ground_truth.md
 .env
 *.key
 secrets/
+
+results/*_dryrun*.csv

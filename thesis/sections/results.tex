@@ -45,6 +45,8 @@ Keyword + clustering & 266 & 88.0\% & 88.6\% & 34.8\% \\
 \label{tab:cluster}
 \end{table}
 
+Two numbers in Table~\ref{tab:cluster} are optimistic by construction. First, the reference set contains every keyword hit in the mailbox, so keyword search cannot have false positives against it, and its precision of 100\% says nothing. The hand check in Section~\ref{sec:folders} (30 of 30 sampled hits outside the folder were real project emails) shows that this precision is close to the truth, but it is not a measured result. Second, in this first experiment the clusters were selected by their overlap with the reference set, which uses the labels. The fair comparison is therefore the last column, the recall on the folder emails that keyword search does not find, and the label-free benchmark in Section~\ref{sec:folderbench}, where the clusters are selected from keyword hits only.
+
 Clustering finds about a third of the project emails that never mention the project name. Most of its false positives are emails about neighbouring projects of the same business unit, such as Red Rock or gas storage projects. Some of them are in fact real Sun Devil emails that are missing from the reference set, so the true precision is likely higher.
 
 \section{Folder Benchmark on Six Projects}
@@ -79,6 +81,7 @@ Two effects explain why clustering looks weak here. First, on three projects (Su
 
 \section{Benchmark Self-Check}
 % TODO: Dabhol vs random baseline (Phase 1)
+% TODO: degradation test (Section 4.4): HAR at 0, 10, 25, 50% foreign emails, from results/har_degrade_summary.csv
 
 \section{Comparison of Methods}
 % TODO: A, B, C vs random baseline on 4 projects x 3 runs, difference to baseline with range

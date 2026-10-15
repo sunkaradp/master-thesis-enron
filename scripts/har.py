@@ -12,6 +12,7 @@ HAR = correct / all questions. Every LLM call is cached in data/cache/har/.
 Run from the repo root:
   python scripts/har.py --dry-run                      # test without API calls
   python scripts/har.py --projects sun_devil_hyatt     # real run, needs ANTHROPIC_API_KEY
+  python scripts/har.py --degrade --projects sun_devil_hyatt   # degradation test on the folder set
 """
 import argparse
 import hashlib
@@ -186,6 +187,54 @@ def random_set(con, mailbox, size, date_min, date_max, rng):
     return set(rng.sample(pool, min(size, len(pool))))
 
 
+def degrade(con, llm, args):
+    """Replace 0/10/25/50% of a reference set with foreign emails. HAR should drop step by step."""
+    gold = pd.read_csv(args.gold, dtype=str)
+    if args.projects:
+        gold = gold[gold.project.isin(args.projects)]
+    rows = []
+    for project, g in gold.groupby("project"):
+        emails = load_emails(con, set(g.message_id))
+        if len(emails) < 10:
+            print(f"skip {project}: only {len(emails)} emails")
+            continue
+        dates = sorted(e["date"] for e in emails.values() if e["date"])
+        mailbox = con.execute("SELECT mailbox FROM emails WHERE message_id=?",
+                              (next(iter(emails)),)).fetchone()[0]
+        pool = sorted({r[0] for r in con.execute(
+            "SELECT message_id FROM emails WHERE mailbox=? AND date_utc BETWEEN ? AND ?",
+            (mailbox, dates[0], dates[-1])) if r[0]} - set(emails))
+        own = sorted(emails)
+        for level in args.levels:
+            for run in range(args.runs):
+                rng = random.Random(f"{args.seed}|degrade|{project}|{level}|{run}")
+                n_foreign = round(len(own) * level)
+                keep = rng.sample(own, len(own) - n_foreign)
+                mixed = {m: emails[m] for m in keep}
+                mixed.update(load_emails(con, set(rng.sample(pool, min(n_foreign, len(pool))))))
+                res = score_set(llm, list(mixed.values()), rng, args)
+                if res:
+                    rows.append(dict(project=project, foreign_share=level, run=run,
+                                     n_set=len(mixed), **res))
+                    print(f"{project:20} foreign={level:.0%}  run {run}  HAR={res['har']:.3f}")
+    if not rows:
+        raise SystemExit("no results - check data/gold.csv and --projects")
+    res = pd.DataFrame(rows)
+    out = Path("results/har_degrade" + ("_dryrun" if args.dry_run else "") + ".csv")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    res.to_csv(out, index=False, float_format="%.3f")
+    summary = res.groupby(["project", "foreign_share"]).har.agg(["mean", "std"]).reset_index()
+    summary.to_csv(out.with_name(out.stem + "_summary.csv"), index=False, float_format="%.3f")
+    print("\n" + summary.to_string(index=False, float_format="%.3f"))
+    for project, g in summary.groupby("project"):
+        m = g.sort_values("foreign_share")["mean"]
+        ok = m.is_monotonic_decreasing and m.iloc[-1] < m.iloc[0]
+        print(f"{project}: HAR {'drops' if ok else 'does NOT drop'} step by step with more foreign emails")
+    print(f"\nLLM calls: {llm.calls} new, {llm.cached} from cache. "
+          f"Tokens in/out: {llm.tokens_in}/{llm.tokens_out}")
+    print("saved", out)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--predictions", default="data/predictions.csv")
@@ -199,9 +248,16 @@ def main():
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--dry-run", action="store_true", help="fake LLM, no API calls, no cost")
     ap.add_argument("--out", default="results/har_v1.csv")
+    ap.add_argument("--degrade", action="store_true", help="degradation test on data/gold.csv sets")
+    ap.add_argument("--gold", default="data/gold.csv")
+    ap.add_argument("--levels", type=float, nargs="*", default=[0.0, 0.1, 0.25, 0.5])
     args = ap.parse_args()
 
     con = sqlite3.connect(DB)
+    if args.degrade:
+        degrade(con, LLM(args.dry_run), args)
+        con.close()
+        return
     preds = pd.read_csv(args.predictions, dtype=str)
     if args.projects:
         preds = preds[preds.project.isin(args.projects)]

@@ -29,11 +29,16 @@ The idea is that a real project set contains enough consistent information to an
 
 For every extracted set, a random set of the same size is drawn from the same time window and the same pool of senders, and processed by the same wiki builder. Each method is reported as its difference to this baseline, not as an absolute score. Before any method is evaluated, the benchmark has to pass a self-check: the hand-picked Dabhol set must score clearly above its random baseline. If it does not, the benchmark is not measuring anything useful and is fixed first.
 
+\section{Degradation Test}
+\label{sec:degradation}
+
+Beating a random set is a low bar, because almost any real project set will do so. A useful measure must also tell a good set from a slightly worse one. I therefore run a degradation test before the methods are compared. I take a reference project set and replace 10, 25 and 50 percent of its emails with emails from other projects or random emails of the same mailbox and time window. If the held-out answer rate works, it has to drop step by step as the share of foreign emails grows. If it stays flat, the measure is not sensitive enough and has to be changed before any method is evaluated.
+
 \section{Extraction Methods}
 
 \subsection{Method A: Embedding-Based Content Clustering}
 
-Each email is turned into a vector from its subject and the first 2,000 characters of its body, using a Sentence-BERT model~\cite{reimers2019}. In the first experiments I use \texttt{all-MiniLM-L6-v2}, which runs on a normal CPU. The vectors are normalised and clustered with k-means. The clusters that belong to the project form the candidate set. Embeddings from OpenAI and Google Gemini are compared with the open model.
+Each email is turned into a vector from its subject and the first 2,000 characters of its body, using a Sentence-BERT model~\cite{reimers2019}. In the first experiments I use \texttt{all-MiniLM-L6-v2}, which runs on a normal CPU. The vectors are normalised and clustered with k-means. The clusters that belong to the project form the candidate set. If time allows, I will compare the open model with embeddings from OpenAI and Google Gemini.
 
 \subsection{Method B: Graph Clustering over Participants and Time}
 
@@ -51,7 +56,7 @@ Where emails had to be labelled by hand, an email counts as a project email if i
 
 \section{Experimental Setup}
 
-All three methods and the random baseline are run on the four reference projects, three times each, to capture the variation of the language models. For every run I log the cost and the latency. The pipeline is packaged with Docker, runs on the aicoo Kubernetes cluster and on my laptop, and a GitHub Actions workflow starts the benchmark runs. All code, the frozen question set and the results are in the project repository, so that the results can be reproduced from scratch.
+All three methods and the random baseline will be run on the four reference projects, three times each, to capture the variation of the language models. For every run I log the number of LLM calls and tokens, from which I compute cost and latency. At the moment the pipeline runs in Docker on my laptop, and a GitHub Actions workflow checks the code and builds the Docker image. I plan to run the full benchmark on the aicoo Kubernetes cluster. All code, the frozen question set and the results are kept in the project repository, so that the results can be reproduced from scratch.
 
 \section{Use of AI Tools}
 

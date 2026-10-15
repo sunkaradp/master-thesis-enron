@@ -12,7 +12,7 @@ The corpus has three limits that matter for this thesis. It contains no attachme
 
 \section{Preprocessing}
 
-I load the archive into a database with one row per email file. For each email I keep the mailbox, the folder, the message ID, the date converted to UTC, the sender, the recipients in To, Cc and Bcc, the subject and the plain text body. Duplicates are identified with a hash over the subject and the body, so that every analysis can count unique emails instead of copies. A full-text index over subject and body supports keyword search. For development I use SQLite. As planned in the exposé, the final pipeline uses PostgreSQL with the pgvector extension, which also stores the embeddings of Method A.
+I load the archive into a database with one row per email file. For each email I keep the mailbox, the folder, the message ID, the date converted to UTC, the sender, the recipients in To, Cc and Bcc, the subject and the plain text body. Duplicates are identified with a hash over the subject and the body, so that every analysis can count unique emails instead of copies. A full-text index over subject and body supports keyword search. For development I use SQLite. As planned in the exposé, I will move the pipeline to PostgreSQL with the pgvector extension, which will also store the embeddings of Method A.
 
 \section{Coverage over Time}
 
@@ -57,5 +57,5 @@ For Sun Devil, the original environmental project timeline was found as an attac
 
 \section{Ethical Considerations}
 
-The Enron corpus is public and has been used in research for many years. It still contains personal information about real people who are alive today, such as names and private messages. I therefore keep the code repository private, do not publish raw emails, and quote only short parts of emails where needed. No new personal data is collected and there are no human participants. Email text is sent to the APIs of OpenAI, Google Gemini and Anthropic for embeddings, wiki generation, question generation, judging and code assistance. I submitted the SRH ethics notification form for this work.
+The Enron corpus is public and has been used in research for many years. It still contains personal information about real people who are alive today, such as names and private messages. I therefore keep the code repository private, do not publish raw emails, and quote only short parts of emails where needed. No new personal data is collected and there are no human participants. So far, email text has been shared with Claude (Anthropic) for code assistance. For the main experiments, email text will be sent to the API of Anthropic for wiki generation, question generation and judging, and possibly to OpenAI and Google Gemini for embeddings. I will submit the SRH ethics notification form before these experiments start.
 % TODO: update the last sentence once the form is actually submitted
