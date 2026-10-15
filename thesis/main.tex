@@ -1,8 +1,15 @@
-﻿\documentclass[12pt,a4paper]{report}
+\documentclass[12pt,a4paper]{report}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[english]{babel}
 \usepackage[margin=2.5cm]{geometry}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{csquotes}
+\usepackage[section]{placeins}
+\usepackage{titlesec}
+\titleformat{\chapter}{\normalfont\huge\bfseries}{\thechapter}{1em}{}
+\titlespacing*{\chapter}{0pt}{0pt}{1.5em}
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{amsmath}
@@ -17,7 +24,24 @@
 \date{2027}
 
 \begin{document}
-\maketitle
+\begin{titlepage}
+\centering
+\vspace*{3cm}
+{\LARGE\bfseries Extracting Project E-Mail Sets from the Enron Corpus and Evaluating Them via an LLM-Generated Wiki\par}
+\vspace{2.5cm}
+{\large Master's Thesis\par}
+\vspace{1cm}
+{\large Durgaprasad Sunkara\par}
+Student ID 100004504\par
+\vspace{1cm}
+MSc Applied Data Science and Analytics\par
+SRH University Hamburg\par
+\vfill
+First supervisor: Prof.\ Gayan de Silva\par
+Second supervisor: Oliver Wilken (aicoo GmbH)\par
+\vspace{1cm}
+2027
+\end{titlepage}
 \tableofcontents
 
 \input{sections/introduction}

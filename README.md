@@ -1,4 +1,4 @@
-﻿# master-thesis-enron
+# master-thesis-enron
 
 Code for my master thesis at SRH Hamburg, together with AIcoo.
 
@@ -20,6 +20,7 @@ Data is not in the repo because it is too big.
 - plan_vs_actual.py - plan vs. email activity per month
 - eval_folders.py - checks keyword search against the project folders the Enron people made
 - show_email.py - shows one email by id
+- har.py - held-out answer rate vs. random baseline (--dry-run tests it without API calls)
 
 Run from the repo root:
 
