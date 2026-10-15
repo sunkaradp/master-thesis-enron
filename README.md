@@ -20,6 +20,7 @@ Data is not in the repo because it is too big.
 - plan_vs_actual.py - plan vs. email activity per month
 - eval_folders.py - checks keyword search against the project folders the Enron people made
 - show_email.py - shows one email by id
+- predict_graph.py - Method B, Louvain graph clustering over people and time
 - har.py - held-out answer rate vs. random baseline (--dry-run tests it without API calls)
 
 Run from the repo root:

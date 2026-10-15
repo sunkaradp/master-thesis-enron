@@ -42,7 +42,9 @@ Each email is turned into a vector from its subject and the first 2,000 characte
 
 \subsection{Method B: Graph Clustering over Participants and Time}
 
-Method B builds a graph in which the nodes are people and the edges connect people who wrote to each other, weighted by how often and how close in time they did so. The Louvain method~\cite{blondel2008} finds communities in this graph. The emails exchanged inside the community around the project form the candidate set. The idea is that projects with similar topics can still be separated by who works on them and when.
+Method B uses who takes part in an email instead of what it says. Within a mailbox, I first group the emails into threads by their subject without prefixes such as ``RE:'' or ``FW:''. I then build a graph in which the nodes are people and two people are linked when they take part in the same thread, weighted by the number of shared threads. The owner of the mailbox is left out, because they take part in every email and would connect everyone. Threads with more than 25 people, such as newsletters and announcements, add no edges. The Louvain method~\cite{blondel2008} splits this graph into communities.
+
+To find the project community without labels, I use the same seed rule as in Method A: a community is selected if at least 20\% of the email activity of its members falls on keyword hits. The candidate set contains all emails in which a member of a selected community takes part and that fall into the time window of the keyword hits, extended by 30 days on both sides. The idea is that projects with similar topics can still be separated by who works on them and when.
 
 \subsection{Method C: LLM-Assisted Assignment}
 
