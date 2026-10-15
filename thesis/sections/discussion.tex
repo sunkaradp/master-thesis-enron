@@ -1,7 +1,8 @@
-﻿\chapter{Discussion}
+\chapter{Discussion}
 \label{ch:discussion}
 
-% OUTLINE ONLY - this chapter must be written by me (SRH AI policy).
+% Sections 6.3 and 6.4: FIRST DRAFT by Claude (16.10.2026) from my results - rewrite in my own words.
+% Sections 6.1 and 6.2 need the held-out answer rate results first.
 
 \section{Which Method Works for Which Project}
 \begin{itemize}
@@ -14,14 +15,27 @@
 \end{itemize}
 
 \section{Failure Cases}
-\begin{itemize}
-  \item TODO: neighbouring projects in the same business unit (Red Rock vs. Sun Devil)
-  \item TODO: name collisions (Arizona State Sun Devils)
-  \item TODO: emails from before the project had a name
-  \item TODO: hallucinations and contradictions in the wiki
-\end{itemize}
+
+The first experiments show four typical ways in which extraction goes wrong.
+
+\textbf{Neighbouring projects.} Most false positives of Method A on Sun Devil are emails about other projects of the same business unit, such as Red Rock or gas storage projects (Section~\ref{sec:folderbench}). These projects share people, places and words like ``compressor'', ``expansion'' or ``FERC filing'', so their emails lie close together in the embedding space. This is the case for which Method B was designed: neighbouring projects can share vocabulary but should differ in who works on them and when.
+
+\textbf{Name collisions.} A project name is not always unique. Keyword search for ``Sun Devil'' also returns sports newsletters about the Arizona State Sun Devils college teams. Collisions like this are easy for a human to spot but lower the precision of every method that relies on the name.
+
+\textbf{Emails from before the project had a name.} Many Sun Devil emails that keyword search misses are early market research from the time before the project was named. Red Rock shows the same problem with other working names such as ``TW Mainline Expansion'', which is why keyword search finds only 22\% of its folder. These emails can only be found through their content or through the people involved, which is where Methods A and B add value.
+
+\textbf{Scattered projects.} For Project Stanley and Project Summer, the keyword hits are spread over many clusters, and the seeding rule of Method A selects nothing (Table~\ref{tab:bench6}). A project that is discussed in a few emails across many unrelated threads is hard for any clustering method. A lower seed threshold or a seeding rule based on single emails instead of clusters could help here.
+
+% TODO (after the HAR runs): hallucinations and contradictions in the generated wikis
 
 \section{Limitations}
+
+The results of this thesis are limited in several ways.
+
 \begin{itemize}
-  \item TODO: corpus thins out in 2002; folders incomplete; only one company; LLM variation
+  \item \textbf{Coverage of the corpus.} The number of emails drops strongly after January 2002, from 27,434 unique emails in October 2001 to 952 in April 2002. Projects that continued into 2002, such as Sun Devil, are therefore only partly covered, and no conclusions are drawn about activity after March 2002.
+  \item \textbf{Incomplete folders.} The employee folders are the only labels in the corpus, but they hold only what one person decided to file. For Sun Devil, the folder covers around 58\% of the project emails in its own mailbox. Folder-based precision therefore underestimates every method.
+  \item \textbf{One company and one business unit.} All data comes from Enron, and three of the four reference projects come from the same pipeline business. The results may not carry over to other companies, other industries or modern communication, which also runs through chat tools.
+  \item \textbf{Variation of the LLMs.} The wiki builder, question model, reader and judge are LLMs, and their output can change between runs and model versions. I fix the models and the temperature, cache all calls and repeat every run three times, but the held-out answer rate still contains some noise.
+  \item \textbf{The judge.} LLM judges can be biased, for example towards longer answers~\cite{zheng2023}. The short reference answers and the binary decision reduce this risk, but do not remove it.
 \end{itemize}

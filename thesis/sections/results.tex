@@ -47,6 +47,36 @@ Keyword + clustering & 266 & 88.0\% & 88.6\% & 34.8\% \\
 
 Clustering finds about a third of the project emails that never mention the project name. Most of its false positives are emails about neighbouring projects of the same business unit, such as Red Rock or gas storage projects. Some of them are in fact real Sun Devil emails that are missing from the reference set, so the true precision is likely higher.
 
+\section{Folder Benchmark on Six Projects}
+\label{sec:folderbench}
+% FIRST DRAFT by Claude (16.10.2026) from results/benchmark_v1.csv - rewrite in my own words.
+
+Before the held-out answer rate is available, I compared the methods on a simpler benchmark: six employee project folders from five mailboxes, scored with precision, recall and F1 against the folder. All methods run on the whole mailbox and never see the folder. Method A is seeded with the keyword hits and selects every cluster in which at least 20\% of the emails are keyword hits. The random baseline draws a set of the same size as the folder from the same mailbox, averaged over 100 runs. Table~\ref{tab:bench6} shows the F1 scores.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lrrrrr}
+\toprule
+Project (mailbox) & Folder & Keyword & Cluster & Kw.\ + cluster & Random \\
+\midrule
+Sun Devil (hyatt-k) & 152 & 0.57 & 0.54 & 0.55 & 0.087 \\
+Sun Devil (campbell-l) & 7 & 0.19 & 0.00 & 0.19 & 0.000 \\
+Southern Trails (mcconnell-m) & 36 & 0.69 & 0.27 & 0.38 & 0.009 \\
+Portland General (hayslett-r) & 37 & 0.52 & 0.33 & 0.44 & 0.013 \\
+Project Stanley (sanders-r) & 31 & 0.23 & 0.00 & 0.18 & 0.005 \\
+Project Summer (kean-s) & 51 & 0.14 & 0.00 & 0.13 & 0.001 \\
+\midrule
+Macro average & & 0.39 & 0.19 & 0.31 & 0.019 \\
+\bottomrule
+\end{tabular}
+\caption{F1 against employee folders on six projects (benchmark v1).}
+\label{tab:bench6}
+\end{table}
+
+Every method is far above the random baseline, which reaches a macro F1 of only 0.019. This confirms that the folders contain a real signal and that the comparison is not trivial. Keyword search is the strongest method on this benchmark with a macro F1 of 0.39, followed by the combination of keywords and clustering (0.31) and clustering alone (0.19).
+
+Two effects explain why clustering looks weak here. First, on three projects (Sun Devil in campbell-l, Stanley and Summer) no cluster passed the 20\% seed threshold, so Method A returned no emails at all. The keyword hits in these mailboxes are spread over many clusters instead of being concentrated in a few, which means the seeding rule has to be adapted for small or scattered projects. Second, the folder is not a complete gold standard. For Sun Devil in hyatt-k, keyword search reaches a precision of only 0.49 against the folder, although the manual check in Section~\ref{sec:folders} found that all sampled keyword hits outside the folder were real project emails. Emails that a method finds correctly but that the employee never filed are counted as false positives. This penalises every method that finds more than the folder, and it is the main reason why a label-free measure such as the held-out answer rate is needed.
+
 \section{Benchmark Self-Check}
 % TODO: Dabhol vs random baseline (Phase 1)
 
