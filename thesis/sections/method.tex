@@ -48,7 +48,7 @@ To find the project community without labels, I use the same seed rule as in Met
 
 \subsection{Method C: LLM-Assisted Assignment}
 
-Method C starts from the candidate sets of A and B and uses a large language model to decide whether borderline emails belong to the project. The model receives a short description of the project and the email, and answers whether the email belongs to it.
+Method C starts from the results of the other methods. Keyword hits are accepted as they are. The candidates are the emails that Method A or Method B found but keyword search did not, which are exactly the emails where both recall gains and false positives come from. First, a frozen model writes a short description of the project from a random sample of 30 keyword hits: its goal, the main people and companies, the time span and other names used for it. No labels are used for this. Then a second model reads the description and each candidate email and answers only ``yes'' or ``no''. The candidate set of Method C is the keyword hits plus all candidates with ``yes''. To keep the cost bounded, at most 800 candidates per project are checked; larger sets are sampled.
 
 \section{Validation against Employee Folders}
 
@@ -58,7 +58,7 @@ Where emails had to be labelled by hand, an email counts as a project email if i
 
 \section{Experimental Setup}
 
-All three methods and the random baseline will be run on the four reference projects, three times each, to capture the variation of the language models. For every run I log the number of LLM calls and tokens, from which I compute cost and latency. At the moment the pipeline runs in Docker on my laptop, and a GitHub Actions workflow checks the code and builds the Docker image. I plan to run the full benchmark on the aicoo Kubernetes cluster. All code, the frozen question set and the results are kept in the project repository, so that the results can be reproduced from scratch.
+All three methods and the random baseline will be run on the four reference projects, three times each, to capture the variation of the language models. For every run I log the number of LLM calls and tokens, from which I compute cost and latency. At the moment the pipeline runs in Docker on my laptop, and a GitHub Actions workflow checks the code and builds the Docker image. I plan to run the full benchmark on the aicoo Kubernetes cluster. Differences between methods are reported with 95\% bootstrap confidence intervals: the emails of each mailbox are resampled 1,000 times and all scores are recomputed, so that a difference counts as real only if its interval does not include zero. A sensitivity analysis shows how Methods A and B depend on their settings: the seed share (0.1, 0.2, 0.3, 0.5), the number of clusters in Method A and the resolution of the Louvain method in Method B (0.5, 1.0, 2.0). All code, the frozen question set and the results are kept in the project repository, so that the results can be reproduced from scratch.
 
 \section{Use of AI Tools}
 

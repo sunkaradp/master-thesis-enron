@@ -32,6 +32,8 @@ MODELS = {
     "wiki": "claude-sonnet-5-5",
     "reader": "claude-haiku-5-5",
     "judge": "claude-haiku-5-5",
+    "describe": "claude-sonnet-5-5",
+    "assign": "claude-haiku-5-5",
 }
 
 PROJECT_PAGE = (
@@ -97,6 +99,12 @@ class LLM:
 
 
 def fake_answer(role, prompt):
+    if role == "describe":
+        return "Project description: " + " ".join(re.findall(r"[A-Za-z]{6,}", prompt)[:40])
+    if role == "assign":
+        desc, email = prompt.split("EMAIL:", 1) if "EMAIL:" in prompt else (prompt, "")
+        shared = set(re.findall(r"[a-z]{6,}", desc.lower())) & set(re.findall(r"[a-z]{6,}", email.lower()))
+        return "YES" if len(shared) >= 3 else "NO"
     if role == "question":
         words = re.findall(r"[A-Za-z]{6,}", prompt)[-3:] or ["nothing"]
         return json.dumps([{"q": f"What about {w}?", "a": w} for w in words])

@@ -21,6 +21,9 @@ Data is not in the repo because it is too big.
 - eval_folders.py - checks keyword search against the project folders the Enron people made
 - show_email.py - shows one email by id
 - predict_graph.py - Method B, Louvain graph clustering over people and time
+- predict_llm.py - Method C, LLM decides borderline emails from A and B (--dry-run to test)
+- bootstrap_eval.py - 95% bootstrap intervals and significance vs. keyword search
+- sensitivity.py - how A and B change with seed share, k and Louvain resolution
 - har.py - held-out answer rate vs. random baseline (--dry-run tests it without API calls)
 
 Run from the repo root:

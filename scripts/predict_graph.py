@@ -64,7 +64,7 @@ def load(con, mailbox):
     return emails, mids
 
 
-def graph_select(emails, seeds):
+def graph_select(emails, seeds, seed_share=SEED_SHARE, resolution=1.0):
     owner = Counter(p for e in emails.values() for p in e["people"]).most_common(1)[0][0]
     threads = {}
     for e in emails.values():
@@ -78,14 +78,15 @@ def graph_select(emails, seeds):
         for a, b in combinations(sorted(people), 2):
             w = G[a][b]["weight"] + 1 if G.has_edge(a, b) else 1
             G.add_edge(a, b, weight=w)
-    communities = nx.community.louvain_communities(G, weight="weight", seed=42)
+    communities = nx.community.louvain_communities(G, weight="weight", seed=42,
+                                                   resolution=resolution)
 
     active = Counter(p for e in emails.values() for p in e["people"] - {owner})
     seed_active = Counter(p for h in seeds for p in emails[h]["people"] - {owner})
     selected_people = set()
     for c in communities:
         total = sum(active[p] for p in c)
-        if total and sum(seed_active[p] for p in c) / total >= SEED_SHARE:
+        if total and sum(seed_active[p] for p in c) / total >= seed_share:
             selected_people |= c
 
     dates = sorted(emails[h]["date"] for h in seeds if emails[h]["date"])

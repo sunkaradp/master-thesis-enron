@@ -53,13 +53,13 @@ def keyword_hits(con, mailbox, query):
         "WHERE emails_fts MATCH ? AND e.mailbox = ?", (query, mailbox))}
 
 
-def seeded_clusters(hashes, X, seeds):
-    k = int(np.clip(len(hashes) // 100, 10, 300))
+def seeded_clusters(hashes, X, seeds, seed_share=SEED_SHARE, per_cluster=100):
+    k = int(np.clip(len(hashes) // per_cluster, 10, 300))
     labels = KMeans(n_clusters=k, n_init=3, random_state=42).fit_predict(X)
     selected = set()
     for c in np.unique(labels):
         members = {h for h, l in zip(hashes, labels) if l == c}
-        if len(members & seeds) / len(members) >= SEED_SHARE:
+        if len(members & seeds) / len(members) >= seed_share:
             selected |= members
     return selected, k
 
