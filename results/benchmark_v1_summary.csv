@@ -1,7 +1,7 @@
 method,precision,recall,f1
-keyword,0.320,0.650,0.391
-keyword+cluster,0.220,0.662,0.310
-keyword+graph,0.185,0.772,0.279
-graph,0.153,0.553,0.221
-cluster,0.153,0.257,0.189
-random,0.019,0.019,0.019
+keyword,0.297,0.588,0.361
+keyword+cluster,0.211,0.599,0.292
+keyword+graph,0.177,0.693,0.263
+graph,0.131,0.474,0.190
+cluster,0.131,0.220,0.162
+random,0.018,0.018,0.018
