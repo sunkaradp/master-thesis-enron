@@ -11,7 +11,7 @@ Method "llm" = keyword hits + candidates with YES.
 Every LLM call is cached in data/cache/har/ (same cache as har.py).
 Run from the repo root (after predict.py and predict_graph.py):
   python scripts/predict_llm.py --dry-run                    # test, no API calls
-  python scripts/predict_llm.py sun_devil_hyatt              # real run, needs ANTHROPIC_API_KEY
+  python scripts/predict_llm.py sun_devil_hyatt              # real run, needs DEEPSEEK_API_KEY
 """
 import argparse
 import random

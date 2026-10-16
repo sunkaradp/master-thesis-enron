@@ -11,7 +11,7 @@ HAR = correct / all questions. Every LLM call is cached in data/cache/har/.
 
 Run from the repo root:
   python scripts/har.py --dry-run                      # test without API calls
-  python scripts/har.py --projects sun_devil_hyatt     # real run, needs ANTHROPIC_API_KEY
+  python scripts/har.py --projects sun_devil_hyatt     # real run, needs DEEPSEEK_API_KEY
   python scripts/har.py --degrade --projects sun_devil_hyatt   # degradation test on the folder set
 """
 import argparse
@@ -28,12 +28,12 @@ DB = Path("data/processed/enron.db")
 CACHE = Path("data/cache/har")
 
 MODELS = {
-    "question": "claude-haiku-5-5",
-    "wiki": "claude-sonnet-5-5",
-    "reader": "claude-haiku-5-5",
-    "judge": "claude-haiku-5-5",
-    "describe": "claude-sonnet-5-5",
-    "assign": "claude-haiku-5-5",
+    "question": "deepseek-chat",
+    "wiki": "deepseek-chat",
+    "reader": "deepseek-chat",
+    "judge": "deepseek-chat",
+    "describe": "deepseek-chat",
+    "assign": "deepseek-chat",
 }
 
 PROJECT_PAGE = (
@@ -44,7 +44,10 @@ PROJECT_PAGE = (
 PROMPTS = {
     "question": (
         "Here is one email from a company email archive.\n\n{email}\n\n"
-        "Write exactly 3 questions about specific facts in this email (who decided "
+        "Write exactly 3 questions about facts in this email that matter for the project as a whole "
+        "and are likely discussed in other project emails too (people and their roles, companies, "
+        "decisions, deadlines, amounts, status). Skip one-off details such as phone numbers, "
+        "meeting rooms or greetings (for example who decided "
         "something, when it happened, which amount, which decision). Each question must "
         "make sense without seeing the email, so name the topic in the question. "
         'Answer with JSON only: [{{"q": "...", "a": "..."}}, ...]'
@@ -53,7 +56,7 @@ PROMPTS = {
         "Build a short project wiki from these emails. Start with a page 'Project' "
         "(definition: {project_page}). Then add pages for people, decisions, dates, "
         "amounts and open issues. Keep facts exact (names, dates, numbers). "
-        "Maximum 1500 words. Markdown only.\n\nEMAILS:\n\n{emails}"
+        "Maximum 3000 words. Markdown only.\n\nEMAILS:\n\n{emails}"
     ),
     "reader": (
         "Answer the question using ONLY this wiki. If the wiki does not contain the "
@@ -73,8 +76,9 @@ class LLM:
         self.calls = self.cached = 0
         self.tokens_in = self.tokens_out = 0
         if not dry_run:
-            import anthropic
-            self.client = anthropic.Anthropic()
+            import os
+            from openai import OpenAI
+            self.client = OpenAI(api_key=os.environ["DEEPSEEK_API_KEY"], base_url="https://api.deepseek.com")
 
     def __call__(self, role, prompt, max_tokens=1024):
         model = MODELS[role]
@@ -86,12 +90,12 @@ class LLM:
         if self.dry_run:
             text = fake_answer(role, prompt)
         else:
-            r = self.client.messages.create(
+            r = self.client.chat.completions.create(
                 model=model, max_tokens=max_tokens, temperature=0,
                 messages=[{"role": "user", "content": prompt}])
-            text = r.content[0].text.strip()
-            self.tokens_in += r.usage.input_tokens
-            self.tokens_out += r.usage.output_tokens
+            text = (r.choices[0].message.content or "").strip()
+            self.tokens_in += r.usage.prompt_tokens
+            self.tokens_out += r.usage.completion_tokens
         self.calls += 1
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps({"role": role, "model": model, "text": text}), encoding="utf-8")
@@ -177,7 +181,7 @@ def score_set(llm, emails, rng, args):
 
     wiki = llm("wiki", PROMPTS["wiki"].format(
         project_page=PROJECT_PAGE,
-        emails="\n\n---\n\n".join(fmt(e, args.max_body) for e in build)), max_tokens=3000)
+        emails="\n\n---\n\n".join(fmt(e, args.max_body) for e in build)), max_tokens=6000)
 
     correct = 0
     for q, a in qa:
