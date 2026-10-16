@@ -24,3 +24,5 @@ results/sun_devil_ground_truth.md
 secrets/
 
 results/*_dryrun*.csv
+*.lof
+*.lot
