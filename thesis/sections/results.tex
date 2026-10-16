@@ -78,7 +78,14 @@ Macro precision & & 0.32 & 0.15 & 0.22 & 0.15 & 0.19 & 0.019 \\
 \label{tab:bench6}
 \end{table}
 
-Every method is far above the random baseline, which reaches a macro F1 of only 0.019. This confirms that the folders contain a real signal and that the comparison is not trivial. Keyword search has the highest F1 (0.39), but the combination of keywords and Method B has the highest recall (0.77). On three projects, Method B alone finds clearly more of the folder than keyword search: 0.92 instead of 0.70 for Portland General, 0.89 instead of 0.72 for Southern Trails and 0.90 instead of 0.74 for Project Stanley. These are folder emails that do not contain the project name and are found only through the people who work on the project.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/methods_pr.pdf}
+\caption{Macro precision and recall of every method against the employee folders.}
+\label{fig:methods_pr}
+\end{figure}
+
+Every method is far above the random baseline, which reaches a macro F1 of only 0.019 (Figure~\ref{fig:methods_pr}). This confirms that the folders contain a real signal and that the comparison is not trivial. Keyword search has the highest F1 (0.39), but the combination of keywords and Method B has the highest recall (0.77). On three projects, Method B alone finds clearly more of the folder than keyword search: 0.92 instead of 0.70 for Portland General, 0.89 instead of 0.72 for Southern Trails and 0.90 instead of 0.74 for Project Stanley. These are folder emails that do not contain the project name and are found only through the people who work on the project.
 
 Both clustering methods pay for this recall with low precision. Part of it is real: Method B also collects other work of the same people, for example 506 emails for Project Stanley against a folder of 31. Part of it is caused by the folders themselves. For Sun Devil in hyatt-k, keyword search reaches a precision of only 0.49 against the folder, although the hand check in Section~\ref{sec:folders} found that all sampled keyword hits outside the folder were real project emails. Emails that a method finds correctly but that the employee never filed count as false positives, which penalises every method that finds more than the folder.
 
@@ -111,7 +118,14 @@ A (cluster) & 0.19 [0.16, 0.21] & $-0.20$ [$-0.24$, $-0.17$] \\
 
 None of the intervals for the difference includes zero, so on F1 against the folders keyword search is significantly better than every other method. This has to be read together with Section~\ref{sec:folderbench}: the other methods gain recall, but every email they find outside the incomplete folders counts as an error. The folder F1 therefore cannot decide which method extracts the better project set; this is the question the held-out answer rate has to answer.
 
-The sensitivity analysis (Table~\ref{tab:sensitivity}) varies the settings of both methods. For Method B the default resolution of 1.0 gives the best F1, and the result stays stable for seed shares between 0.1 and 0.3 (F1 0.22 to 0.23); with a resolution of 0.5 or a seed share of 0.5 it collapses. Method A depends more on its settings: smaller clusters of about 50 emails raise its F1 from 0.19 to 0.28 at the same seed share of 0.2, mainly through higher recall.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/sensitivity.pdf}
+\caption{Macro F1 of Methods A and B for different seed shares and settings.}
+\label{fig:sensitivity}
+\end{figure}
+
+The sensitivity analysis (Table~\ref{tab:sensitivity} and Figure~\ref{fig:sensitivity}) varies the settings of both methods. For Method B the default resolution of 1.0 gives the best F1, and the result stays stable for seed shares between 0.1 and 0.3 (F1 0.22 to 0.23); with a resolution of 0.5 or a seed share of 0.5 it collapses. Method A depends more on its settings: smaller clusters of about 50 emails raise its F1 from 0.19 to 0.28 at the same seed share of 0.2, mainly through higher recall.
 
 \begin{table}[htbp]
 \centering

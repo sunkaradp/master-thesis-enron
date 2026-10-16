@@ -24,6 +24,7 @@ Data is not in the repo because it is too big.
 - predict_llm.py - Method C, LLM decides borderline emails from A and B (--dry-run to test)
 - bootstrap_eval.py - 95% bootstrap intervals and significance vs. keyword search
 - sensitivity.py - how A and B change with seed share, k and Louvain resolution
+- plots.py - figures for the Results chapter (thesis/figures)
 - har.py - held-out answer rate vs. random baseline (--dry-run tests it without API calls)
 
 Run from the repo root:

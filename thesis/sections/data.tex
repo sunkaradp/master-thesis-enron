@@ -22,24 +22,29 @@ This has two consequences for the analysis. First, activity of a project over ti
 
 \section{Known Projects in the Enron Dataset}
 
-The evaluation uses four reference projects, shown in Table~\ref{tab:projects}. The Dabhol power plant set was selected by hand in the aicoo preliminary study. For the other three projects, Enron employees created their own folders in their mailboxes, which I use for validation (Section~\ref{sec:folders}).
+I use two kinds of reference data. The first are folders that Enron employees created for a project in their own mailboxes (Section~\ref{sec:folders}). Table~\ref{tab:projects} lists the seven folders used for the folder benchmark. Sun Devil appears twice, because two employees kept their own folder for it. The second is the Dabhol power plant set, which was selected by hand in the aicoo preliminary study and has more than 800 emails. It has no single employee folder and is used for the self-check of the held-out answer rate (Section~\ref{sec:har}).
 
 \begin{table}[htbp]
 \centering
 \begin{tabular}{llr}
 \toprule
-Project & Source of the reference set & Emails \\
+Project & Mailbox & Folder emails \\
 \midrule
-Dabhol & aicoo preliminary study & 800+ \\
-Sun Devil & folder \texttt{projects/sun\_devil} (hyatt-k) & 152 \\
-Red Rock & folder \texttt{redrock\_mainline\_expansion} (campbell-l) & 77 \\
-Southern Trails & folder \texttt{tw\_projects/southern\_trails} (mcconnell-m) & 36 \\
+Sun Devil & hyatt-k & 152 \\
+Sun Devil & campbell-l & 7 \\
+Red Rock & campbell-l & 77 \\
+Southern Trails & mcconnell-m & 36 \\
+Portland General & hayslett-r & 37 \\
+Project Stanley & sanders-r & 31 \\
+Project Summer & kean-s & 51 \\
 \bottomrule
 \end{tabular}
-\caption{Reference projects. Email counts are unique emails in the folder.}
+\caption{Employee project folders used as reference data. Counts are unique emails in the folder.}
 \label{tab:projects}
 \end{table}
-% TODO: confirm the four projects with aicoo
+
+The main experiments with the held-out answer rate use four reference projects: Dabhol, Sun Devil, Red Rock and Southern Trails.
+% TODO: confirm the four main projects with aicoo
 
 Sun Devil was a natural gas pipeline expansion of Transwestern Pipeline Company into Arizona, planned in 2001 and 2002. Red Rock was an earlier expansion of the Transwestern mainline, and Southern Trails a pipeline that Transwestern looked at together with Questar. Three of the four projects come from the same business unit. This makes the task harder, because the methods have to separate projects that share people, places and vocabulary.
 

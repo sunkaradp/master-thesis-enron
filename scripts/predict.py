@@ -14,6 +14,7 @@ SEED_SHARE = 0.2
 PROJECTS = {
     "sun_devil_hyatt":    ("hyatt-k",     '"sun devil" OR sundevil*'),
     "sun_devil_campbell": ("campbell-l",  '"sun devil" OR sundevil*'),
+    "red_rock":           ("campbell-l",  '"red rock" OR redrock*'),
     "southern_trails":    ("mcconnell-m", '"southern trails" OR "southern trail"'),
     "portland_general":   ("hayslett-r",  '"portland general" OR PGE'),
     "project_stanley":    ("sanders-r",   'stanley'),
