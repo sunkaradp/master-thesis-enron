@@ -5,13 +5,13 @@
 
 A large part of project work in companies happens in email. Decisions, dates, open questions and responsibilities are discussed in messages and replies, and only a small part of this ends up in formal documents. When someone later needs to understand what happened in a project, for example a new team member, an auditor or a tool that should summarise the project, the history has to be rebuilt from the mailboxes of the people involved.
 
-The Enron email corpus~\cite{klimt2004} shows this situation well. It contains around 255,000 emails from 150 mailboxes between 1999 and 2002, written by real employees about real business. It includes real projects, for example the Dabhol power plant in India, which is discussed in more than 800 emails across 66 mailboxes. At the same time, the corpus shows how little of this project work exists in structured form. In a first analysis of the attachment names mentioned in the emails, only 11 Microsoft Project files appear in the whole corpus. The plans, changes and status of most projects were communicated by email.
+The Enron email corpus~\cite{klimt2004} shows this situation well. It contains around 255,000 emails from 150 mailboxes between 1999 and 2002, written by real employees about real business. It includes real projects, for example the Dabhol power plant in India, for which the aicoo preliminary study collected more than 800 emails by hand. At the same time, the corpus shows how little of this project work exists in structured form. In a first analysis of the attachment names mentioned in the emails, only 11 Microsoft Project files appear in the whole corpus. The plans, changes and status of most projects were communicated by email.
 
 Getting this information back is difficult. Emails are not tagged by project. The messages of one project are spread over many mailboxes and many months, and they are mixed with unrelated mail such as newsletters, internal announcements and other projects. Earlier work on email mostly looks either at single threads, which is too narrow to capture a project, or at broad topics, which is too vague. The project level sits between the two and has not been studied much on a public corpus, mainly because there is no ground truth to check results against.
 
 \section{Problem Statement}
 
-The obvious way to collect the emails of a project is to search for its name. In a first test on the Enron corpus I compared keyword search with project folders that Enron employees created themselves in their mailboxes. Keyword search found only between 22 and 72 percent of the emails in these folders. It missed emails from before the project had its name, emails that used other working names for the same project, and emails that were about partners or technical details without naming the project.
+The obvious way to collect the emails of a project is to search for its name. In a first test on the Enron corpus I compared keyword search with project folders that Enron employees created themselves in their mailboxes. Depending on the project, keyword search found only between 18 and 86 percent of the emails in these folders. It missed emails from before the project had its name, emails that used other working names for the same project, and emails that were about partners or technical details without naming the project.
 
 The employee folders are not a complete reference either. For the Sun Devil pipeline project, one employee kept a folder with 152 emails, but his mailbox contains more than 100 further emails about the same project outside this folder. A manual check of a random sample of 30 of these emails showed that all of them were real project emails. Even the people working on a project did not file all of its emails.
 
@@ -49,8 +49,8 @@ This thesis makes the following contributions:
 \begin{itemize}
   \item It defines the task of extracting the email set of a single project from an unlabelled public corpus.
   \item It proposes the held-out answer rate as a way to measure the quality of an extracted set without a hand-labelled gold standard, and checks it against project folders that employees created themselves.
-  \item It compares three extraction methods against a random baseline on four reference projects, with three repeated runs each, including cost and latency.
-  \item It provides a reproducible pipeline, packaged with Docker and run on a Kubernetes cluster, that others can use to repeat all results.
+  \item It compares three extraction methods against a random baseline on four reference projects with three repeated runs each, and reports the cost of each method.
+  \item It provides a reproducible pipeline, packaged with Docker, that others can use to repeat all results.
 \end{itemize}
 
 \section{Structure of the Thesis}

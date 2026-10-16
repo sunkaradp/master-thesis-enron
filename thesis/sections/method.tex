@@ -11,7 +11,7 @@ This thesis follows a build-and-evaluate design. I build methods that extract th
 The held-out answer rate measures how much useful and consistent project knowledge an email set contains. It works in five steps.
 
 \begin{enumerate}
-  \item \textbf{Split.} One fifth of the threads in the set are held out. The other four fifths are used to build the wiki.
+  \item \textbf{Split.} The emails of the set are grouped into threads by their subject, and one fifth of the threads are held out. The other four fifths are used to build the wiki. Splitting by thread keeps replies to a held-out email out of the wiki.
   \item \textbf{Questions.} A frozen question model writes three question-answer pairs for every held-out email. The questions ask about facts inside that email, such as who decided something, when it happened, which amount was agreed or which decision was made.
   \item \textbf{Wiki.} A frozen wiki builder creates a small wiki from the remaining four fifths. Every wiki has a fixed central page that defines what a project is: a shared undertaking, a stable group of people and a limited time span. Every other page has to refer back to it.
   \item \textbf{Answers.} A reader model answers each question using only the wiki.
@@ -23,11 +23,13 @@ The held-out answer rate is the share of correctly answered questions:
 \text{HAR} = \frac{\text{correctly answered questions}}{\text{all questions}}
 \end{equation}
 
-The idea is that a real project set contains enough consistent information to answer questions about its own held-out emails, while a random set of the same size does not. The question set is generated once and then frozen, so that every method is measured on the same questions.
+The idea is that a real project set contains enough consistent information to answer questions about its own held-out emails, while a random set of the same size does not.
+
+To keep the cost bounded, at most 10 held-out emails are used per set, which gives up to 30 questions, and the wiki is built from at most 120 emails, each cut to its first 1,500 characters. All models run with temperature 0, and every model call is cached. The questions are therefore fixed per email: the same email always gets the same three questions, whichever method selected it. Different methods select different emails, however, so they are not scored on one shared question set. This is why every method is compared with its own random baseline of the same size, and why every run is repeated three times with different splits.
 
 \section{Random Baseline}
 
-For every extracted set, a random set of the same size is drawn from the same time window and the same pool of senders, and processed by the same wiki builder. Each method is reported as its difference to this baseline, not as an absolute score. Before any method is evaluated, the benchmark has to pass a self-check: the hand-picked Dabhol set must score clearly above its random baseline. If it does not, the benchmark is not measuring anything useful and is fixed first.
+For every extracted set, a random set of the same size is drawn from the same mailbox and the same time window, from the first to the last email of the extracted set, and processed in exactly the same way. Each method is reported as its difference to this baseline, not as an absolute score. Before any method is evaluated, the benchmark has to pass a self-check: the hand-picked Dabhol set must score clearly above its random baseline. If it does not, the benchmark is not measuring anything useful and is fixed first.
 
 \section{Degradation Test}
 \label{sec:degradation}
@@ -58,7 +60,7 @@ Where emails had to be labelled by hand, an email counts as a project email if i
 
 \section{Experimental Setup}
 
-All three methods and the random baseline will be run on the four reference projects, three times each, to capture the variation of the language models. For every run I log the number of LLM calls and tokens, from which I compute cost and latency. At the moment the pipeline runs in Docker on my laptop, and a GitHub Actions workflow checks the code and builds the Docker image. I plan to run the full benchmark on the aicoo Kubernetes cluster. Differences between methods are reported with 95\% bootstrap confidence intervals: the emails of each mailbox are resampled 1,000 times and all scores are recomputed, so that a difference counts as real only if its interval does not include zero. A sensitivity analysis shows how Methods A and B depend on their settings: the seed share (0.1, 0.2, 0.3, 0.5), the number of clusters in Method A and the resolution of the Louvain method in Method B (0.5, 1.0, 2.0). All code, the frozen question set and the results are kept in the project repository, so that the results can be reproduced from scratch.
+All three methods and the random baseline will be run on the four reference projects, three times each, to capture the variation of the language models. For every run I log the number of LLM calls and tokens, from which I compute the cost. At the moment the pipeline runs in Docker on my laptop, and a GitHub Actions workflow checks the code and builds the Docker image. I plan to run the full benchmark on the aicoo Kubernetes cluster. Differences between methods are reported with 95\% bootstrap confidence intervals: the emails of each mailbox are resampled 1,000 times and all scores are recomputed, so that a difference counts as real only if its interval does not include zero. A sensitivity analysis shows how Methods A and B depend on their settings: the seed share (0.1, 0.2, 0.3, 0.5), the number of clusters in Method A and the resolution of the Louvain method in Method B (0.5, 1.0, 2.0). All code, the frozen question set and the results are kept in the project repository, so that the results can be reproduced from scratch.
 
 \section{Use of AI Tools}
 \label{sec:ai}
