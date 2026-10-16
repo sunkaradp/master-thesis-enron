@@ -53,31 +53,38 @@ Clustering finds about a third of the project emails that never mention the proj
 \label{sec:folderbench}
 % FIRST DRAFT by Claude (16.10.2026) from results/benchmark_v1.csv - rewrite in my own words.
 
-Before the held-out answer rate is available, I compared the methods on a simpler benchmark: six employee project folders from five mailboxes, scored with precision, recall and F1 against the folder. All methods run on the whole mailbox and never see the folder. Method A is seeded with the keyword hits and selects every cluster in which at least 20\% of the emails are keyword hits. The random baseline draws a set of the same size as the folder from the same mailbox, averaged over 100 runs. Table~\ref{tab:bench6} shows the F1 scores.
+Before the held-out answer rate is available, I compared the methods on a simpler benchmark: six employee project folders from five mailboxes, scored with precision, recall and F1 against the folder. All methods run on the whole mailbox and never see the folder. Methods A and B are seeded only with the keyword hits: Method A selects every cluster in which at least 20\% of the emails are keyword hits, and Method B every community in which at least 20\% of the members' activity falls on keyword hits. The random baseline draws a set of the same size as the folder from the same mailbox, averaged over 100 runs. Table~\ref{tab:bench6} shows the results.
 
 \begin{table}[htbp]
 \centering
-\begin{tabular}{lrrrrr}
+\small
+\begin{tabular}{lrrrrrrr}
 \toprule
-Project (mailbox) & Folder & Keyword & Cluster & Kw.\ + cluster & Random \\
+Project (mailbox) & Folder & Kw. & A & Kw.+A & B & Kw.+B & Random \\
 \midrule
-Sun Devil (hyatt-k) & 152 & 0.57 & 0.54 & 0.55 & 0.087 \\
-Sun Devil (campbell-l) & 7 & 0.19 & 0.00 & 0.19 & 0.000 \\
-Southern Trails (mcconnell-m) & 36 & 0.69 & 0.27 & 0.38 & 0.009 \\
-Portland General (hayslett-r) & 37 & 0.52 & 0.33 & 0.44 & 0.013 \\
-Project Stanley (sanders-r) & 31 & 0.23 & 0.00 & 0.18 & 0.005 \\
-Project Summer (kean-s) & 51 & 0.14 & 0.00 & 0.13 & 0.001 \\
+Sun Devil (hyatt-k) & 152 & 0.57 & 0.54 & 0.55 & 0.47 & 0.51 & 0.087 \\
+Sun Devil (campbell-l) & 7 & 0.19 & 0.00 & 0.19 & 0.00 & 0.19 & 0.000 \\
+Southern Trails (mcconnell-m) & 36 & 0.69 & 0.27 & 0.38 & 0.40 & 0.41 & 0.009 \\
+Portland General (hayslett-r) & 37 & 0.52 & 0.33 & 0.44 & 0.35 & 0.35 & 0.013 \\
+Project Stanley (sanders-r) & 31 & 0.23 & 0.00 & 0.18 & 0.10 & 0.09 & 0.005 \\
+Project Summer (kean-s) & 51 & 0.14 & 0.00 & 0.13 & 0.00 & 0.14 & 0.001 \\
 \midrule
-Macro average & & 0.39 & 0.19 & 0.31 & 0.019 \\
+Macro F1 & & 0.39 & 0.19 & 0.31 & 0.22 & 0.28 & 0.019 \\
+Macro recall & & 0.65 & 0.26 & 0.66 & 0.55 & 0.77 & 0.019 \\
+Macro precision & & 0.32 & 0.15 & 0.22 & 0.15 & 0.19 & 0.019 \\
 \bottomrule
 \end{tabular}
-\caption{F1 against employee folders on six projects (benchmark v1).}
+\caption{F1 per project and macro averages against employee folders (benchmark v1). Kw.\ = keyword search, A = embedding clustering, B = graph clustering.}
 \label{tab:bench6}
 \end{table}
 
-Every method is far above the random baseline, which reaches a macro F1 of only 0.019. This confirms that the folders contain a real signal and that the comparison is not trivial. Keyword search is the strongest method on this benchmark with a macro F1 of 0.39, followed by the combination of keywords and clustering (0.31) and clustering alone (0.19).
+Every method is far above the random baseline, which reaches a macro F1 of only 0.019. This confirms that the folders contain a real signal and that the comparison is not trivial. Keyword search has the highest F1 (0.39), but the combination of keywords and Method B has the highest recall (0.77). On three projects, Method B alone finds clearly more of the folder than keyword search: 0.92 instead of 0.70 for Portland General, 0.89 instead of 0.72 for Southern Trails and 0.90 instead of 0.74 for Project Stanley. These are folder emails that do not contain the project name and are found only through the people who work on the project.
 
-Two effects explain why clustering looks weak here. First, on three projects (Sun Devil in campbell-l, Stanley and Summer) no cluster passed the 20\% seed threshold, so Method A returned no emails at all. The keyword hits in these mailboxes are spread over many clusters instead of being concentrated in a few, which means the seeding rule has to be adapted for small or scattered projects. Second, the folder is not a complete gold standard. For Sun Devil in hyatt-k, keyword search reaches a precision of only 0.49 against the folder, although the manual check in Section~\ref{sec:folders} found that all sampled keyword hits outside the folder were real project emails. Emails that a method finds correctly but that the employee never filed are counted as false positives. This penalises every method that finds more than the folder, and it is the main reason why a label-free measure such as the held-out answer rate is needed.
+Both clustering methods pay for this recall with low precision. Part of it is real: Method B also collects other work of the same people, for example 506 emails for Project Stanley against a folder of 31. Part of it is caused by the folders themselves. For Sun Devil in hyatt-k, keyword search reaches a precision of only 0.49 against the folder, although the hand check in Section~\ref{sec:folders} found that all sampled keyword hits outside the folder were real project emails. Emails that a method finds correctly but that the employee never filed count as false positives, which penalises every method that finds more than the folder.
+
+On two projects (Sun Devil in campbell-l and Project Summer) neither Method A nor Method B selects anything, because the keyword hits are spread over many clusters and communities and none passes the 20\% seed rule. On a third (Project Stanley) Method A selects nothing. The seed rule therefore needs to be adapted for small or scattered projects.
+
+Together, these results define the role of Method C. Methods A and B find many project emails that keyword search misses, but also many emails that do not belong to the project. Method C is meant to keep the recall of the combined candidate set while removing these false positives.
 
 \section{Benchmark Self-Check}
 % TODO: Dabhol vs random baseline (Phase 1)
