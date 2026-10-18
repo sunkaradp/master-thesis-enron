@@ -50,7 +50,7 @@ PROMPTS = {
         "meeting rooms or greetings (for example who decided "
         "something, when it happened, which amount, which decision). Each question must "
         "make sense without seeing the email, so name the topic in the question. "
-        'Answer with JSON only: [{{"q": "...", "a": "..."}}, ...]'
+        'The answer must be short: a name, company, date, amount or at most 8 words. Answer with JSON only: [{{"q": "...", "a": "..."}}, ...]'
     ),
     "wiki": (
         "Build a short project wiki from these emails. Start with a page 'Project' "
@@ -68,6 +68,9 @@ PROMPTS = {
         "wrong fact is not. Reply with one word: CORRECT or INCORRECT."
     ),
 }
+
+
+from concurrent.futures import ThreadPoolExecutor
 
 
 class LLM:
@@ -166,6 +169,10 @@ def parse_qa(text):
     return [(i["q"], i["a"]) for i in items if isinstance(i, dict) and i.get("q") and i.get("a")][:3]
 
 
+def norm(text):
+    return " ".join(re.findall(r"[a-z0-9$]+", str(text).lower()))
+
+
 def score_set(llm, emails, rng, args):
     build, held = split_threads(emails, rng)
     if not build or not held:
@@ -174,8 +181,14 @@ def score_set(llm, emails, rng, args):
     build = sorted(rng.sample(build, min(len(build), args.max_wiki_emails)), key=lambda e: e["date"])
 
     qa = []
-    for e in held:
-        qa += parse_qa(llm("question", PROMPTS["question"].format(email=fmt(e, 3000))))
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for items in ex.map(lambda e: parse_qa(llm("question", PROMPTS["question"].format(email=fmt(e, 3000)))), held):
+            qa += items
+    if not qa:
+        return None
+    n_raw = len(qa)
+    build_text = norm(" ".join(fmt(e, args.max_body) for e in build))
+    qa = [(q, a) for q, a in qa if norm(a) and norm(a) in build_text]
     if not qa:
         return None
 
@@ -183,12 +196,15 @@ def score_set(llm, emails, rng, args):
         project_page=PROJECT_PAGE,
         emails="\n\n---\n\n".join(fmt(e, args.max_body) for e in build)), max_tokens=6000)
 
-    correct = 0
-    for q, a in qa:
+    def answer_and_judge(item):
+        q, a = item
         given = llm("reader", PROMPTS["reader"].format(wiki=wiki, q=q), max_tokens=200)
         verdict = llm("judge", PROMPTS["judge"].format(q=q, a=a, given=given), max_tokens=5)
-        correct += verdict.strip().upper().startswith("CORRECT")
-    return dict(n_wiki_emails=len(build), n_heldout=len(held), n_questions=len(qa),
+        return verdict.strip().upper().startswith("CORRECT")
+
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        correct = sum(ex.map(answer_and_judge, qa))
+    return dict(n_wiki_emails=len(build), n_heldout=len(held), n_questions_raw=n_raw, n_questions=len(qa),
                 n_correct=correct, har=correct / len(qa))
 
 
