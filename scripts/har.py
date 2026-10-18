@@ -81,7 +81,7 @@ class LLM:
         if not dry_run:
             import os
             from openai import OpenAI
-            self.client = OpenAI(api_key=os.environ["DEEPSEEK_API_KEY"], base_url="https://api.deepseek.com")
+            self.client = OpenAI(api_key=os.environ["DEEPSEEK_API_KEY"], base_url="https://api.deepseek.com", max_retries=10)
 
     def __call__(self, role, prompt, max_tokens=1024):
         model = MODELS[role]
@@ -181,7 +181,7 @@ def score_set(llm, emails, rng, args):
     build = sorted(rng.sample(build, min(len(build), args.max_wiki_emails)), key=lambda e: e["date"])
 
     qa = []
-    with ThreadPoolExecutor(max_workers=8) as ex:
+    with ThreadPoolExecutor(max_workers=4) as ex:
         for items in ex.map(lambda e: parse_qa(llm("question", PROMPTS["question"].format(email=fmt(e, 3000)))), held):
             qa += items
     if not qa:
@@ -202,7 +202,7 @@ def score_set(llm, emails, rng, args):
         verdict = llm("judge", PROMPTS["judge"].format(q=q, a=a, given=given), max_tokens=5)
         return verdict.strip().upper().startswith("CORRECT")
 
-    with ThreadPoolExecutor(max_workers=8) as ex:
+    with ThreadPoolExecutor(max_workers=4) as ex:
         correct = sum(ex.map(answer_and_judge, qa))
     return dict(n_wiki_emails=len(build), n_heldout=len(held), n_questions_raw=n_raw, n_questions=len(qa),
                 n_correct=correct, har=correct / len(qa))
