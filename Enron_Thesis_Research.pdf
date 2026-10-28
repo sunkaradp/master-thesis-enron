@@ -1,0 +1,182 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 20 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 19 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.kaggle.com/datasets/jivfur/enron-emails)
+>> /Border [ 0 0 0 ] /Rect [ 86.3622 575.1969 316.9922 587.1969 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/gordonwoodhull/enron-threads)
+>> /Border [ 0 0 0 ] /Rect [ 86.3622 530.1969 303.6922 542.1969 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://zenodo.org/records/18334093)
+>> /Border [ 0 0 0 ] /Rect [ 302.0122 513.1969 465.4422 525.1969 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/pdf/2606.27559)
+>> /Border [ 0 0 0 ] /Rect [ 319.5822 269.1969 460.2222 281.1969 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/pdf/2603.29454)
+>> /Border [ 0 0 0 ] /Rect [ 299.0422 252.1969 439.6822 264.1969 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/pdf/2511.22099)
+>> /Border [ 0 0 0 ] /Rect [ 236.7622 235.1969 377.4022 247.1969 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/pdf/2101.00027)
+>> /Border [ 0 0 0 ] /Rect [ 124.5022 218.1969 265.1422 230.1969 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/pdf/2204.05021)
+>> /Border [ 0 0 0 ] /Rect [ 325.1322 201.1969 465.7722 213.1969 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/pdf/2408.07291)
+>> /Border [ 0 0 0 ] /Rect [ 88.3622 170.1969 229.0022 182.1969 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/pdf/2507.18478)
+>> /Border [ 0 0 0 ] /Rect [ 274.5622 153.1969 415.2022 165.1969 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://downloads-cf.webis.de/theses/papers/kazimi_2024.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 88.3622 122.1969 360.7122 134.1969 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 
+  15 0 R ] /Contents 21 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 19 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+17 0 obj
+<<
+/PageMode /UseNone /Pages 19 0 R /Type /Catalog
+>>
+endobj
+18 0 obj
+<<
+/Author (Durga Prasad Sunkara) /CreationDate (D:20261028155227+01'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261028155227+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Extracting project e-mail sets from the Enron corpus) /Trapped /False
+>>
+endobj
+19 0 obj
+<<
+/Count 2 /Kids [ 4 0 R 16 0 R ] /Type /Pages
+>>
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2261
+>>
+stream
+GauHL?#SK=%Xl[,i7iB-*3UXBM3DDRk_HcSTR4<*)X'h#BFSNI1R_0r,<NWSrdl@fG1,_W2?ie#Kr`U_4?P_OPsPNYV"&A0!PDaT:[_1P1KYBRc6b>LI=UGEm+YZh3-hcr9J<[[/n`X)H?F32H$/iJ/;[1$k3VaJdf.NCK2i(>]uqOh`=!K&h.V'M4Q\ra%Fj6_V*"aK=/ZQ^"bsn+$:7=g[,+s,SZ`t:ZjLK)VEoLt"g#GTlJF9&,uq2"#\`27LYlO<Dften\N9WZm*E_":PX?o03[738<`972#@3[nJd-G4>JD]gt5j'3.]tL"8RGO\BUJ_^eIOPX-j['pOG;K%XtP2^VS1YUX<<:n3rgNZ8XE`nCD(]`fMe1@ijEoHllUZA/CHGBJ('eK@*Bi7&4[3@kd-M4pU^s-ChMQd+8-[C=(PnliD./Z.6aNl3J1CoGcciKdSX&^b';RCI9*id-%7^'"@uS4J@>]<AiM/2;m1G!ODNKS0U[e>"-ZFT`^G*Gli$4g>*@%+hbIuK&@bEP&(3g"6@`3e<\ji%t*Fm'[?g:@9"8(DSF)4kmZ'ZGESWQTFIPG]XLMn(j7s)i$?!o,WQ"CJ@TmJE,fl>A-2dN2T?G'*MG0s-=]SPM`":\T"qq_U#'6@`aa9.8l)B2G9rq,hq!U+J0A<,<b);.5[ZN3ON5^mYuo)hMF-PAa!f\h(iDgZ\_^/V/Y-fBC.mjS7D(Z&G.#U+B-DK_R=rIeV5n/p>;?9&R_k*+6AZ-%"^&qY<6>kI@5nX>7']r7SKFdbmNU=DUOWGMKjFf9Bb%8k3XjWZr,Ve\]#Z5fM3rsAn?!iDg=]nUfl1Y!ZU[[K2n+D[)$;nQ8@FO=On6*s6J0We]I':P6:h29_,V=oNlLEib%$+PGmrM'4j9i!G/h6RBQVmb0lHP[Pk6BE@]Ud7`fh%4\7S[Z[i2-<0p_UmA`qjJ!09$KKm9Csa)q)f(rkXI=dr1E98N]+_bM-Qapm'n/V\,eH<[9bHRg([FdE@#CfaNP]U[5Z-WX$%c!l=<a,`oqFcO<%4C5a,4mHgoq#:6CgK.:;a8s0'oqh*aco1WO/.s.qC?SEJr>5h3;Y$fU>TS_uSIhMBh^?$OeIVHJ":VU#5E*DtZq;htM$!b0;>SCho/2CFjee.e*[;F(VeSpujHX)h`a`;'GG:DSRHkc.i#VouXIq(i.HAK012Dn]b,dO&1jKq.kuIEfKCakrg:NkW\1g*g"RqX;bJ?+h_'Lji6@01bO;Voi2C2YUMEFF"W9?4VeXh`&Zphaun_qinr=^lpbaqt+Y8_=X1qtB,QPKAO-^`)K0LIuUhX;`D=>EBDAd[R9,4.4K!J)aX-;*>%?9t:RKQgsZQdGmo"H'#D1@.EMNhWQLqFE<u&k.d!X2kOYN@@5/P;5"4]PD9X]lnFh,pRAgFooi=q0b*W>,rPOi2Mh3P#FH"aFehMrn;><`?'3a*jiH*H$/Psck`7lk[YOe^Rc@=_jZ-t-ZQU_Q6ib0[3e+u\Lu"&F.!6[nr>g<in&g3AbS[WH^4<OSHjk7:'N38d;UG])'lFa0`#Gh$=-1J71=\q`;QC#`AGVk^bnW(c]eA$^CFq+nQb>"L*CqK4,tJtP/@5Pfm[I`asf(n"X)2is7lMRWZ&;.fN.ho[d@[S)"7pWNrjZ[_FWEHhP(VD3K?hcYUeNHFsU;eX(A*+>[p.q92Vip4$1[@CjPbJIS>6Q+2[mWS<<ed;)Rq3^[:"ps1d/h:DIUp]r>t1Dn3i:O#tJC\_NVO3-Tc*@1JN9RDH#,p2k&Z*Cn>fO'cGiCSO;@iert'74\PF(ZBK8ES_\,%l5?A8tX4Uq%#7=Z`"oBgoA&d`5-*>OWuuaH>*:aU=8??HL&Jp+,<EcWk"83hmK=@&pdG:%h(KQ\=J>nZKulB21$d14'LaGGZm+bqqqV63,*g3Wl-STM'5T*dj0Xt%Rq`_,D.Da6erqYH=Qh08_[!,62GBQE4_l!9'_Bp.^ubORbD6eB:"'7l&7";W0;ZI9uS"j"$<1.4ko3u"M.ruE$HG9_U7F!/_sm+PEP=FE5oEDEEMiYh&ggcho\"8IDD$EqMTg/qulQoBFN(dq]a!3^CIlcD)N=?r>.2$iF]In[!VtJ?MuA:AiDB75jn9T6e8QN9>`Y'Z$mJ[s8/qcnYpUZeN\TYE=ctOZERm(j?lZFX6i!?C'seo0*_<]IO&9qS=FT5]ijTo+,o!'>B']VY'[Mp)TRmXEWF_X9G7[7SaWe6Zi:&-q#nb~>endstream
+endobj
+21 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2316
+>>
+stream
+Gau`T?#SK-&q/*0R)ehCVY+ddDeV+6'Xs"fV?ZnD)Afb?[TH1uQDCUn^OAK6_bM2T]ZgNP-%KH=B$Qg41IM#sJHrpdS!<tl(GPg<#=!aX)Z5CZYkS2/MlT(Gr9hfT-".Dh0M>m7c]^A"jjfu)T)2N)Y21eH+)H\9-t2sf!5@@EZdu9(!cP'XJdZr.Mf5ipO7i"_eK6Gin]&718aFA$h`Gk"#Drj89@.?;Y/00)R[+5Js1fRU.p3qmB6]9[E5?&e<3X7NQ'@"$>,,K(oF4blAuISm55+<mrpY6O[iAF+0,Q/?mgX4F$k'd971C#Z5cXQd,cm)r>Mo^-/fP81Cg\J6"591lUtf]uEYPWm1kWD6$:DAN+J]J/)eK;];0?JcKg6*oU*+C[-(8(B,h)gXB\tb1'hD?0#E9J+&[aH7"$+n^hi4@u3J&TRagp&cd6&_Ss-(tE'=c@Cg\*("TucefWpR=BBKk_1:LC2_\%%`i/@"YXiYjRT<`C6SGo?p,UTmq52f,/.#V>PA<1B1A$98i;;K;TV^u-kfQ-7%p?s.7I3jXkD1shNC@I()^#Qhc1**'m64q",RWb^/In\V()5MMn=JR>@L2X3.9N/N[MYI5?WO/Ai6l^RDM]\.Q,^6kT_NZ)b,\e<Oa<L/8(>o,uB*mNpZ>u@d:73@a'E1E=U4t`D$E$>R?BCQ*_Sj%8+SiGa@M[n"l].7<jbYQ;2L(](d,tZ`P(@^S@\=[rq>Dre/#O?T:1^#RY&5!;F8P+1.X@l%#9b&LO8/Z5`YA]1WbDiLnm<%&=%GB1SVEg<dEnYr?Vr.8e?)oDXWtVj0[JTZd_#(S1X?E3`61IZe>SHHIPBF],@9(Y_6.Tdi-l^Q(U+he*Poq]u"mcKY3VH8FoeQ5nNr1RX@G!c7Eo5UM478(CHRG2O'^AHf+j6G;%R[#9:*rt@^Q=*X2gN)W$.qefUhHQ7H!M+)s"/.V!q)_E>4Ya6O9&HVjW&+OXn%>I2s[8SSDS!Dq`"<[_N6&5:uUA\7_JA0Ko`Mj5d'J#RUdh*iYgYaKn2R.q@R[OqYCt2RX/k$TTDh[WA[[ZGDbXaT8$e8c,3IDLWnEHmW^Up<=7pQ8=\qa-MRZ,Lh>UAMX$/9,8ScOK190$h]dR*e!]%4bn-geKh=_gNKW=jFnO:"l4)+ojAP64=&)gI`HO/n'6rCf+&7-iKJcagDXFZ_#AtJqc..D/CRoo7kn;[Q)D48*!([+pbK<]a=]&seM@3Jhr?kt3V$fj%"=XP9+$TVR[7'2:4(.INDFII^#/@cg\%$@P@]m7!HqBW!j=IO:O;bOkqPjW`i,8&U)-:(t=*;+rXLLMY(bDZ.lla$I[EGu:RJ!RVCE&:VI@jI0mc20Hh'mVM:p'P^B@I+`-!cOt>aUO)3\Qh)9&TFN"]UWmUW4Cos-@Ud%<%>^P=#5<UFXl-h5GBRG?/RPUaYqRfA;$WFt7an:saCTYiEE4-osPb]r$bI"f`FEao;s#3t`lEg^h=%la=a@[$.\3+JZgE;/<e:DYVMJ%&e.f=%ZLke&%,\@<?-u+Q2L3#&7?U$XRj>e_Y#f"mgJH2l>aGgcm(Ijo)CGL'm_CrZcAj:p'*p@\eY3[1a>b^E8_67FcA0lhXZ99!K;0XBM:D([WV:qQmg*grfO5'oEF?>:rHA2ro/I`]gZBpI!O[C%C7q'6Gbs,d>T&p,B>PMnap@Q3"mIh!?DqEDgI-0U"rQ<LX[Mj+9B4_GksH4#_dB[[m\[Q]PSja7C?i+3Jl]Z$-Cqk`KCXke```_VitKK-f:nAfNJk=HoO[i;U+@_U\<OUD\b)P$f?MdH,>bdo"uiY";6[!Ne:.?M&!>i=\>_,9.&d>Iq'HqK/\T!>t^Bp:U2caJYZC$ntG4561?=$(7Wn"rJrJ!W4/qE!2!cq8Dm;@!479IssFo]7*GpCj,$_)2\8m,DhcVJI6#8p[+CB&N<r%IHuX'nTNrYVou@^GS0IT0CUV"SYTm`HUI'2O!J@RZQ4"O+AS6lYbOW]NEu2eMd4ks<mfMsQ#1F\iO@mXl%Z4Q#U.OaSKfEN;W>rQ\Nd+6IXHI$eIdq*K,@)b8RLAQZR("AA8Q39%IHX1pkB_k!:DhQo)fi]RG=LiO*.P;BM"t%H?megEsb%j4I?@!N*i4KF:%uD5Bt9nn:Kj.SugIt99,pNnbMN,fn_smVC1&c1tEFN347mF:YR\OFR/l'ch\k$>E:,Fh6>B'r4!9_>p^$i>^to1&!%K9EWZh6q:T'cg*]t7MoUU"GeACd3,hBLN8(*M(WX_AYfYQo[,FFS!g0lL`[?`;pQ<e[_:;m>0PS)~>endstream
+endobj
+xref
+0 22
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000526 00000 n 
+0000000728 00000 n 
+0000000926 00000 n 
+0000001113 00000 n 
+0000001297 00000 n 
+0000001481 00000 n 
+0000001666 00000 n 
+0000001851 00000 n 
+0000002036 00000 n 
+0000002220 00000 n 
+0000002405 00000 n 
+0000002616 00000 n 
+0000002909 00000 n 
+0000002979 00000 n 
+0000003306 00000 n 
+0000003373 00000 n 
+0000005726 00000 n 
+trailer
+<<
+/ID 
+[<3eaa08015b7db0470a6116c812d2ab2a><3eaa08015b7db0470a6116c812d2ab2a>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 18 0 R
+/Root 17 0 R
+/Size 22
+>>
+startxref
+8134
+%%EOF
