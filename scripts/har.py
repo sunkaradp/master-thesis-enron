@@ -53,10 +53,10 @@ PROMPTS = {
         'The answer must be short: a name, company, date, amount or at most 8 words. Answer with JSON only: [{{"q": "...", "a": "..."}}, ...]'
     ),
     "wiki": (
-        "Build a short project wiki from these emails. Start with a page 'Project' "
+        "Build a detailed project wiki from these emails. Start with a page 'Project' "
         "(definition: {project_page}). Then add pages for people, decisions, dates, "
         "amounts and open issues. Keep facts exact (names, dates, numbers). "
-        "Maximum 3000 words. Markdown only.\n\nEMAILS:\n\n{emails}"
+        "Maximum 8000 words. Markdown only.\n\nEMAILS:\n\n{emails}"
     ),
     "reader": (
         "Answer the question using ONLY this wiki. If the wiki does not contain the "
@@ -80,11 +80,11 @@ class LLM:
         self.tokens_in = self.tokens_out = 0
         if not dry_run:
             import os
-            from openai import OpenAI
-            self.client = OpenAI(api_key=os.environ["DEEPSEEK_API_KEY"], base_url="https://api.deepseek.com", max_retries=10)
+            import anthropic
+            self.client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"], max_retries=10)
 
     def __call__(self, role, prompt, max_tokens=1024):
-        model = MODELS[role]
+        model = "claude-sonnet-5-5"
         key = hashlib.sha256(f"{role}|{model}|{prompt}".encode()).hexdigest()
         path = CACHE / ("dry" if self.dry_run else "") / f"{key}.json"
         if path.exists():
@@ -93,12 +93,12 @@ class LLM:
         if self.dry_run:
             text = fake_answer(role, prompt)
         else:
-            r = self.client.chat.completions.create(
-                model=model, max_tokens=max_tokens, temperature=0,
+            r = self.client.messages.create(
+                model=model, max_tokens=max_tokens, thinking={"type": "between_tools"},
                 messages=[{"role": "user", "content": prompt}])
-            text = (r.choices[0].message.content or "").strip()
-            self.tokens_in += r.usage.prompt_tokens
-            self.tokens_out += r.usage.completion_tokens
+            text = "".join(b.text for b in r.content if b.type == "text").strip()
+            self.tokens_in += r.usage.input_tokens
+            self.tokens_out += r.usage.output_tokens
         self.calls += 1
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps({"role": role, "model": model, "text": text}), encoding="utf-8")
@@ -194,12 +194,12 @@ def score_set(llm, emails, rng, args):
 
     wiki = llm("wiki", PROMPTS["wiki"].format(
         project_page=PROJECT_PAGE,
-        emails="\n\n---\n\n".join(fmt(e, args.max_body) for e in build)), max_tokens=6000)
+        emails="\n\n---\n\n".join(fmt(e, args.max_body) for e in build)), max_tokens=12000)
 
     def answer_and_judge(item):
         q, a = item
         given = llm("reader", PROMPTS["reader"].format(wiki=wiki, q=q), max_tokens=200)
-        verdict = llm("judge", PROMPTS["judge"].format(q=q, a=a, given=given), max_tokens=5)
+        verdict = llm("judge", PROMPTS["judge"].format(q=q, a=a, given=given), max_tokens=20)
         return verdict.strip().upper().startswith("CORRECT")
 
     with ThreadPoolExecutor(max_workers=4) as ex:

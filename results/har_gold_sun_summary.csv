@@ -1,0 +1,2 @@
+method,project,mean,std,mean_random,std_random,delta
+gold,sun_devil_hyatt,0.229,0.042,0.068,0.033,0.161

@@ -1,0 +1,7 @@
+method,project,run,n_set,n_wiki_emails,n_heldout,n_questions_raw,n_questions,n_correct,har
+gold,sun_devil_hyatt,0,152,117,30,90,26,5,0.192
+random[gold],sun_devil_hyatt,0,152,120,30,90,29,1,0.034
+gold,sun_devil_hyatt,1,152,120,30,90,40,11,0.275
+random[gold],sun_devil_hyatt,1,152,120,30,87,29,2,0.069
+gold,sun_devil_hyatt,2,152,120,30,90,32,7,0.219
+random[gold],sun_devil_hyatt,2,152,120,30,90,30,3,0.100
