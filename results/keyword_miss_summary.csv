@@ -1,0 +1,7 @@
+method,projects,miss_recall,found_miss,n_keyword_miss,precision,recall,f1,pooled_miss_recall
+graph,7,0.369,38,178,0.131,0.474,0.190,0.213
+keyword+graph,7,0.369,38,178,0.177,0.693,0.263,0.213
+llm,1,0.304,14,46,0.471,0.789,0.590,0.304
+cluster,7,0.035,5,178,0.131,0.220,0.162,0.028
+keyword+cluster,7,0.035,5,178,0.211,0.599,0.292,0.028
+keyword,7,0.000,0,178,0.297,0.588,0.361,0.000

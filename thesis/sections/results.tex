@@ -88,6 +88,30 @@ Macro precision & & 0.30 & 0.13 & 0.21 & 0.13 & 0.18 & 0.018 \\
 
 Every method is far above the random baseline, which reaches a macro F1 of only 0.018 (Figure~\ref{fig:methods_pr}). This confirms that the folders contain a real signal and that the comparison is not trivial. Keyword search has the highest F1 (0.36), but the combination of keywords and Method B has the highest recall (0.69). On three projects, Method B alone finds clearly more of the folder than keyword search: 0.92 instead of 0.70 for Portland General, 0.89 instead of 0.72 for Southern Trails and 0.90 instead of 0.74 for Project Stanley. These are folder emails that do not contain the project name and are found only through the people who work on the project.
 
+% FIRST DRAFT by Claude (01.12.2026) from results/keyword_miss.csv - rewrite in my own words.
+Table~\ref{tab:keywordmiss} makes this explicit. It counts only the folder emails that keyword search does not find, which is the fair comparison for methods that do not depend on the project name (Section~\ref{sec:folders}). Over all seven folders, keyword search misses 178 folder emails. Method B finds 38 of them, Method A only 5. Method B is strong on the three projects where the same people worked on the project over a longer time: it finds 10 of 11 missed emails for Portland General, 7 of 10 for Southern Trails and 5 of 8 for Project Stanley. On Red Rock and Project Summer, which hold 102 of the 178 missed emails, no method finds a single one.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Project (mailbox) & Missed by keywords & Found by A & Found by B \\
+\midrule
+Sun Devil (hyatt-k) & 46 & 3 & 16 \\
+Sun Devil (campbell-l) & 1 & 0 & 0 \\
+Red Rock (campbell-l) & 60 & 0 & 0 \\
+Southern Trails (mcconnell-m) & 10 & 0 & 7 \\
+Portland General (hayslett-r) & 11 & 2 & 10 \\
+Project Stanley (sanders-r) & 8 & 0 & 5 \\
+Project Summer (kean-s) & 42 & 0 & 0 \\
+\midrule
+Total & 178 & 5 & 38 \\
+\bottomrule
+\end{tabular}
+\caption{Folder emails that keyword search does not find, and how many of them Methods A and B find. The combinations with keyword search find the same emails as A and B alone.}
+\label{tab:keywordmiss}
+\end{table}
+
 Both clustering methods pay for this recall with low precision. Part of it is real: Method B also collects other work of the same people, for example 506 emails for Project Stanley against a folder of 31. Part of it is caused by the folders themselves. For Sun Devil in hyatt-k, keyword search reaches a precision of only 0.49 against the folder, although the hand check in Section~\ref{sec:folders} found that all sampled keyword hits outside the folder were real project emails. Emails that a method finds correctly but that the employee never filed count as false positives, which penalises every method that finds more than the folder.
 
 On two projects (Sun Devil in campbell-l and Project Summer) neither Method A nor Method B selects anything, because the keyword hits are spread over many clusters and communities and none passes the 20\% seed rule. On Project Stanley and Red Rock, Method A selects nothing either. Red Rock is the hardest project overall: keyword search finds only 22\% of its folder, and the 27 emails that Method B selects lie all outside the folder. The emails of this project use other working names such as ``TW Mainline Expansion'', so neither the name nor the people around the few keyword hits lead to the folder. The seed rule therefore needs to be adapted for small or scattered projects.
@@ -185,9 +209,27 @@ Keyword & 218 & 0.087 (0.059) & 0.076 (0.039) & 0.010 \\
 
 All methods score above their random baseline, and the order is almost the reverse of the folder benchmark: Method B has the largest difference (0.106) and keyword search the smallest (0.010), while on the folder F1 of the same mailbox keyword search is best (0.57) and Method B worst (0.47). The differences between the methods, however, are smaller than the standard deviations over the runs. A single run often changes the order. Together with the degradation test in Section~\ref{sec:validation}, this means that these differences cannot be read as a ranking.
 
-Method C was run only on Sun Devil (hyatt-k). It kept the 218 keyword hits and accepted 37 of the candidates from Methods A and B, which gives a set of 255 emails. Its held-out answer rate was 0.025 above the random baseline with \texttt{deepseek-chat}. With Claude Sonnet, the same set scored 0.026 below its baseline in a repetition with three runs (0.071 against 0.098). Both values lie inside the run-to-run variation.
-% TODO: run scripts/eval.py and scripts/bootstrap_eval.py again: data/predictions.csv already contains the Method C set for sun_devil_hyatt, so its folder precision, recall and F1 can be added to Table 5.3 without new model calls.
-% TODO: decide with Oliver whether Method C stays limited to Sun Devil (then: Limitations).
+Method C was run only on Sun Devil (hyatt-k), with \texttt{deepseek-chat}. It kept the 218 keyword hits and accepted 37 of the candidates from Methods A and B, which gives a set of 255 emails. Against the folder, Method C reaches the highest F1 on this project (Table~\ref{tab:methodc}). The bootstrap from Section~\ref{sec:sensitivity} shows that its difference to keyword search, $+0.017$ with a 95\% interval of [$-0.013$, $0.052$], is not significant. It is, however, the only method that is not significantly worse than keyword search on this project: Methods A and B and both combinations lie significantly below it. Method C keeps 14 of the 16 missed folder emails that Method B finds, while its precision stays close to that of keyword search. This is the role Method C was designed for in Section~\ref{sec:folderbench}: keep the recall of the candidates and remove their false positives.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Emails & Precision & Recall & F1 & Missed emails found \\
+\midrule
+Keyword & 218 & 0.486 & 0.697 & 0.573 & 0 of 46 \\
+A (cluster) & 210 & 0.462 & 0.638 & 0.536 & 3 of 46 \\
+B (graph) & 236 & 0.390 & 0.605 & 0.474 & 16 of 46 \\
+Keyword + B & 327 & 0.373 & 0.803 & 0.509 & 16 of 46 \\
+C (LLM) & 255 & 0.471 & 0.789 & 0.590 & 14 of 46 \\
+\bottomrule
+\end{tabular}
+\caption{All methods against the Sun Devil folder in hyatt-k (152 emails). Method C with \texttt{deepseek-chat}.}
+\label{tab:methodc}
+\end{table}
+% Bootstrap source: results/bootstrap_with_llm/bootstrap_ci.csv, row sun_devil_hyatt/llm. Do NOT use the llm macro row in that folder: it counts the projects without Method C as zero.
+
+On the held-out answer rate, Method C scored 0.025 above its random baseline with \texttt{deepseek-chat}. With Claude Sonnet, the same set scored 0.026 below its baseline in a repetition with three runs (0.071 against 0.098). Both values lie inside the run-to-run variation.
 
 \section{Cost}
 \label{sec:cost}
