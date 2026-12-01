@@ -39,14 +39,11 @@ import pandas as pd
 DB = Path("data/processed/enron.db")
 CACHE = Path("data/cache/har")
 
-MODELS = {
-    "question": "deepseek-chat",
-    "wiki": "deepseek-chat",
-    "reader": "deepseek-chat",
-    "judge": "deepseek-chat",
-    "describe": "deepseek-chat",
-    "assign": "deepseek-chat",
-}
+# One model for every role (question, wiki, reader, judge, describe, assign).
+# deepseek-chat was used from 16.10.2026; claude-sonnet-5-5 from 17.11.2026.
+# The model name is part of every cache key, so results of the two never mix.
+MODEL = "claude-sonnet-5-5"
+MODELS = {role: MODEL for role in ("question", "wiki", "reader", "judge", "describe", "assign")}
 
 PROJECT_PAGE = (
     "A project is a shared undertaking with a stable group of people and a limited "
@@ -96,7 +93,7 @@ class LLM:
             self.client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"], max_retries=10)
 
     def __call__(self, role, prompt, max_tokens=1024):
-        model = "claude-sonnet-5-5"
+        model = MODELS.get(role, MODEL)
         key = hashlib.sha256(f"{role}|{model}|{prompt}".encode()).hexdigest()
         path = CACHE / ("dry" if self.dry_run else "") / f"{key}.json"
         if path.exists():

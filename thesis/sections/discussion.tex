@@ -6,7 +6,8 @@
 
 \section{Which Method Works for Which Project}
 \begin{itemize}
-  \item TODO: compare keyword, A, B (and C on Sun Devil) per project; projects with a clear name vs.\ projects with many working names
+  \item TODO: compare keyword, A, B and C per project; projects with a clear name vs.\ projects with many working names
+  \item Results to use: C is the only method significantly better than keyword (macro F1 +0.028, Table~\ref{tab:bootstrap}); gains on Portland General and Sun Devil, none where A and B propose nothing (Table~\ref{tab:methodc})
   \item Results to use: Table~\ref{tab:bench6} (F1 per project), recall of B on Portland General, Southern Trails, Project Stanley (Section~\ref{sec:folderbench}), A and B select nothing on scattered projects
   \item Open point: keyword search wins on folder F1, but the folders are incomplete (Section~\ref{sec:folders})
 \end{itemize}
@@ -40,7 +41,7 @@ The results of this thesis are limited in several ways.
   \item \textbf{Incomplete folders.} The employee folders are the only labels in the corpus, but they hold only what one person decided to file. For Sun Devil, the folder covers around 58\% of the project emails in its own mailbox. Folder-based precision therefore underestimates every method.
   \item \textbf{One company and one business unit.} All data comes from Enron, and four of the seven folders (Sun Devil twice, Red Rock and Southern Trails) come from the same pipeline business. The results may not carry over to other companies, other industries or modern communication, which also runs through chat tools.
   % FIRST DRAFT by Claude (01.12.2026): the next three items were corrected or added - rewrite in my own words.
-  \item \textbf{One project for the held-out answer rate.} The held-out answer rate and Method C were run only on Sun Devil (hyatt-k). Whether the results hold for other projects is open.
+  \item \textbf{One project for the held-out answer rate.} The held-out answer rate was run only on Sun Devil (hyatt-k). Whether its results hold for other projects is open. Method C was run on all seven folders, but only once and with one model.
   \item \textbf{Variation and change of the LLMs.} The wiki builder, question model, reader and judge are LLMs, and their output can change between runs and model versions. I cache all calls and repeat every measurement over several runs, but the held-out answer rate still varies strongly between runs, mainly with the held-out threads. During the work the provider changed from DeepSeek to Anthropic; results of the two providers are reported separately and never averaged.
   \item \textbf{The judge.} LLM judges can be biased, for example towards longer answers~\cite{zheng2023}. The same model also writes the questions and the wiki. The short reference answers and the binary decision reduce this risk, but do not remove it.
 \end{itemize}
