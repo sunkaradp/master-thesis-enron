@@ -29,3 +29,7 @@ results/*_dryrun*.csv
 
 results/sun_devil_emails.csv
 results/keyword_sun.csv
+
+scripts/debug_*.py
+scripts/fix_*.py
+scripts/patch_*.py
