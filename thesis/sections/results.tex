@@ -117,7 +117,7 @@ A (cluster) & 0.16 [0.14, 0.19] & $-0.20$ [$-0.24$, $-0.16$] \\
 \label{tab:bootstrap}
 \end{table}
 
-None of the intervals for the difference includes zero, so on F1 against the folders keyword search is significantly better than every other method. This has to be read together with Section~\ref{sec:folderbench}: the other methods gain recall, but every email they find outside the incomplete folders counts as an error. The folder F1 therefore cannot decide which method extracts the better project set; this is the question the held-out answer rate has to answer.
+None of the intervals for the difference includes zero, so on F1 against the folders keyword search is significantly better than every other method. This has to be read together with Section~\ref{sec:folderbench}: the other methods gain recall, but every email they find outside the incomplete folders counts as an error. The folder F1 therefore cannot decide alone which method extracts the better project set. Whether the held-out answer rate can decide it is tested in Section~\ref{sec:validation}.
 
 \begin{figure}[htbp]
 \centering
@@ -153,14 +153,96 @@ B & seed 0.5, resolution 1.0 & 0.12 & 0.24 & 0.16 \\
 I keep the default settings for the main results. Choosing the best setting on the same folders that are used for scoring would overfit the methods to these folders. The analysis instead shows that the conclusions do not depend on a lucky setting for Method B, and that Method A has room for improvement with finer clusters, which I will test on the reference projects that were not used here.
 
 \section{Benchmark Self-Check}
-% TODO: Dabhol vs random baseline (Phase 1)
-% TODO: degradation test (Section 4.4): HAR at 0, 10, 25, 50% foreign emails, from results/har_degrade_summary.csv
+\label{sec:selfcheck}
+% FIRST DRAFT by Claude (01.12.2026) from results/har_gold_sun_summary.csv - rewrite in my own words.
+
+The self-check asks whether a known project set scores clearly above a random set of the same size. I ran it on the Sun Devil folder in hyatt-k (152 emails) with the first version of the held-out answer rate, three runs, using Claude Sonnet for all roles. The folder set reached a held-out answer rate of 0.229 (standard deviation 0.042 over the runs), and its random baseline 0.068 (0.033). The difference of 0.161 is about four times the run-to-run variation, so the benchmark passes the self-check: a real project set keeps clearly more confirmed facts than a random set of emails from the same mailbox and time.
+% TODO: Dabhol self-check (planned in Section 4.3) - run it or remove it.
 
 \section{Comparison of Methods}
-% TODO: A, B, C vs random baseline on 4 projects x 3 runs, difference to baseline with range
+\label{sec:comparison}
+% FIRST DRAFT by Claude (01.12.2026) from results/har_v2_summary.csv and results/har_claude_sun*_summary.csv - rewrite in my own words.
+
+Table~\ref{tab:harmethods} shows the held-out answer rate of every method on Sun Devil (hyatt-k), with the first version of the measure, three runs and \texttt{deepseek-chat} for all roles. Every method is compared with its own random baseline of the same size.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Method & Set size & HAR (std) & Random (std) & Difference \\
+\midrule
+B (graph) & 236 & 0.132 (0.075) & 0.026 (0.026) & 0.106 \\
+A (cluster) & 210 & 0.110 (0.038) & 0.031 (0.033) & 0.078 \\
+Keyword + A & 248 & 0.077 (0.022) & 0.025 (0.025) & 0.053 \\
+Keyword + B & 327 & 0.086 (0.058) & 0.039 (0.036) & 0.046 \\
+C (LLM) & 255 & 0.080 (0.029) & 0.055 (0.034) & 0.025 \\
+Keyword & 218 & 0.087 (0.059) & 0.076 (0.039) & 0.010 \\
+\bottomrule
+\end{tabular}
+\caption{Held-out answer rate of every method on Sun Devil (hyatt-k), first version of the measure, three runs, \texttt{deepseek-chat}. Difference = method minus its own random baseline.}
+\label{tab:harmethods}
+\end{table}
+
+All methods score above their random baseline, and the order is almost the reverse of the folder benchmark: Method B has the largest difference (0.106) and keyword search the smallest (0.010), while on the folder F1 of the same mailbox keyword search is best (0.57) and Method B worst (0.47). The differences between the methods, however, are smaller than the standard deviations over the runs. A single run often changes the order. Together with the degradation test in Section~\ref{sec:validation}, this means that these differences cannot be read as a ranking.
+
+Method C was run only on Sun Devil (hyatt-k). It kept the 218 keyword hits and accepted 37 of the candidates from Methods A and B, which gives a set of 255 emails. Its held-out answer rate was 0.025 above the random baseline with \texttt{deepseek-chat}. With Claude Sonnet, the same set scored 0.026 below its baseline in a repetition with three runs (0.071 against 0.098). Both values lie inside the run-to-run variation.
+% TODO: run scripts/eval.py and scripts/bootstrap_eval.py again: data/predictions.csv already contains the Method C set for sun_devil_hyatt, so its folder precision, recall and F1 can be added to Table 5.3 without new model calls.
+% TODO: decide with Oliver whether Method C stays limited to Sun Devil (then: Limitations).
 
 \section{Cost}
-% TODO: cost and time per run and method
+\label{sec:cost}
+% FIRST DRAFT by Claude (01.12.2026) from the console output of har.py (01.12.2026) - rewrite in my own words.
+
+Methods A and B and keyword search need no language model. They run on a normal laptop CPU, and the folder benchmark with all seven projects, the bootstrap and the sensitivity analysis needs no paid service.
+
+The held-out answer rate is the expensive part. The degradation test with the question bank (Section~\ref{sec:validation}) scored 20 sets, five runs at four levels. It needed 665 new model calls with 6.70 million input tokens and 0.25 million output tokens, which is about 335,000 input tokens per scored set. Most of the input does not come from building the wiki but from answering: the reader receives the full wiki again for every single question. Because every call is cached, a repeated run or a run that was stopped costs nothing for the parts already done.
+% TODO: add the price per million tokens on the date of the run and the cost per scored set in euro.
+% TODO: add calls and tokens of the Method C run on Sun Devil (logged by predict_llm.py).
 
 \section{Validation of the Benchmark}
-% TODO: does the held-out answer rate agree with folder-based recall?
+\label{sec:validation}
+% FIRST DRAFT by Claude (01.12.2026) from results/har_degrade_summary.csv and results/har_degrade_goldq.csv - rewrite in my own words.
+
+The degradation test (Section~\ref{sec:degradation}) replaces 10, 25 and 50 percent of the Sun Devil folder set with other emails from the same mailbox and time window. A useful measure has to drop as the share of foreign emails grows. Table~\ref{tab:degrade} shows the result for both versions of the held-out answer rate, both with Claude Sonnet.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Share of foreign emails & 0\% & 10\% & 25\% & 50\% \\
+\midrule
+First version (questions from the set), 3 runs & 0.198 & 0.278 & 0.125 & 0.178 \\
+\quad standard deviation & 0.060 & 0.058 & 0.112 & 0.073 \\
+Question bank, 5 runs & 0.251 & 0.262 & 0.225 & 0.212 \\
+\quad standard deviation & 0.110 & 0.106 & 0.070 & 0.063 \\
+\bottomrule
+\end{tabular}
+\caption{Degradation test on the Sun Devil folder set (hyatt-k, 152 emails). Mean held-out answer rate over the runs.}
+\label{tab:degrade}
+\end{table}
+% TODO: confirm that results/har_degrade.csv (first version) was produced with Claude Sonnet, not deepseek-chat.
+
+With the first version, the held-out answer rate does not drop. The set with 10\% foreign emails scores higher than the clean set, and the set with 50\% foreign emails scores higher than the one with 25\%. The reason is described in Section~\ref{sec:har}: the questions come from the polluted set itself, so its foreign emails also produce answerable questions.
+
+With the question bank, the mean goes down from 0.251 to 0.212, but not step by step: the set with 10\% foreign emails is again slightly higher than the clean set. Because all levels of one run answer the same questions, the levels can be compared within a run. Table~\ref{tab:degradepaired} shows the difference to the clean set for every run.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lrrrrrr}
+\toprule
+Foreign emails & Run 0 & Run 1 & Run 2 & Run 3 & Run 4 & Mean \\
+\midrule
+10\% & $+0.044$ & $+0.040$ & $-0.083$ & $+0.055$ & $0.000$ & $+0.011$ \\
+25\% & $+0.044$ & $0.000$ & $-0.083$ & $-0.056$ & $-0.034$ & $-0.026$ \\
+50\% & $0.000$ & $0.000$ & $-0.083$ & $-0.111$ & $0.000$ & $-0.039$ \\
+\midrule
+Questions in the bank & 23 & 25 & 24 & 18 & 29 & \\
+\bottomrule
+\end{tabular}
+\caption{Degradation test with the question bank: difference in held-out answer rate to the clean set (0\%) within the same run.}
+\label{tab:degradepaired}
+\end{table}
+
+Replacing half of the project emails lowers the held-out answer rate by 0.039 on average, which is about 15\% of the clean value. In three of the five runs it does not change at all. Most of the variation comes from the question bank: the clean set scores between 0.130 (run 0) and 0.389 (run 3), depending on which threads are held out. Even the clean set answers only about a quarter of the answerable questions.
+
+On Sun Devil, the precision of the methods against the folder lies between 0.37 and 0.49 (\texttt{results/benchmark\_v1.csv}), so the methods differ in precision by about 0.1. This is a much smaller change than replacing 50\% of a set, which moves the held-out answer rate by only 0.039. With the number of runs and questions used here, the held-out answer rate can therefore separate a real project set from a random one (Section~\ref{sec:selfcheck}), but it cannot rank extraction methods whose sets differ as little as those in Table~\ref{tab:harmethods}.

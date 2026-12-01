@@ -12,7 +12,9 @@ The corpus has three limits that matter for this thesis. It contains no attachme
 
 \section{Preprocessing}
 
-I load the archive into a database with one row per email file. For each email I keep the mailbox, the folder, the message ID, the date converted to UTC, the sender, the recipients in To, Cc and Bcc, the subject and the plain text body. Duplicates are identified with a hash over the subject and the body, so that every analysis can count unique emails instead of copies. A full-text index over subject and body supports keyword search. For development I use SQLite. As planned in the exposé, I will move the pipeline to PostgreSQL with the pgvector extension, which will also store the embeddings of Method A.
+I load the archive into a database with one row per email file. For each email I keep the mailbox, the folder, the message ID, the date converted to UTC, the sender, the recipients in To, Cc and Bcc, the subject and the plain text body. Duplicates are identified with a hash over the subject and the body, so that every analysis can count unique emails instead of copies. A full-text index over subject and body supports keyword search.
+% FIRST DRAFT by Claude (01.12.2026): the PostgreSQL/pgvector plan replaced by what is used - check and rewrite.
+All experiments use SQLite. The embeddings of Method A are computed once per mailbox and stored as NumPy files next to the database. The move to PostgreSQL with the pgvector extension that was planned in the exposé was not needed for the size of the data used here.
 
 \section{Coverage over Time}
 
@@ -22,7 +24,8 @@ This has two consequences for the analysis. First, activity of a project over ti
 
 \section{Known Projects in the Enron Dataset}
 
-I use two kinds of reference data. The first are folders that Enron employees created for a project in their own mailboxes (Section~\ref{sec:folders}). Table~\ref{tab:projects} lists the seven folders used for the folder benchmark. Sun Devil appears twice, because two employees kept their own folder for it. The second is the Dabhol power plant set, which was selected by hand in the aicoo preliminary study and has more than 800 emails. It has no single employee folder and is used for the self-check of the held-out answer rate (Section~\ref{sec:har}).
+I use two kinds of reference data. The first are folders that Enron employees created for a project in their own mailboxes (Section~\ref{sec:folders}). Table~\ref{tab:projects} lists the seven folders used for the folder benchmark. Sun Devil appears twice, because two employees kept their own folder for it. The second is the Dabhol power plant set, which was selected by hand in the aicoo preliminary study and has more than 800 emails. It has no single employee folder and was planned for the self-check of the held-out answer rate (Section~\ref{sec:har}).
+% TODO: Dabhol - run the self-check or remove it.
 
 \begin{table}[htbp]
 \centering
@@ -43,10 +46,10 @@ Project Summer & kean-s & 51 \\
 \label{tab:projects}
 \end{table}
 
-The main experiments with the held-out answer rate use four reference projects: Dabhol, Sun Devil, Red Rock and Southern Trails.
-% TODO: confirm the four main projects with aicoo
+% FIRST DRAFT by Claude (01.12.2026): changed from four planned HAR projects to what was run - rewrite.
+All seven folders are used for the folder benchmark. The held-out answer rate and Method C need a language model and were run on the largest folder, Sun Devil in the mailbox of the project manager (hyatt-k).
 
-Sun Devil was a natural gas pipeline expansion of Transwestern Pipeline Company into Arizona, planned in 2001 and 2002. Red Rock was an earlier expansion of the Transwestern mainline, and Southern Trails a pipeline that Transwestern looked at together with Questar. Three of the four projects come from the same business unit. This makes the task harder, because the methods have to separate projects that share people, places and vocabulary.
+Sun Devil was a natural gas pipeline expansion of Transwestern Pipeline Company into Arizona, planned in 2001 and 2002. Red Rock was an earlier expansion of the Transwestern mainline, and Southern Trails a pipeline that Transwestern looked at together with Questar. These three projects come from the same business unit. This makes the task harder, because the methods have to separate projects that share people, places and vocabulary.
 
 \section{Employee Folders as Validation Data}
 \label{sec:folders}
@@ -62,5 +65,8 @@ For Sun Devil, the original environmental project timeline was found as an attac
 
 \section{Ethical Considerations}
 
-The Enron corpus is public and has been used in research for many years. It still contains personal information about real people who are alive today, such as names and private messages. I therefore keep the code repository private, do not publish raw emails, and quote only short parts of emails where needed. No new personal data is collected and there are no human participants. So far, email text has been shared with Claude (Anthropic) for code assistance. For the main experiments, email text will be sent to the API of Anthropic for wiki generation, question generation and judging, and possibly to OpenAI and Google Gemini for embeddings. I will submit the SRH ethics notification form before these experiments start.
-% TODO: update the last sentence once the form is actually submitted
+The Enron corpus is public and has been used in research for many years. It still contains personal information about real people who are alive today, such as names and private messages. I therefore keep the code repository private, do not publish raw emails, and quote only short parts of emails where needed. No new personal data is collected and there are no human participants.
+% FIRST DRAFT by Claude (01.12.2026): updated to the providers that were actually used - check and rewrite.
+Email text has been shared with Claude (Anthropic) for code assistance. For the experiments with the held-out answer rate and Method C, email text was sent to the API of DeepSeek (from 16 October 2026) and of Anthropic (from 17 November 2026) for wiki generation, question generation, answering and judging.
+% TODO (important): the old text said the SRH ethics notification form would be submitted BEFORE these experiments.
+% Check whether it was submitted. If yes, write when. If not, submit it now and talk to Prof. de Silva.

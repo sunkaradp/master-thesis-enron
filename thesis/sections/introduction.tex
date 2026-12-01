@@ -11,7 +11,7 @@ Getting this information back is difficult. Emails are not tagged by project. Th
 
 \section{Problem Statement}
 
-The obvious way to collect the emails of a project is to search for its name. In a first test on the Enron corpus I compared keyword search with project folders that Enron employees created themselves in their mailboxes. Depending on the project, keyword search found only between 18 and 86 percent of the emails in these folders. It missed emails from before the project had its name, emails that used other working names for the same project, and emails that were about partners or technical details without naming the project.
+The obvious way to collect the emails of a project is to search for its name. In a first test on the Enron corpus I compared keyword search with seven project folders that Enron employees created themselves in their mailboxes. Depending on the project, keyword search found only between 18 and 86 percent of the emails in these folders. It missed emails from before the project had its name, emails that used other working names for the same project, and emails that were about partners or technical details without naming the project.
 
 The employee folders are not a complete reference either. For the Sun Devil pipeline project, one employee kept a folder with 152 emails, but his mailbox contains more than 100 further emails about the same project outside this folder. A manual check of a random sample of 30 of these emails showed that all of them were real project emails. Even the people working on a project did not file all of its emails.
 
@@ -40,19 +40,21 @@ The approach has two parts: extracting a project email set, and judging its qual
 
 For the extraction I use three methods of increasing complexity. Method A clusters emails by their content using sentence embeddings~\cite{reimers2019}. Method B builds a graph of the people who take part in the same threads, finds communities in it with the Louvain method~\cite{blondel2008} and keeps their emails from the time of the project. Method C uses a large language model to decide whether borderline emails belong to a project.
 
-For the evaluation, an LLM builds a small wiki from four fifths of an extracted set. From the remaining fifth, which the wiki builder never sees, a separate model writes questions about facts in single emails, such as who decided something, when it happened or which amount was agreed. A reader model answers these questions using only the wiki, and a judge model marks each answer as correct or incorrect. The share of correct answers is the held-out answer rate. The idea behind it is simple: a real project set holds enough consistent information to answer questions about its own held-out emails, while a random set of the same size does not. Every method is therefore reported as its difference to a random baseline. This idea builds on recent work on LLM-generated wikis~\cite{huerta2026,tang2025} and on fact-based answer evaluation~\cite{pradeep2024}.
+% FIRST DRAFT by Claude (01.12.2026): paragraph updated for the question bank - rewrite in my own words.
+For the evaluation, an LLM builds a small wiki from an extracted set. Questions about project facts are written from emails that the wiki builder never sees, such as who decided something, when it happened or which amount was agreed. A reader model answers these questions using only the wiki, and a judge model marks each answer as correct or incorrect. The share of correct answers is the held-out answer rate. The idea behind it is simple: a real project set holds enough information to answer questions about the project, while a random set of the same size does not. Every method is therefore reported as its difference to a random baseline. Before the measure is used to compare methods, I test whether it really drops when a project set is polluted with foreign emails. This idea builds on recent work on LLM-generated wikis~\cite{huerta2026,tang2025} and on fact-based answer evaluation~\cite{pradeep2024}.
 
 \section{Contributions}
+% FIRST DRAFT by Claude (01.12.2026): contributions changed to what was actually done - rewrite in my own words.
 
 This thesis makes the following contributions:
 
 \begin{itemize}
   \item It defines the task of extracting the email set of a single project from an unlabelled public corpus.
-  \item It proposes the held-out answer rate as a way to measure the quality of an extracted set without a hand-labelled gold standard, and checks it against project folders that employees created themselves.
-  \item It compares three extraction methods against a random baseline on four reference projects with three repeated runs each, and reports the cost of each method.
+  \item It compares keyword search and three extraction methods on seven project folders that employees created themselves, with bootstrap confidence intervals and a sensitivity analysis.
+  \item It proposes the held-out answer rate as a way to measure the quality of an extracted set without a hand-labelled gold standard, and tests it with a degradation test. The test shows a design flaw in the first version and the limits of the improved version.
   \item It provides a reproducible pipeline, packaged with Docker, that others can use to repeat all results.
 \end{itemize}
 
 \section{Structure of the Thesis}
 
-Chapter~\ref{ch:related} describes related work on the Enron corpus, text clustering, community detection and LLM-generated wikis. Chapter~\ref{ch:data} introduces the Enron dataset, the preprocessing and the known projects used as reference. Chapter~\ref{ch:method} explains the three extraction methods and the evaluation with the held-out answer rate. Chapter~\ref{ch:results} presents the results of all methods against the random baseline. Chapter~\ref{ch:discussion} discusses which method works for which kind of project, together with failure cases and limitations. Chapter~\ref{ch:conclusion} answers the research questions and gives an outlook on future work.
+Chapter~\ref{ch:related} describes related work on the Enron corpus, text clustering, community detection and LLM-generated wikis. Chapter~\ref{ch:data} introduces the Enron dataset, the preprocessing and the known projects used as reference. Chapter~\ref{ch:method} explains the three extraction methods and the evaluation with the held-out answer rate. Chapter~\ref{ch:results} presents the results of all methods against the employee folders and the random baseline, and the test of the held-out answer rate itself. Chapter~\ref{ch:discussion} discusses which method works for which kind of project, what the held-out answer rate measures, failure cases and limitations. Chapter~\ref{ch:conclusion} answers the research questions and gives an outlook on future work.

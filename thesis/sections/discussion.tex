@@ -2,16 +2,21 @@
 \label{ch:discussion}
 
 % Sections 6.3 and 6.4: FIRST DRAFT by Claude (16.10.2026) from my results - rewrite in my own words.
-% Sections 6.1 and 6.2 need the held-out answer rate results first.
+% Sections 6.1 and 6.2: to be written by me. The bullets below are only pointers to the results (Claude, 01.12.2026).
 
 \section{Which Method Works for Which Project}
 \begin{itemize}
-  \item TODO: compare A, B, C per project; projects with a clear name vs. projects with many working names
+  \item TODO: compare keyword, A, B (and C on Sun Devil) per project; projects with a clear name vs.\ projects with many working names
+  \item Results to use: Table~\ref{tab:bench6} (F1 per project), recall of B on Portland General, Southern Trails, Project Stanley (Section~\ref{sec:folderbench}), A and B select nothing on scattered projects
+  \item Open point: keyword search wins on folder F1, but the folders are incomplete (Section~\ref{sec:folders})
 \end{itemize}
 
 \section{What the Held-Out Answer Rate Measures}
 \begin{itemize}
-  \item TODO: does it agree with the folder validation? where not, why?
+  \item TODO: what the measure can and cannot show
+  \item Results to use: self-check passed (Section~\ref{sec:selfcheck}); first version does not react to foreign emails; question bank reacts only weakly, $-0.039$ at 50\% (Section~\ref{sec:validation})
+  \item Results to use: even the clean set answers only about a quarter of the answerable questions; the wiki loses most facts (compare the compilation gap in WiCER~\cite{huerta2026})
+  \item Results to use: method order on HAR is almost the reverse of the folder F1, but within run-to-run noise (Section~\ref{sec:comparison})
 \end{itemize}
 
 \section{Failure Cases}
@@ -26,8 +31,6 @@ The first experiments show four typical ways in which extraction goes wrong.
 
 \textbf{Scattered projects.} For Project Stanley and Project Summer, the keyword hits are spread over many clusters, and the seeding rule of Method A selects nothing (Table~\ref{tab:bench6}). A project that is discussed in a few emails across many unrelated threads is hard for any clustering method. A lower seed threshold or a seeding rule based on single emails instead of clusters could help here.
 
-% TODO (after the HAR runs): hallucinations and contradictions in the generated wikis
-
 \section{Limitations}
 
 The results of this thesis are limited in several ways.
@@ -35,7 +38,9 @@ The results of this thesis are limited in several ways.
 \begin{itemize}
   \item \textbf{Coverage of the corpus.} The number of emails drops strongly after January 2002, from 27,434 unique emails in October 2001 to 952 in April 2002. Projects that continued into 2002, such as Sun Devil, are therefore only partly covered, and no conclusions are drawn about activity after March 2002.
   \item \textbf{Incomplete folders.} The employee folders are the only labels in the corpus, but they hold only what one person decided to file. For Sun Devil, the folder covers around 58\% of the project emails in its own mailbox. Folder-based precision therefore underestimates every method.
-  \item \textbf{One company and one business unit.} All data comes from Enron, and three of the four reference projects come from the same pipeline business. The results may not carry over to other companies, other industries or modern communication, which also runs through chat tools.
-  \item \textbf{Variation of the LLMs.} The wiki builder, question model, reader and judge are LLMs, and their output can change between runs and model versions. I fix the models and the temperature, cache all calls and repeat every run three times, but the held-out answer rate still contains some noise.
-  \item \textbf{The judge.} LLM judges can be biased, for example towards longer answers~\cite{zheng2023}. The short reference answers and the binary decision reduce this risk, but do not remove it.
+  \item \textbf{One company and one business unit.} All data comes from Enron, and four of the seven folders (Sun Devil twice, Red Rock and Southern Trails) come from the same pipeline business. The results may not carry over to other companies, other industries or modern communication, which also runs through chat tools.
+  % FIRST DRAFT by Claude (01.12.2026): the next three items were corrected or added - rewrite in my own words.
+  \item \textbf{One project for the held-out answer rate.} The held-out answer rate and Method C were run only on Sun Devil (hyatt-k). Whether the results hold for other projects is open.
+  \item \textbf{Variation and change of the LLMs.} The wiki builder, question model, reader and judge are LLMs, and their output can change between runs and model versions. I cache all calls and repeat every measurement over several runs, but the held-out answer rate still varies strongly between runs, mainly with the held-out threads. During the work the provider changed from DeepSeek to Anthropic; results of the two providers are reported separately and never averaged.
+  \item \textbf{The judge.} LLM judges can be biased, for example towards longer answers~\cite{zheng2023}. The same model also writes the questions and the wiki. The short reference answers and the binary decision reduce this risk, but do not remove it.
 \end{itemize}
