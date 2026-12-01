@@ -26,3 +26,6 @@ secrets/
 results/*_dryrun*.csv
 *.lof
 *.lot
+
+results/sun_devil_emails.csv
+results/keyword_sun.csv
