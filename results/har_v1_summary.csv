@@ -1,0 +1,7 @@
+method,project,mean,std,mean_random,std_random,delta
+cluster,sun_devil_hyatt,0.067,,0.000,,0.067
+graph,sun_devil_hyatt,0.033,,0.000,,0.033
+keyword,sun_devil_hyatt,0.033,,0.033,,0.000
+keyword+cluster,sun_devil_hyatt,0.000,,0.000,,0.000
+keyword+graph,sun_devil_hyatt,0.000,,0.033,,-0.033
+llm,sun_devil_hyatt,0.000,,0.033,,-0.033

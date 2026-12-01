@@ -1,0 +1,3 @@
+method,project,run,n_set,n_wiki_emails,n_heldout,n_questions_raw,n_questions,n_correct,har
+llm,sun_devil_hyatt,0,255,120,30,90,23,2,0.087
+random[llm],sun_devil_hyatt,0,255,120,30,90,35,5,0.143

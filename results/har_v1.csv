@@ -1,0 +1,13 @@
+method,project,run,n_set,n_wiki_emails,n_heldout,n_questions,n_correct,har
+cluster,sun_devil_hyatt,0,210,120,10,30,2,0.067
+random[cluster],sun_devil_hyatt,0,210,120,10,30,0,0.000
+graph,sun_devil_hyatt,0,236,120,10,30,1,0.033
+random[graph],sun_devil_hyatt,0,236,120,10,30,0,0.000
+keyword,sun_devil_hyatt,0,218,120,10,30,1,0.033
+random[keyword],sun_devil_hyatt,0,218,120,10,30,1,0.033
+keyword+cluster,sun_devil_hyatt,0,248,120,10,30,0,0.000
+random[keyword+cluster],sun_devil_hyatt,0,248,120,10,30,0,0.000
+keyword+graph,sun_devil_hyatt,0,327,120,10,30,0,0.000
+random[keyword+graph],sun_devil_hyatt,0,327,120,10,30,1,0.033
+llm,sun_devil_hyatt,0,255,120,10,30,0,0.000
+random[llm],sun_devil_hyatt,0,255,120,10,30,1,0.033

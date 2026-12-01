@@ -1,0 +1,7 @@
+method,project,run,n_set,n_wiki_emails,n_heldout,n_questions_raw,n_questions,n_correct,har
+keyword+cluster,sun_devil_hyatt,0,248,120,30,90,52,4,0.077
+random[keyword+cluster],sun_devil_hyatt,0,248,120,30,90,42,1,0.024
+keyword+cluster,sun_devil_hyatt,1,248,120,30,90,50,5,0.100
+random[keyword+cluster],sun_devil_hyatt,1,248,120,30,90,40,2,0.050
+keyword+cluster,sun_devil_hyatt,2,248,120,30,90,54,3,0.056
+random[keyword+cluster],sun_devil_hyatt,2,248,120,30,90,39,0,0.000

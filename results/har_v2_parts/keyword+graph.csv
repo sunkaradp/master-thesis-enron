@@ -1,0 +1,7 @@
+method,project,run,n_set,n_wiki_emails,n_heldout,n_questions_raw,n_questions,n_correct,har
+keyword+graph,sun_devil_hyatt,0,327,120,30,90,42,1,0.024
+random[keyword+graph],sun_devil_hyatt,0,327,120,30,90,34,0,0.000
+keyword+graph,sun_devil_hyatt,1,327,120,30,90,58,8,0.138
+random[keyword+graph],sun_devil_hyatt,1,327,120,30,90,43,2,0.047
+keyword+graph,sun_devil_hyatt,2,327,120,30,90,42,4,0.095
+random[keyword+graph],sun_devil_hyatt,2,327,120,30,90,42,3,0.071

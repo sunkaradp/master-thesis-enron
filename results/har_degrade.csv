@@ -1,0 +1,13 @@
+project,foreign_share,run,n_set,n_wiki_emails,n_heldout,n_questions_raw,n_questions,n_correct,har
+sun_devil_hyatt,0.000,0,152,120,28,84,30,8,0.267
+sun_devil_hyatt,0.000,1,152,118,30,90,25,4,0.160
+sun_devil_hyatt,0.000,2,152,119,30,90,30,5,0.167
+sun_devil_hyatt,0.100,0,152,120,30,90,43,13,0.302
+sun_devil_hyatt,0.100,1,152,120,30,90,33,7,0.212
+sun_devil_hyatt,0.100,2,152,120,28,84,25,8,0.320
+sun_devil_hyatt,0.250,0,152,120,30,90,33,0,0.000
+sun_devil_hyatt,0.250,1,152,120,29,87,31,5,0.161
+sun_devil_hyatt,0.250,2,152,120,30,90,28,6,0.214
+sun_devil_hyatt,0.500,0,152,120,30,90,32,3,0.094
+sun_devil_hyatt,0.500,1,152,120,30,87,26,6,0.231
+sun_devil_hyatt,0.500,2,152,120,28,84,24,5,0.208

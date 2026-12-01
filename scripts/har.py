@@ -9,17 +9,29 @@ same size from the same mailbox and time window:
   5. judge marks each answer correct / incorrect
 HAR = correct / all questions. Every LLM call is cached in data/cache/har/.
 
+--questions set (default, old behaviour): questions come from the set being scored,
+    so a polluted set also gets questions about its foreign emails. HAR then measures
+    how coherent a set is, not how much of the real project it covers.
+--questions gold: one fixed question bank per (project, run). Held-out threads are
+    taken from the gold set (data/gold.csv), questions are written from them and kept
+    only if the answer also appears in the remaining gold emails. Every method, its
+    random set and every degradation level answer the SAME questions. Emails from the
+    held-out threads are removed from every set before its wiki is built.
+
 Run from the repo root:
   python scripts/har.py --dry-run                      # test without API calls
-  python scripts/har.py --projects sun_devil_hyatt     # real run, needs DEEPSEEK_API_KEY
+  python scripts/har.py --projects sun_devil_hyatt     # real run, needs ANTHROPIC_API_KEY
   python scripts/har.py --degrade --projects sun_devil_hyatt   # degradation test on the folder set
+  python scripts/har.py --degrade --questions gold --projects sun_devil_hyatt --runs 5
 """
 import argparse
 import hashlib
 import json
+import os
 import random
 import re
 import sqlite3
+import threading
 from pathlib import Path
 
 import pandas as pd
@@ -88,8 +100,12 @@ class LLM:
         key = hashlib.sha256(f"{role}|{model}|{prompt}".encode()).hexdigest()
         path = CACHE / ("dry" if self.dry_run else "") / f"{key}.json"
         if path.exists():
-            self.cached += 1
-            return json.loads(path.read_text(encoding="utf-8"))["text"]
+            try:
+                text = json.loads(path.read_text(encoding="utf-8"))["text"]
+                self.cached += 1
+                return text
+            except (json.JSONDecodeError, KeyError):
+                pass  # half-written by another thread: treat as a cache miss
         if self.dry_run:
             text = fake_answer(role, prompt)
         else:
@@ -101,7 +117,9 @@ class LLM:
             self.tokens_out += r.usage.output_tokens
         self.calls += 1
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps({"role": role, "model": model, "text": text}), encoding="utf-8")
+        tmp = path.with_name(f"{path.name}.{threading.get_ident()}.tmp")
+        tmp.write_text(json.dumps({"role": role, "model": model, "text": text}), encoding="utf-8")
+        os.replace(tmp, path)  # atomic, so parallel threads never read a half-written file
         return text
 
 
@@ -113,7 +131,8 @@ def fake_answer(role, prompt):
         shared = set(re.findall(r"[a-z]{6,}", desc.lower())) & set(re.findall(r"[a-z]{6,}", email.lower()))
         return "YES" if len(shared) >= 3 else "NO"
     if role == "question":
-        words = re.findall(r"[A-Za-z]{6,}", prompt)[-3:] or ["nothing"]
+        email = prompt.split("\n\nWrite exactly", 1)[0]  # words from the email, not the instructions
+        words = re.findall(r"[A-Za-z]{6,}", email)[-3:] or ["nothing"]
         return json.dumps([{"q": f"What about {w}?", "a": w} for w in words])
     if role == "wiki":
         return "# Project\n" + prompt[-3000:]
@@ -135,11 +154,14 @@ def thread_key(subject):
 
 def load_emails(con, mids):
     rows = {}
-    for mid, date, sender, to, subject, body in con.execute(
-            f"SELECT message_id, date_utc, sender, recipients_to, subject, body FROM emails "
-            f"WHERE message_id IN ({','.join('?' * len(mids))}) ORDER BY date_utc", list(mids)):
-        rows.setdefault(mid, dict(mid=mid, date=date or "", sender=sender or "", to=to or "",
-                                  subject=subject or "", body=body or ""))
+    mids = list(mids)
+    for i in range(0, len(mids), 900):  # SQLite limit on query parameters
+        chunk = mids[i:i + 900]
+        for mid, date, sender, to, subject, body in con.execute(
+                f"SELECT message_id, date_utc, sender, recipients_to, subject, body FROM emails "
+                f"WHERE message_id IN ({','.join('?' * len(chunk))}) ORDER BY date_utc", chunk):
+            rows.setdefault(mid, dict(mid=mid, date=date or "", sender=sender or "", to=to or "",
+                                      subject=subject or "", body=body or ""))
     return rows
 
 
@@ -173,25 +195,22 @@ def norm(text):
     return " ".join(re.findall(r"[a-z0-9$]+", str(text).lower()))
 
 
-def score_set(llm, emails, rng, args):
-    build, held = split_threads(emails, rng)
-    if not build or not held:
-        return None
-    held = rng.sample(held, min(len(held), args.max_heldout))
-    build = sorted(rng.sample(build, min(len(build), args.max_wiki_emails)), key=lambda e: e["date"])
-
+def ask_questions(llm, held):
     qa = []
     with ThreadPoolExecutor(max_workers=4) as ex:
         for items in ex.map(lambda e: parse_qa(llm("question", PROMPTS["question"].format(email=fmt(e, 3000)))), held):
             qa += items
-    if not qa:
-        return None
-    n_raw = len(qa)
-    build_text = norm(" ".join(fmt(e, args.max_body) for e in build))
-    qa = [(q, a) for q, a in qa if norm(a) and norm(a) in build_text]
-    if not qa:
-        return None
+    return qa
 
+
+def answerable(qa, build, args):
+    """Keep a question only if its answer appears in the build emails (answerability filter)."""
+    build_text = norm(" ".join(fmt(e, args.max_body) for e in build))
+    return [(q, a) for q, a in qa if norm(a) and norm(a) in build_text]
+
+
+def wiki_answer(llm, build, qa, args):
+    """Build the wiki from `build` and return the number of correctly answered questions."""
     wiki = llm("wiki", PROMPTS["wiki"].format(
         project_page=PROJECT_PAGE,
         emails="\n\n---\n\n".join(fmt(e, args.max_body) for e in build)), max_tokens=12000)
@@ -203,9 +222,80 @@ def score_set(llm, emails, rng, args):
         return verdict.strip().upper().startswith("CORRECT")
 
     with ThreadPoolExecutor(max_workers=4) as ex:
-        correct = sum(ex.map(answer_and_judge, qa))
+        return sum(ex.map(answer_and_judge, qa))
+
+
+def score_set(llm, emails, rng, args):
+    """--questions set: questions come from the set itself."""
+    build, held = split_threads(emails, rng)
+    if not build or not held:
+        return None
+    held = rng.sample(held, min(len(held), args.max_heldout))
+    build = sorted(rng.sample(build, min(len(build), args.max_wiki_emails)), key=lambda e: e["date"])
+
+    qa = ask_questions(llm, held)
+    if not qa:
+        return None
+    n_raw = len(qa)
+    qa = answerable(qa, build, args)
+    if not qa:
+        return None
+
+    correct = wiki_answer(llm, build, qa, args)
     return dict(n_wiki_emails=len(build), n_heldout=len(held), n_questions_raw=n_raw, n_questions=len(qa),
                 n_correct=correct, har=correct / len(qa))
+
+
+def question_bank(llm, gold_emails, rng, args):
+    """--questions gold: fixed questions for one (project, run), shared by every set.
+
+    Held-out threads come from the gold set. A question is kept only if its answer
+    also appears in the remaining gold emails, so it is answerable from real project
+    emails and does not depend on the set being scored.
+    """
+    build, held = split_threads(gold_emails, rng)
+    if not build or not held:
+        return None
+    held_keys = {thread_key(e["subject"]) for e in held}
+    held_ids = {e["mid"] for e in held}
+    asked = rng.sample(held, min(len(held), args.max_heldout))
+    qa = ask_questions(llm, asked)
+    n_raw = len(qa)
+    qa = answerable(qa, build, args)
+    if not qa:
+        return None
+    return dict(qa=qa, n_raw=n_raw, n_heldout=len(asked), held_ids=held_ids, held_keys=held_keys,
+                build_ids=sorted(e["mid"] for e in build))
+
+
+def score_with_bank(llm, emails, bank, rng, args):
+    """--questions gold: build the wiki from the set without the held-out threads, answer the bank."""
+    build = [e for e in emails
+             if e["mid"] not in bank["held_ids"] and thread_key(e["subject"]) not in bank["held_keys"]]
+    if not build:
+        return None
+    build = sorted(rng.sample(build, min(len(build), args.max_wiki_emails)), key=lambda e: e["date"])
+    correct = wiki_answer(llm, build, bank["qa"], args)
+    return dict(n_wiki_emails=len(build), n_heldout=bank["n_heldout"], n_questions_raw=bank["n_raw"],
+                n_questions=len(bank["qa"]), n_correct=correct, har=correct / len(bank["qa"]))
+
+
+def load_gold(con, args):
+    gold = pd.read_csv(args.gold, dtype=str)
+    return {p: load_emails(con, set(g.message_id)) for p, g in gold.groupby("project")}
+
+
+def get_bank(cache, llm, gold, project, run, args):
+    """One bank per (project, run); the seed does not depend on method or degradation level."""
+    if (project, run) not in cache:
+        emails = gold.get(project)
+        cache[(project, run)] = (question_bank(llm, list(emails.values()),
+                                               random.Random(f"{args.seed}|bank|{project}|{run}"), args)
+                                 if emails and len(emails) >= 10 else None)
+        b = cache[(project, run)]
+        print(f"bank {project} run {run}: " + (f"{len(b['qa'])} questions ({b['n_raw']} before filter)"
+                                               if b else "none (gold set too small or no answerable questions)"))
+    return cache[(project, run)]
 
 
 def random_set(con, mailbox, size, date_min, date_max, rng):
@@ -220,6 +310,7 @@ def degrade(con, llm, args):
     gold = pd.read_csv(args.gold, dtype=str)
     if args.projects:
         gold = gold[gold.project.isin(args.projects)]
+    banks = {}
     rows = []
     for project, g in gold.groupby("project"):
         emails = load_emails(con, set(g.message_id))
@@ -232,15 +323,24 @@ def degrade(con, llm, args):
         pool = sorted({r[0] for r in con.execute(
             "SELECT message_id FROM emails WHERE mailbox=? AND date_utc BETWEEN ? AND ?",
             (mailbox, dates[0], dates[-1])) if r[0]} - set(emails))
-        own = sorted(emails)
         for level in args.levels:
             for run in range(args.runs):
                 rng = random.Random(f"{args.seed}|degrade|{project}|{level}|{run}")
+                if args.questions == "gold":
+                    bank = get_bank(banks, llm, {project: emails}, project, run, args)
+                    if not bank:
+                        continue
+                    own = bank["build_ids"]  # held-out threads never go into the wiki
+                else:
+                    own = sorted(emails)
                 n_foreign = round(len(own) * level)
                 keep = rng.sample(own, len(own) - n_foreign)
                 mixed = {m: emails[m] for m in keep}
                 mixed.update(load_emails(con, set(rng.sample(pool, min(n_foreign, len(pool))))))
-                res = score_set(llm, list(mixed.values()), rng, args)
+                if args.questions == "gold":
+                    res = score_with_bank(llm, list(mixed.values()), bank, rng, args)
+                else:
+                    res = score_set(llm, list(mixed.values()), rng, args)
                 if res:
                     rows.append(dict(project=project, foreign_share=level, run=run,
                                      n_set=len(mixed), **res))
@@ -248,7 +348,8 @@ def degrade(con, llm, args):
     if not rows:
         raise SystemExit("no results - check data/gold.csv and --projects")
     res = pd.DataFrame(rows)
-    out = Path("results/har_degrade" + ("_dryrun" if args.dry_run else "") + ".csv")
+    suffix = ("_goldq" if args.questions == "gold" else "") + ("_dryrun" if args.dry_run else "")
+    out = Path(f"results/har_degrade{suffix}.csv")
     out.parent.mkdir(parents=True, exist_ok=True)
     res.to_csv(out, index=False, float_format="%.3f")
     summary = res.groupby(["project", "foreign_share"]).har.agg(["mean", "std"]).reset_index()
@@ -279,6 +380,8 @@ def main():
     ap.add_argument("--degrade", action="store_true", help="degradation test on data/gold.csv sets")
     ap.add_argument("--gold", default="data/gold.csv")
     ap.add_argument("--levels", type=float, nargs="*", default=[0.0, 0.1, 0.25, 0.5])
+    ap.add_argument("--questions", choices=["set", "gold"], default="set",
+                    help="set: questions from the scored set (old); gold: fixed bank from gold threads")
     args = ap.parse_args()
 
     con = sqlite3.connect(DB)
@@ -301,6 +404,8 @@ def main():
             mailbox_of[project] = r[0] if r else None
 
     llm = LLM(args.dry_run)
+    gold = load_gold(con, args) if args.questions == "gold" else {}
+    banks = {}
     rows = []
     for (method, project), g in preds.groupby(["method", "project"]):
         emails = load_emails(con, set(g.message_id))
@@ -312,13 +417,20 @@ def main():
             "SELECT mailbox FROM emails WHERE message_id=?", (next(iter(emails)),)).fetchone()[0]
         for run in range(args.runs):
             rng = random.Random(f"{args.seed}|{method}|{project}|{run}")
-            res = score_set(llm, list(emails.values()), rng, args)
+            bank = get_bank(banks, llm, gold, project, run, args) if args.questions == "gold" else None
+            if args.questions == "gold" and not bank:
+                continue
+
+            def score(es):
+                return score_with_bank(llm, es, bank, rng, args) if bank else score_set(llm, es, rng, args)
+
+            res = score(list(emails.values()))
             if res:
                 rows.append(dict(method=method, project=project, run=run, n_set=len(emails), **res))
                 print(f"{method:16} {project:20} run {run}  HAR={res['har']:.3f}")
             rand_ids = random_set(con, mailbox, len(emails), dates[0], dates[-1], rng)
             rand = load_emails(con, rand_ids)
-            res = score_set(llm, list(rand.values()), rng, args)
+            res = score(list(rand.values()))
             if res:
                 rows.append(dict(method=f"random[{method}]", project=project, run=run,
                                  n_set=len(rand), **res))
