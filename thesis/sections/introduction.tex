@@ -5,7 +5,7 @@
 
 A large part of project work in companies happens in email. Decisions, dates, open questions and responsibilities are discussed in messages and replies, and only a small part of this ends up in formal documents. When someone later needs to understand what happened in a project, for example a new team member, an auditor or a tool that should summarise the project, the history has to be rebuilt from the mailboxes of the people involved.
 
-The Enron email corpus~\cite{klimt2004} shows this situation well. It contains around 255,000 emails from 150 mailboxes between 1999 and 2002, written by real employees about real business. It includes real projects, for example the Dabhol power plant in India, for which the aicoo preliminary study collected more than 800 emails by hand. At the same time, the corpus shows how little of this project work exists in structured form. In a first analysis of the attachment names mentioned in the emails, only 11 Microsoft Project files appear in the whole corpus. The plans, changes and status of most projects were communicated by email.
+The Enron email corpus~\parencite{klimt2004} shows this situation well. It contains around 255,000 emails from 150 mailboxes between 1999 and 2002, written by real employees about real business. It includes real projects, for example the Dabhol power plant in India, for which the aicoo preliminary study collected more than 800 emails by hand. At the same time, the corpus shows how little of this project work exists in structured form. In a first analysis of the attachment names mentioned in the emails, only 11 Microsoft Project files appear in the whole corpus. The plans, changes and status of most projects were communicated by email.
 
 Getting this information back is difficult. Emails are not tagged by project. The messages of one project are spread over many mailboxes and many months, and they are mixed with unrelated mail such as newsletters, internal announcements and other projects. Earlier work on email mostly looks either at single threads, which is too narrow to capture a project, or at broad topics, which is too vague. The project level sits between the two and has not been studied much on a public corpus, mainly because there is no ground truth to check results against.
 
@@ -34,14 +34,43 @@ It is divided into four sub-questions:
   \item By how much does each extraction method beat the random baseline across several projects and repeated runs, and at what cost?
 \end{enumerate}
 
+\section{Hypotheses}
+\label{sec:hypotheses}
+% FIRST DRAFT by Claude (01.12.2026), required by the SRH research process (step 4) - rewrite in my own words.
+% Check: the signed exposé has no explicit hypotheses. Say honestly that they are derived from the sub-questions.
+
+The sub-questions lead to five hypotheses. They follow from the sub-questions and from the idea behind the exposé: a measure based on project knowledge should prefer real project sets, and methods that use more than the project name should find more of a project. Each hypothesis is tested with a fixed procedure and decision rule (Section~\ref{sec:design}).
+
+\begin{description}
+  \item[H1] A wiki built from a real project set answers more held-out questions correctly than a wiki built from a random set of the same size from the same mailbox and time window (sub-question 2).
+  \item[H2] The held-out answer rate falls as a growing share of the project emails is replaced with foreign emails (sub-question 1).
+  \item[H3] Methods that use the content (Method A) or the people (Method B) of the emails find folder emails that keyword search on the project name misses (sub-question 3).
+  \item[H4] Methods A and B reach a higher F1 score against the employee folders than keyword search (sub-question 4).
+  \item[H5] LLM-assisted assignment (Method C) reaches a higher F1 score against the employee folders than keyword search, at a cost that is small compared to manual work (sub-question 4).
+\end{description}
+
+H1 and H2 test the measure, H3 to H5 test the extraction methods. Results that reject a hypothesis are reported in the same way as results that support it.
+
+\section{Relevance}
+% FIRST DRAFT by Claude (01.12.2026), the "so what" of the research question - rewrite in my own words.
+
+The question matters for research and for practice. For research, it closes a gap between work on single threads and work on broad topics (Chapter~\ref{ch:related}), and it tests whether an LLM-generated wiki can serve as a measure when no labels exist. Labels are the main reason why the project level has been studied so little: without a cheap way to score an extracted set, no extraction method can be compared with another.
+
+For practice, many companies want to rebuild the history of a project from the communication of the people involved, for example when a project is handed over, audited or summarised by an assistant. aicoo GmbH, where this thesis was written, develops such a product. The thesis shows which extraction steps are worth their cost, how far keyword search gets, and which kind of project remains hard. Because the Enron corpus is public, the results can be checked and repeated by others, which is not possible with the private mail of a company.
+
 \section{Approach}
 
 The approach has two parts: extracting a project email set, and judging its quality indirectly.
 
-For the extraction I use three methods of increasing complexity. Method A clusters emails by their content using sentence embeddings~\cite{reimers2019}. Method B builds a graph of the people who take part in the same threads, finds communities in it with the Louvain method~\cite{blondel2008} and keeps their emails from the time of the project. Method C uses a large language model to decide whether borderline emails belong to a project.
+For the extraction I use three methods of increasing complexity. Method A clusters emails by their content using sentence embeddings~\parencite{reimers2019}. Method B builds a graph of the people who take part in the same threads, finds communities in it with the Louvain method~\parencite{blondel2008} and keeps their emails from the time of the project. Method C uses a large language model to decide whether borderline emails belong to a project.
 
 % FIRST DRAFT by Claude (01.12.2026): paragraph updated for the question bank - rewrite in my own words.
-For the evaluation, an LLM builds a small wiki from an extracted set. Questions about project facts are written from emails that the wiki builder never sees, such as who decided something, when it happened or which amount was agreed. A reader model answers these questions using only the wiki, and a judge model marks each answer as correct or incorrect. The share of correct answers is the held-out answer rate. The idea behind it is simple: a real project set holds enough information to answer questions about the project, while a random set of the same size does not. Every method is therefore reported as its difference to a random baseline. Before the measure is used to compare methods, I test whether it really drops when a project set is polluted with foreign emails. This idea builds on recent work on LLM-generated wikis~\cite{huerta2026,tang2025} and on fact-based answer evaluation~\cite{pradeep2024}.
+For the evaluation, an LLM builds a small wiki from an extracted set. Questions about project facts are written from emails that the wiki builder never sees, such as who decided something, when it happened or which amount was agreed. A reader model answers these questions using only the wiki, and a judge model marks each answer as correct or incorrect. The share of correct answers is the held-out answer rate. The idea behind it is simple: a real project set holds enough information to answer questions about the project, while a random set of the same size does not. Every method is therefore reported as its difference to a random baseline. Before the measure is used to compare methods, I test whether it really drops when a project set is polluted with foreign emails. This idea builds on recent work on LLM-generated wikis~\parencite{huerta2026,tang2025} and on fact-based answer evaluation~\parencite{pradeep2024}.
+
+\section{Scope}
+% FIRST DRAFT by Claude (01.12.2026) - rewrite in my own words.
+
+The scope of the thesis was fixed in the exposé and narrowed during the work. The thesis works inside single mailboxes: each project is extracted from the mailbox of one employee, and following a project across all mailboxes of the corpus is left for future work. Only the text of the emails is used. Attachments are not part of the corpus, and the one project plan that was found in another version of the data serves only to check results, not as input. The three extraction methods are compared with keyword search and a random baseline, not with supervised classifiers, because there are no training labels for projects. Finally, the thesis does not build a product. The pipeline is a research prototype that shows which steps are worth their cost; turning it into a tool for aicoo is a separate task.
 
 \section{Contributions}
 % FIRST DRAFT by Claude (01.12.2026): contributions changed to what was actually done - rewrite in my own words.

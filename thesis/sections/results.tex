@@ -9,7 +9,7 @@ The first experiments were run on the mailbox of the Sun Devil project manager (
 
 Table~\ref{tab:keyword} compares keyword search on the project name with the employee folders of three projects.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
 \begin{tabular}{lrrr}
 \toprule
@@ -30,7 +30,7 @@ The missed emails fall into three groups. For Sun Devil, they are mostly early m
 
 Table~\ref{tab:cluster} shows the first results of Method A and a combination with keyword search.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
 \begin{tabular}{lrrrr}
 \toprule
@@ -55,7 +55,7 @@ Clustering finds about a third of the project emails that never mention the proj
 
 Before the held-out answer rate is available, I compared the methods on a simpler benchmark: the seven employee project folders of Table~\ref{tab:projects} from five mailboxes, scored with precision, recall and F1 against the folder. All methods run on the whole mailbox and never see the folder. Methods A and B are seeded only with the keyword hits: Method A selects every cluster in which at least 20\% of the emails are keyword hits, and Method B every community in which at least 20\% of the members' activity falls on keyword hits. The random baseline draws a set of the same size as the folder from the same mailbox, averaged over 100 runs. Table~\ref{tab:bench6} shows the results.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
 \small
 \begin{tabular}{lrrrrrrr}
@@ -79,7 +79,7 @@ Macro precision & & 0.30 & 0.13 & 0.21 & 0.13 & 0.18 & 0.018 \\
 \label{tab:bench6}
 \end{table}
 
-\begin{figure}[htbp]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.8\textwidth]{figures/methods_pr.pdf}
 \caption{Macro precision and recall of every method against the employee folders.}
@@ -91,7 +91,7 @@ Every method is far above the random baseline, which reaches a macro F1 of only 
 % FIRST DRAFT by Claude (01.12.2026) from results/keyword_miss.csv - rewrite in my own words.
 Table~\ref{tab:keywordmiss} makes this explicit. It counts only the folder emails that keyword search does not find, which is the fair comparison for methods that do not depend on the project name (Section~\ref{sec:folders}). Over all seven folders, keyword search misses 178 folder emails. Method B finds 38 of them, Method A only 5. Method B is strong on the three projects where the same people worked on the project over a longer time: it finds 10 of 11 missed emails for Portland General, 7 of 10 for Southern Trails and 5 of 8 for Project Stanley. On Red Rock and Project Summer, which hold 102 of the 178 missed emails, no method finds a single one.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
 \begin{tabular}{lrrr}
 \toprule
@@ -124,7 +124,7 @@ Together, these results define the role of Method C. Methods A and B find many p
 
 To check whether the differences in Table~\ref{tab:bench6} are real, I resampled the emails of each mailbox 1,000 times and recomputed all scores. Table~\ref{tab:bootstrap} shows the macro F1 with its 95\% interval and the difference to keyword search.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
 \begin{tabular}{lrr}
 \toprule
@@ -145,7 +145,7 @@ A (cluster) & 0.16 [0.14, 0.19] & $-0.20$ [$-0.24$, $-0.16$] \\
 % FIRST DRAFT by Claude (01.12.2026): updated with Method C on all seven folders - rewrite in my own words.
 None of the intervals for the difference includes zero. Methods A and B and both combinations with keyword search are significantly worse than keyword search alone, and Method C is the only method that is significantly better, by 0.03 macro F1. The results of Method C are described in Section~\ref{sec:comparison}. For Methods A and B, the result has to be read together with Section~\ref{sec:folderbench}: they gain recall, but every email they find outside the incomplete folders counts as an error. The folder F1 therefore cannot decide alone which set is closest to the real project. Whether the held-out answer rate can decide it is tested in Section~\ref{sec:validation}.
 
-\begin{figure}[htbp]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.95\textwidth]{figures/sensitivity.pdf}
 \caption{Macro F1 of Methods A and B for different seed shares and settings.}
@@ -154,7 +154,7 @@ None of the intervals for the difference includes zero. Methods A and B and both
 
 The sensitivity analysis (Table~\ref{tab:sensitivity} and Figure~\ref{fig:sensitivity}) varies the settings of both methods. For Method B the default resolution of 1.0 gives the best F1, and the result stays stable for seed shares between 0.1 and 0.3 (F1 0.22 to 0.23); with a resolution of 0.5 or a seed share of 0.5 it collapses. Method A depends more on its settings: smaller clusters of about 50 emails raise its F1 from 0.19 to 0.28 at the same seed share of 0.2, mainly through higher recall.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
 \begin{tabular}{llrrr}
 \toprule
@@ -172,7 +172,7 @@ B & seed 0.2, resolution 0.5 & 0.05 & 0.15 & 0.06 \\
 B & seed 0.5, resolution 1.0 & 0.12 & 0.24 & 0.16 \\
 \bottomrule
 \end{tabular}
-\caption{Selected settings from the sensitivity analysis, macro averages over the first six projects (without Red Rock) (full grid in \texttt{results/sensitivity\_macro.csv}).}
+\caption[Selected settings from the sensitivity analysis.]{Selected settings from the sensitivity analysis, macro averages over the first six projects (without Red Rock) (full grid in \texttt{results/sensitivity\_macro.csv}).}
 \label{tab:sensitivity}
 \end{table}
 
@@ -191,7 +191,7 @@ The self-check asks whether a known project set scores clearly above a random se
 
 Method C was run on all seven folders with Claude Sonnet. For every project it accepts the keyword hits and checks the emails that Methods A or B found but keyword search did not. Table~\ref{tab:methodc} shows the result per project against the folder, with the bootstrap interval for the difference to keyword search.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{lrrrrrr}
@@ -215,13 +215,13 @@ Macro & 460 & 50 & 0.360 & 0.388 & $+0.028$ [$+0.011$, $+0.047$] & 29 of 178 \\
 % Sources: results/keyword_miss.csv, results/bootstrap_with_llm/bootstrap_ci.csv and bootstrap_macro.csv (01.12.2026, Claude, all seven projects).
 % The earlier deepseek-chat set for sun_devil_hyatt is kept in data/predictions_deepseek_backup.csv.
 
-Method C is the only method that improves on keyword search. Its macro F1 is 0.388 against 0.360, and the bootstrap interval of the difference lies above zero (Table~\ref{tab:bootstrap}). The gain comes from recall: the macro recall rises from 0.588 to 0.663, while the macro precision stays at the level of keyword search (0.303 against 0.297). Of the 460 candidates, the model accepted 50. Of the 38 missed folder emails that Method B finds, Method C keeps 29, but it rejects most of the other emails that Method B adds.
+Method C is the only method that improves on keyword search. Its macro F1 is 0.388 against 0.360, and the bootstrap interval of the difference lies above zero (Table~\ref{tab:bootstrap}). The gain comes from recall: the macro recall rises from 0.588 to 0.663, while the macro precision stays at the level of keyword search (0.303 against 0.297). Of the 460 candidates, the model accepted 50. Method C finds 29 of the 178 missed folder emails, close to the 38 of Method B, but it rejects most of the other emails that Method B adds.
 
 The effect depends on the project. On Portland General and Sun Devil (hyatt-k), Method C is significantly better than keyword search; on Southern Trails it is better by 0.075, but the interval includes zero. On Project Stanley it accepted three emails that are not in the folder and is slightly worse. On the three projects where Methods A and B find almost no candidates (Red Rock, Project Summer and Sun Devil in campbell-l), Method C accepted nothing and is identical to keyword search. Method C therefore cannot find emails that the other methods do not propose: the 102 missed folder emails of Red Rock and Project Summer stay missing.
 
 Table~\ref{tab:harmethods} shows the held-out answer rate of every method on Sun Devil (hyatt-k), with the first version of the measure, three runs and \texttt{deepseek-chat} for all roles. Every method is compared with its own random baseline of the same size. The Method C set in this table is an earlier run with \texttt{deepseek-chat} (255 emails, 37 accepted candidates), not the set in Table~\ref{tab:methodc}.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
 \begin{tabular}{lrrrr}
 \toprule
@@ -250,7 +250,9 @@ Methods A and B and keyword search need no language model. They run on a normal 
 The held-out answer rate is the expensive part. The degradation test with the question bank (Section~\ref{sec:validation}) scored 20 sets, five runs at four levels. It needed 665 new model calls with 6.70 million input tokens and 0.25 million output tokens, which is about 335,000 input tokens per scored set. Most of the input does not come from building the wiki but from answering: the reader receives the full wiki again for every single question. Because every call is cached, a repeated run or a run that was stopped costs nothing for the parts already done.
 
 Method C is much cheaper. For all seven projects it needed 467 model calls with 0.57 million input tokens and about 6,000 output tokens: one call per project for the description and one short yes-or-no call per candidate. This is less than the cost of scoring two sets with the held-out answer rate.
-% TODO: add the price per million tokens on the date of the runs and the cost in euro.
+
+At the list price of Claude Sonnet~5.5 on 1~December~2026 (2~USD per million input tokens and 10~USD per million output tokens), the degradation test cost about 16~USD, which is about 0.80~USD per scored set, and Method C on all seven projects cost about 1.20~USD. Scoring the six method sets of one project with the held-out answer rate, with five runs and a random baseline each, would mean 60 scored sets and about 48~USD, which is about forty times the cost of running Method C on the whole benchmark.
+% Price source: platform.claude.com/docs/en/about-claude/pricing (checked 01.12.2026).
 
 \section{Validation of the Benchmark}
 \label{sec:validation}
@@ -258,7 +260,7 @@ Method C is much cheaper. For all seven projects it needed 467 model calls with 
 
 The degradation test (Section~\ref{sec:degradation}) replaces 10, 25 and 50 percent of the Sun Devil folder set with other emails from the same mailbox and time window. A useful measure has to drop as the share of foreign emails grows. Table~\ref{tab:degrade} shows the result for both versions of the held-out answer rate, both with Claude Sonnet.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
 \begin{tabular}{lrrrr}
 \toprule
@@ -279,7 +281,7 @@ With the first version, the held-out answer rate does not drop. The set with 10\
 
 With the question bank, the mean goes down from 0.251 to 0.212, but not step by step: the set with 10\% foreign emails is again slightly higher than the clean set. Because all levels of one run answer the same questions, the levels can be compared within a run. Table~\ref{tab:degradepaired} shows the difference to the clean set for every run.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
 \begin{tabular}{lrrrrrr}
 \toprule
@@ -299,3 +301,7 @@ Questions in the bank & 23 & 25 & 24 & 18 & 29 & \\
 Replacing half of the project emails lowers the held-out answer rate by 0.039 on average, which is about 15\% of the clean value. In three of the five runs it does not change at all. Most of the variation comes from the question bank: the clean set scores between 0.130 (run 0) and 0.389 (run 3), depending on which threads are held out. Even the clean set answers only about a quarter of the answerable questions.
 
 On Sun Devil, the precision of the methods against the folder lies between 0.37 and 0.49 (\texttt{results/benchmark\_v1.csv}), so the methods differ in precision by about 0.1. This is a much smaller change than replacing 50\% of a set, which moves the held-out answer rate by only 0.039. With the number of runs and questions used here, the held-out answer rate can therefore separate a real project set from a random one (Section~\ref{sec:selfcheck}), but it cannot rank extraction methods whose sets differ as little as those in Table~\ref{tab:harmethods}.
+
+\section{Summary}
+% FIRST DRAFT by Claude (01.12.2026): interim conclusion, asked for in the SRH evaluation criteria - rewrite in my own words.
+Keyword search on the project name finds between 18 and 86\% of the folder emails and is a strong baseline. Content clustering (Method A) adds almost no recall, and graph clustering (Method B) finds 38 of the 178 folder emails that keyword search misses, but with low precision; both are significantly below keyword search in F1. LLM-assisted assignment (Method C) is the only method that is significantly better than keyword search, with a macro F1 of 0.388 against 0.360, at a cost of about 1.20~USD for all seven projects. The held-out answer rate separates a real project set from a random set (0.229 against 0.068), but it falls by only 0.039 when half of a set is replaced with foreign emails. H1, H3 and H5 are supported, H4 is rejected and H2 is supported only weakly. The next chapter discusses what these results mean.

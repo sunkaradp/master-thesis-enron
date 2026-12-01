@@ -1,9 +1,33 @@
 \chapter{Method}
 \label{ch:method}
 
-\section{Overview}
+\section{Research Design}
+\label{sec:design}
+% FIRST DRAFT by Claude (01.12.2026), required by the SRH guidance (research philosophy, approach, hypotheses) - rewrite in my own words.
 
-This thesis follows a build-and-evaluate design. I build methods that extract the email set of one project from the unlabelled corpus, and a benchmark that scores each extracted set indirectly. The benchmark is described first, because every extraction method is measured with it.
+\paragraph{Research philosophy.} Every research design rests on assumptions about what exists (ontology) and how it can be known (epistemology)~\parencite{moon2014}. This thesis takes a positivist position with a pragmatic element. It is positivist because it assumes that the membership of an email in a project is a fact that exists independently of the observer, that this fact can be approximated with measurable data, and that claims about methods are accepted only if they hold in repeated measurement. It is pragmatic because the choice of methods and measures follows the practical problem: the aim is a procedure that works for a company that wants to rebuild a project from email, not a theory of what a project is. Where the positivist assumption is weak, for example in the hand-labelling of borderline emails, I make the rule explicit (Section~\ref{sec:foldereval}) and report the uncertainty.
+
+\paragraph{Research approach.} The reasoning is deductive. The hypotheses in Section~\ref{sec:hypotheses} are stated first and then tested against data. The approach is quantitative: all claims rest on counts, rates and confidence intervals, and qualitative material such as single emails and failure cases is used only to explain the numbers. The data is secondary data, the public Enron corpus, so no new data is collected from people. The overall design is build and evaluate, as in design science research~\parencite{hevner2004}: I build artefacts, namely three extraction methods and a label-free measure, and evaluate them against a reference and a baseline. The measure is described first, because every extraction method is scored with it.
+
+\paragraph{From hypotheses to tests.} Table~\ref{tab:hyptests} shows how each hypothesis is tested. Differences are counted as real only if the 95\% bootstrap confidence interval~\parencite{efron1993} of the difference does not include zero. For the held-out answer rate, which is run on fewer sets, the hypothesis counts as supported only if the direction holds in the average over all runs and in most single runs.
+
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.8cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}p{3.6cm}}
+\toprule
+ & Test & Measure & Supported if \\
+\midrule
+H1 & Self-check: reference set against random set of the same size (Section~\ref{sec:selfcheck}) & Held-out answer rate & Reference set higher in the mean and in most runs \\
+H2 & Degradation test with 10, 25 and 50\% foreign emails (Section~\ref{sec:degradation}) & Held-out answer rate, same question bank & Score falls step by step with the share of foreign emails \\
+H3 & Folder emails that keyword search does not find (Section~\ref{sec:foldereval}) & Keyword-miss recall & Method finds more than zero of these emails on several projects \\
+H4 & Methods A and B against keyword search on seven folders & Macro F1, bootstrap interval of the difference & Interval above zero \\
+H5 & Method C against keyword search on seven folders & Macro F1, bootstrap interval; cost in USD & Interval above zero \\
+\bottomrule
+\end{tabularx}
+\caption{How the hypotheses are tested.}
+\label{tab:hyptests}
+\end{table}
 
 \section{Held-Out Answer Rate}
 \label{sec:har}
@@ -33,6 +57,15 @@ In the second version, which I use from Section~\ref{sec:validation} on, the que
 
 To keep the cost bounded, the wiki is built from at most 120 emails, each cut to its first 1,500 characters, and the wiki may have at most 8,000 words. Every model call is cached, so a stopped run can continue and a repeated run gives the same result. The version with the question bank uses up to 20 held-out emails, which gives up to 60 questions before the answerability filter.
 
+\section{Keyword Baseline}
+\label{sec:keyword}
+% FIRST DRAFT by Claude (01.12.2026) - rewrite in my own words.
+
+Keyword search is the method that anyone would try first, so every extraction method has to be compared with it. For each project I search the subject and the body of all emails in the mailbox for the project name, using the full-text index described in Section~\ref{ch:data}. The hits form the keyword set. Keyword search needs no model and no settings, and its result is easy to explain, which is why it is a strong baseline in practice. It has three known weaknesses: it misses emails written before the project had its name, it misses emails that use other working names, and it returns emails that only mention the name in passing or use it for something else (Section~\ref{sec:disc-failures}).
+% TODO: list the exact search terms per project (e.g. "Sun Devil", "Red Rock") in a table or footnote.
+
+The keyword set also has a second role. Methods A and B need a way to decide which cluster or community belongs to the project without labels, and they use the keyword hits as seeds. Method C accepts the keyword hits as they are and only decides on further candidates. All three methods therefore build on keyword search rather than replace it, and the question is how much they add.
+
 \section{Random Baseline}
 
 For every extracted set, a random set of the same size is drawn from the same mailbox and the same time window, from the first to the last email of the extracted set, and processed in exactly the same way. Each method is reported as its difference to this baseline, not as an absolute score. Before any method is evaluated, the benchmark has to pass a self-check: a reference project set must score clearly above its random baseline. If it does not, the benchmark is not measuring anything useful and is fixed first. The self-check was planned on the hand-picked Dabhol set and was run on the Sun Devil reference set (Section~\ref{sec:selfcheck}).
@@ -47,13 +80,11 @@ Beating a random set is a low bar, because almost any real project set will do s
 
 \subsection{Method A: Embedding-Based Content Clustering}
 
-Each email is turned into a vector from its subject and the first 2,000 characters of its body, using a Sentence-BERT model~\cite{reimers2019}. In the first experiments I use \texttt{all-MiniLM-L6-v2}, which runs on a normal CPU. The vectors are normalised and clustered with k-means, with one cluster per 100 emails of the mailbox (at least 10 and at most 300). To find the project clusters without labels, I use the keyword hits as seeds: a cluster is selected if at least 20\% of its emails are keyword hits. All emails in the selected clusters form the candidate set.
-% TODO: remove the next sentence if the comparison with OpenAI/Gemini embeddings is not done.
-If time allows, I will compare the open model with embeddings from OpenAI and Google Gemini.
+Each email is turned into a vector from its subject and the first 2,000 characters of its body, using a Sentence-BERT model~\parencite{reimers2019}. In the first experiments I use \texttt{all-MiniLM-L6-v2}, which runs on a normal CPU. The vectors are normalised and clustered with k-means, with one cluster per 100 emails of the mailbox (at least 10 and at most 300). To find the project clusters without labels, I use the keyword hits as seeds: a cluster is selected if at least 20\% of its emails are keyword hits. All emails in the selected clusters form the candidate set.
 
 \subsection{Method B: Graph Clustering over Participants and Time}
 
-Method B uses who takes part in an email instead of what it says. Within a mailbox, I first group the emails into threads by their subject without prefixes such as ``RE:'' or ``FW:''. I then build a graph in which the nodes are people and two people are linked when they take part in the same thread, weighted by the number of shared threads. The owner of the mailbox is left out, because they take part in every email and would connect everyone. Threads with more than 25 people, such as newsletters and announcements, add no edges. The Louvain method~\cite{blondel2008} splits this graph into communities.
+Method B uses who takes part in an email instead of what it says. Within a mailbox, I first group the emails into threads by their subject without prefixes such as ``RE:'' or ``FW:''. I then build a graph in which the nodes are people and two people are linked when they take part in the same thread, weighted by the number of shared threads. The owner of the mailbox is left out, because they take part in every email and would connect everyone. Threads with more than 25 people, such as newsletters and announcements, add no edges. The Louvain method~\parencite{blondel2008} splits this graph into communities.
 
 To find the project community without labels, I use the same seed rule as in Method A: a community is selected if at least 20\% of the email activity of its members falls on keyword hits. The candidate set contains all emails in which a member of a selected community takes part and that fall into the time window of the keyword hits, extended by 30 days on both sides. The idea is that projects with similar topics can still be separated by who works on them and when.
 
@@ -61,11 +92,21 @@ To find the project community without labels, I use the same seed rule as in Met
 
 Method C starts from the results of the other methods. Keyword hits are accepted as they are. The candidates are the emails that Method A or Method B found but keyword search did not, which are exactly the emails where both recall gains and false positives come from. First, a model writes a short description of the project from a random sample of 30 keyword hits: its goal, the main people and companies, the time span and other names used for it. No labels are used for this. Then a second call reads the description and each candidate email and answers only ``yes'' or ``no''. The candidate set of Method C is the keyword hits plus all candidates with ``yes''. To keep the cost bounded, at most 800 candidates per project are checked; larger sets are sampled.
 
-\section{Validation against Employee Folders}
+\section{Evaluation against Employee Folders}
+\label{sec:foldereval}
+% FIRST DRAFT by Claude (01.12.2026) - rewrite in my own words.
 
-To check that the benchmark rewards the right sets, I also compare extracted sets with the employee folders described in Section~\ref{sec:folders}. For a set $S$ and a reference set $R$, precision is $|S \cap R| / |S|$ and recall is $|S \cap R| / |R|$. Because the reference set is partly built from keyword hits, I also report the recall on the folder emails that keyword search cannot find, which gives a fair comparison for methods that do not use the project name.
+The main evaluation compares every extracted set with the employee folder of the same project (Section~\ref{sec:folders}). For a set $S$ and a folder $R$ in the same mailbox, precision, recall and F1 are
+\begin{equation}
+P = \frac{|S \cap R|}{|S|}, \qquad R_{\text{ec}} = \frac{|S \cap R|}{|R|}, \qquad F_1 = \frac{2 \cdot P \cdot R_{\text{ec}}}{P + R_{\text{ec}}}.
+\end{equation}
+Each folder counts as one project, and the scores of the seven folders are averaged with equal weight (macro average), so that the large Sun Devil folder does not dominate the result. A set that is empty, for example because no cluster passes the seed rule, gets a precision, recall and F1 of zero.
 
-Where emails had to be labelled by hand, an email counts as a project email if it discusses project business such as status, costs, a deal or a meeting, even briefly. It does not count if the project name only appears in a list, a signature or an unrelated context. Shares from labelled samples are reported with a 95\% Wilson interval.
+Because keyword search finds a large part of every folder, a method can look good simply by keeping the keyword hits. I therefore also report the \emph{keyword-miss recall}: the share of the folder emails that keyword search does not find and that the method does find. Over the seven folders there are 178 such emails. This measure is fair to methods that do not use the project name, and it shows directly what a method adds to keyword search.
+
+To decide whether a difference between two methods is real, I use a bootstrap~\parencite{efron1993}. In each of 1,000 replicates, every email of a mailbox gets a random weight drawn from a Poisson distribution with mean one, which is the same as drawing the emails with replacement. All scores are recomputed with these weights, and the 2.5th and 97.5th percentiles of the difference give a 95\% confidence interval. Because all methods are scored on the same replicates, the interval of the difference accounts for the fact that the methods share most of their emails.
+
+Where emails had to be labelled by hand, an email counts as a project email if it discusses project business such as status, costs, a deal or a meeting, even briefly. It does not count if the project name only appears in a list, a signature or an unrelated context. Shares from labelled samples are reported with a 95\% Wilson interval~\parencite{wilson1927}.
 
 \section{Experimental Setup}
 % FIRST DRAFT by Claude (01.12.2026): rewritten to match what was actually run - rewrite in my own words.
@@ -77,7 +118,40 @@ Method C needs one short model call per candidate email and was run on all seven
 
 For every run I log the number of model calls and tokens. The pipeline runs in Docker on my laptop, and a GitHub Actions workflow checks the code and builds the Docker image. All code, the cached model outputs and the results are kept in the project repository, so that the results can be reproduced from scratch.
 
+\section{Implementation and Reproducibility}
+\label{sec:repro}
+% FIRST DRAFT by Claude (01.12.2026) - rewrite in my own words.
+
+All steps are implemented as Python scripts that read from the SQLite database and write their results as CSV files. Every random step uses a fixed seed (42), from which a separate seed is derived for each project, method, run and degradation level. This has two effects. Repeating a script gives exactly the same sets and splits, and a change in one method does not change the random choices of another method, so differences between methods are not caused by different random draws.
+
+Every call to a language model is stored in a cache, keyed by the model and the full prompt. A run that stops can continue where it stopped, a repeated run costs nothing, and the exact model outputs behind every number in Chapter~\ref{ch:results} are kept. Cache files are written in a way that a stopped write cannot leave a broken file. The scripts can also run with a fake model that returns fixed answers, which was used to test the pipeline before any money was spent on model calls.
+
+The pipeline runs in a Docker container, and a GitHub Actions workflow checks the code and builds the container on every change. The code, the cached model outputs and the result files are kept in the project repository and will be handed in with the thesis as project work, so that the results can be checked and repeated.
+% TODO: add the repository link or the name of the archive that is handed in.
+
+\section{Ethical Considerations}
+\label{sec:ethics}
+% FIRST DRAFT by Claude (01.12.2026): moved here from the Data chapter, because the SRH guidance asks for the ethics section in the Methodology chapter - rewrite in my own words.
+
+The study has no human participants and collects no new personal data, so informed consent and voluntary participation do not apply in the usual sense. The Enron corpus is public and has been used in research for more than twenty years~\parencite{klimt2004}. It still contains personal information about real people who are alive today, such as names, phone numbers and private messages, and earlier work has shown that language models can leak such information~\parencite{huang2022}. I therefore follow four rules. First, the code repository is private, and no raw emails or generated wikis are published. Second, the thesis quotes only short parts of emails, and only where they explain a result. Third, no person is judged in the thesis; people appear only as members of projects. Fourth, the data is stored only on my laptop and in the private repository, and the copies are deleted after the examination, except what is needed to repeat the results.
+% TODO: check the storage and deletion rule with Oliver (aicoo) and the SRH data rules before keeping this sentence.
+
+Email text was sent to external models. For code assistance, single emails were shared with Claude (Anthropic). For the experiments with the held-out answer rate and Method C, email text was sent to the API of DeepSeek (from 16 October 2026) and of Anthropic (from 17 November 2026). Because the corpus is public, this is not confidential research data in the sense of the SRH policy on generative AI. No data of aicoo GmbH or its customers was used.
+% TODO (important): the old text said the SRH ethics notification form would be submitted BEFORE these experiments.
+% Check whether it was submitted. If yes, write when. If not, submit it now and talk to Prof. de Silva.
+
+The rules for honest reporting from the SRH Guideline for Good Scientific Practice also shape the design. All runs are logged and cached, results that reject a hypothesis are reported, and the change of model provider during the work is stated (Section~\ref{sec:design}). Methods were run on all seven folders rather than only on the projects where they worked.
+
 \section{Use of AI Tools}
 \label{sec:ai}
+% FIRST DRAFT by Claude (01.12.2026): extended to list all tools, as the SRH policy requires - rewrite in my own words.
 
-I used Claude (Anthropic) as a programming assistant for the analysis scripts, the evaluation code and the CI workflow, and for first drafts of the Introduction, Related Work, Data, Method, Results and Discussion chapters, which I reworked in my own words. All analysis decisions, the manual labelling and the final interpretation of the results are my own work, and I checked every cited source myself. A detailed log is kept in the file \texttt{AI\_USAGE.md} in the repository.
+AI tools were used in two different roles, and the SRH policy requires both to be disclosed here.
+
+\paragraph{AI as part of the method.} Large language models are part of the method itself. In the held-out answer rate, a model writes the questions, builds the wiki, answers the questions and judges the answers. In Method C, a model writes the project description and decides on each candidate email. From 16 October 2026 these calls went to \texttt{deepseek-chat} (DeepSeek); from 17 November 2026 to Claude Sonnet (\texttt{claude-sonnet-5-5}, Anthropic). Method A uses the sentence embedding model \texttt{all-MiniLM-L6-v2}~\parencite{reimers2019,wang2020}, which runs locally. All prompts are given in Appendix~\ref{app:ai}.
+
+\paragraph{AI as an assistant.} I used Claude (Anthropic) as a programming assistant for the analysis scripts, the evaluation code and the CI workflow, and for first drafts of the Introduction, Related Work, Data, Method, Results and Discussion chapters, which I reworked in my own words. All analysis decisions, the manual labelling and the final interpretation of the results are my own work, and I checked every cited source and every number myself. The tasks are listed in Appendix~\ref{app:ai}, a dated log is kept in the file \texttt{AI\_USAGE.md} in the repository, and the full outputs are provided as supplemental material.
+
+\section{Summary}
+% FIRST DRAFT by Claude (01.12.2026): interim conclusion, asked for in the SRH evaluation criteria - rewrite in my own words.
+The thesis follows a positivist and deductive design with a pragmatic aim. Five hypotheses are tested with quantitative data from a public corpus. Three extraction methods of increasing complexity are compared with keyword search and a random baseline: content clustering, graph clustering over the people in shared threads, and LLM-assisted assignment. They are scored against seven employee folders with bootstrap intervals, and with the held-out answer rate, which builds a wiki from a set and asks questions about emails the wiki has not seen. Before the held-out answer rate is used, a self-check and a degradation test show whether it measures anything useful.

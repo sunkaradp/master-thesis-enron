@@ -1,11 +1,66 @@
-﻿\chapter{Conclusion}
+\chapter{Conclusion}
 \label{ch:conclusion}
 
-% OUTLINE ONLY - this chapter must be written by me (SRH AI policy).
+% FIRST DRAFT by Claude (01.12.2026) from my results - rewrite in my own words.
+
+This thesis studied how the emails of a single project can be extracted from an unlabelled corporate email corpus, and how the quality of such an extracted set can be measured. I used the public Enron corpus, keyword search as a baseline, three extraction methods of increasing complexity, seven project folders that Enron employees created themselves, and a question-based measure on an LLM-generated wiki.
+
+\section{Answers to the Research Questions}
+
+\textbf{How can the quality of an extracted project email set be measured without a hand-labelled gold standard?} Only partly. The employee folders are the closest thing to labels in the corpus, but they are incomplete: the Sun Devil folder holds only about 58\% of the project emails in its own mailbox. Measured against the folders, every method that finds more than the folder looks worse than it is. Two additions make the folder comparison usable: the recall on folder emails that keyword search does not find, which is fair to methods that do not use the project name, and bootstrap intervals, which show whether a difference is real. The held-out answer rate, the label-free measure I proposed, is not enough on its own (see the next question).
+
+\textbf{How much better does a wiki built from a real project set answer questions about held-out emails than a wiki built from a random set?} Clearly better: the Sun Devil folder set answered 0.229 of the questions and a random set of the same size 0.068, more than three times as many. The measure therefore separates a real project from noise. It does not separate good project sets from slightly worse ones: replacing half of the project emails with foreign emails lowered the score by only 0.039. The low ceiling of a wiki built in one step, the answerability filter and the variation between runs explain this (Section~\ref{sec:disc-har}).
+
+\textbf{How can candidate project email sets be extracted with methods of increasing complexity?} Content clustering with sentence embeddings (Method A) finds almost none of the emails that keyword search misses, because neighbouring projects of the same business unit use the same words. Graph clustering over the people in shared threads (Method B) finds 38 of the 178 missed folder emails, mainly on projects with a stable team, but it also collects much unrelated work of the same people. LLM-assisted assignment (Method C) keeps the keyword hits, checks the candidates of A and B with a language model, and keeps most of the recall of Method B at the precision of keyword search.
+
+\textbf{By how much does each method beat the random baseline, and at what cost?} All methods are far above a random set of the same size, which reaches a macro F1 of only 0.018. Against the stronger keyword baseline, Methods A and B and their combinations are significantly worse on the folders. Method C is the only method that is significantly better: its macro F1 over the seven folders is 0.388 against 0.360 for keyword search, with a 95\% interval of the difference from 0.011 to 0.047. Its gain is largest on Portland General and Sun Devil. Method C is also cheap: on all seven projects it needed 467 model calls and cost about 1.20~USD, while scoring a single set with the held-out answer rate cost about 0.80~USD.
+
+\textbf{Central question.} The emails of a single project can be extracted better than with keyword search when the people around the keyword hits are used to propose candidates and a language model decides on these candidates. The gain is real but moderate, and it depends on the project: it appears when a stable team works on the project, and it is absent when the project has several working names and the keyword hits are too few to start from. Measuring the quality of the extracted set through an LLM-generated wiki works for telling a project from noise, but not yet for comparing extraction methods, so labelled data such as the employee folders are still needed for that.
+
+\section{Hypotheses}
+% FIRST DRAFT by Claude (01.12.2026) - rewrite in my own words.
+
+Table~\ref{tab:hypresults} summarises the outcome of the five hypotheses from Section~\ref{sec:hypotheses}.
+
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.8cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.6cm}}
+\toprule
+ & Result & Outcome \\
+\midrule
+H1 & Project set 0.229, random set 0.068 & Supported \\
+H2 & $-0.039$ at 50\% foreign emails; no change in three of five runs & Weakly supported \\
+H3 & Keyword-missed folder emails found: Method B 38 of 178, Method A 5 & Supported for B, hardly for A \\
+H4 & Methods A and B significantly below keyword search in macro F1 & Rejected \\
+H5 & Method C 0.388 against 0.360, interval of the difference 0.011 to 0.047; about 1.20~USD & Supported \\
+\bottomrule
+\end{tabularx}
+\caption{Outcome of the hypotheses.}
+\label{tab:hypresults}
+\end{table}
+
+\section{Contributions Revisited}
+% FIRST DRAFT by Claude (01.12.2026) - rewrite in my own words.
+
+The thesis set out to make four contributions (Chapter~\ref{ch:introduction}). The first, a definition of project-level extraction on a public corpus, rests on a framework that describes a project by its task, team and time span, and turns each of these into a signal that a method can use. The second, a comparison of extraction methods, showed that the people around the keyword hits are the most useful signal beyond the project name, and that a language model can turn this signal into a better set at low cost. The third, a label-free measure, turned out to be weaker than hoped, but the way it was tested is itself a result: the degradation test found a design flaw that a simple comparison with random sets would not have shown. The fourth, a reproducible pipeline, allows others to repeat all results and to try other methods on the same seven folders.
+
+\section{What aicoo Can Use}
+
+For a product that rebuilds projects from communication, the results suggest a simple and cheap pipeline: keyword search on the project name, candidates from the communication graph of the people involved, and a language model that decides on these candidates with a short project description. The model only checks a few hundred borderline emails per project, so the cost stays low. The wiki-based measure can serve as a quick check that an extracted set is a real project, but not as the only quality control; a small hand-labelled sample per project remains the more reliable check.
+
+\section{Future Work}
 
 \begin{itemize}
-  \item TODO: one paragraph answer per sub-question (1-4)
-  \item TODO: answer to the central research question
-  \item TODO: what aicoo and similar tools can use from this
-  \item TODO: future work: more companies, incremental extraction, attachments
+  \item \textbf{Better seeds.} Projects with several working names, such as Red Rock, are found by no method. Collecting other names, people and companies from the first keyword hits, and searching for them in a second round, could give the methods a better start.
+  \item \textbf{More projects and companies.} The held-out answer rate was run on one project and Method C once with one model. More projects, other corpora and modern communication channels such as chat would show how general the results are.
+  \item \textbf{A more sensitive measure.} A wiki refinement loop as in WiCER, more held-out questions per run, questions about facts that are unique to the project, and a separate judge model could make the held-out answer rate able to rank methods.
+  \item \textbf{Across mailboxes and over time.} This thesis worked inside single mailboxes. Following a project across all mailboxes, and updating the set while a project runs, are the next steps towards a real tool.
+  \item \textbf{Attachments.} Project plans, cost estimates and schedules were kept out of scope, but they hold facts that emails often only point to.
 \end{itemize}
+
+\section{Final Remarks}
+% FIRST DRAFT by Claude (01.12.2026) - rewrite in my own words.
+
+Much of the knowledge of a company lives in the messages of the people who do the work. This thesis shows that the emails of a project can be found with better than keyword quality by following the people who work on it and letting a language model decide on the borderline cases, and that the hardest part is not the search but the measurement of what was found. Until a label-free measure can rank methods reliably, a small amount of human judgement remains part of the answer.
+

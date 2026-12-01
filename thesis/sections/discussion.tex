@@ -1,26 +1,45 @@
 \chapter{Discussion}
 \label{ch:discussion}
 
-% Sections 6.3 and 6.4: FIRST DRAFT by Claude (16.10.2026) from my results - rewrite in my own words.
-% Sections 6.1 and 6.2: to be written by me. The bullets below are only pointers to the results (Claude, 01.12.2026).
+% Sections 6.1 and 6.2: FIRST DRAFT by Claude (01.12.2026) from my results - rewrite in my own words.
+% Sections 6.3 and 6.4: FIRST DRAFT by Claude (16.10.2026, updated 01.12.2026) - rewrite in my own words.
 
 \section{Which Method Works for Which Project}
-\begin{itemize}
-  \item TODO: compare keyword, A, B and C per project; projects with a clear name vs.\ projects with many working names
-  \item Results to use: C is the only method significantly better than keyword (macro F1 +0.028, Table~\ref{tab:bootstrap}); gains on Portland General and Sun Devil, none where A and B propose nothing (Table~\ref{tab:methodc})
-  \item Results to use: Table~\ref{tab:bench6} (F1 per project), recall of B on Portland General, Southern Trails, Project Stanley (Section~\ref{sec:folderbench}), A and B select nothing on scattered projects
-  \item Open point: keyword search wins on folder F1, but the folders are incomplete (Section~\ref{sec:folders})
-\end{itemize}
+\label{sec:disc-methods}
+
+The results show that no single signal is enough to find the emails of a project. Each method works on a different kind of project, and the combination is better than each part.
+
+\textbf{Keyword search} is a strong baseline when a project has one clear name that people use from the start. On Southern Trails and Sun Devil in hyatt-k it already reaches an F1 of 0.69 and 0.57 against the folder. It fails when a project changes its name or has working names: for Red Rock it finds only 22\% of the folder and for Project Summer only 18\% (Table~\ref{tab:keyword}). It also cannot find anything that was written before the project had a name.
+
+\textbf{Method A}, which groups emails by their content, adds almost nothing. It finds only 5 of the 178 folder emails that keyword search misses (Table~\ref{tab:keywordmiss}). The reason is the business unit: Sun Devil, Red Rock and Southern Trails are all pipeline projects of Transwestern and use the same words, such as compressor, expansion or FERC filing. In the embedding space, the emails of these projects lie close together, so a content cluster that contains Sun Devil emails also contains the emails of its neighbours (Section~\ref{sec:disc-failures}).
+
+\textbf{Method B}, which groups people by the threads they share, is the only method that finds many of the missed emails: 38 of 178. It works on the projects where a stable group of people worked on the project for several months: Portland General (10 of 11), Southern Trails (7 of 10) and Project Stanley (5 of 8). These emails do not name the project, but they are written by and to the same people. The price is precision. A community of people does not only work on one project, and Method B collects all their emails in the time window, for example 506 emails for a Project Stanley folder of 31.
+
+\textbf{Method C} turns the recall of Method B into a better result. It keeps the keyword hits and lets a model decide on the candidates from Methods A and B. Of the 460 candidates, it accepted only 50, and it still finds 29 of the 178 missed folder emails, compared with 38 for Method B. The precision stays at the level of keyword search, while the recall rises from 0.59 to 0.66. This is why Method C is the only method that is significantly better than keyword search (Table~\ref{tab:bootstrap}). The model is not perfect: on Project Stanley it accepted three emails that are not in the folder, and on Sun Devil it finds 13 of the 46 missed folder emails, while Method B finds 16.
+
+The weak point of the whole pipeline is the seed. Methods A and B start from the keyword hits, and Method C only checks what A and B propose. On Red Rock, Project Summer and Sun Devil in campbell-l, the keyword hits are too few or too scattered, no cluster or community passes the 20\% seed rule, and Method C has nothing to check. These three folders hold 103 of the 178 missed emails, and no method finds a single one of them. For projects with several working names, a better seed is needed, for example a list of other names that the model collects from the first keyword hits, or the names of the people and companies involved.
+
+The folder results also understate every method that finds more than the folder. The Sun Devil folder covers only about 58\% of the project emails in its own mailbox, and all 30 checked keyword hits outside the folder were real project emails (Section~\ref{sec:folders}). Every such email counts as a false positive. The true precision of keyword search and Method C is therefore higher than the measured one, and the gain of Method C over keyword search is a lower bound rather than an exact value.
+
+For a practical tool, the results suggest a simple order: start with keyword search, use the communication graph to propose further candidates, and let a language model decide on these candidates. The expensive part, the model, is only used for a few hundred borderline emails per project.
 
 \section{What the Held-Out Answer Rate Measures}
-\begin{itemize}
-  \item TODO: what the measure can and cannot show
-  \item Results to use: self-check passed (Section~\ref{sec:selfcheck}); first version does not react to foreign emails; question bank reacts only weakly, $-0.039$ at 50\% (Section~\ref{sec:validation})
-  \item Results to use: even the clean set answers only about a quarter of the answerable questions; the wiki loses most facts (compare the compilation gap in WiCER~\cite{huerta2026})
-  \item Results to use: method order on HAR is almost the reverse of the folder F1, but within run-to-run noise (Section~\ref{sec:comparison})
-\end{itemize}
+\label{sec:disc-har}
+
+The held-out answer rate was meant to be the main evaluation of this thesis, because it needs no labels. The results show what it can and cannot do.
+
+It can separate a real project set from random emails. In the self-check, the Sun Devil folder answered 0.229 of the questions and a random set of the same size only 0.068 (Section~\ref{sec:selfcheck}). A wiki built from a real project holds facts that the rest of the project confirms, and a wiki built from random mail does not.
+
+It cannot rank sets that are all reasonably good. In the first version, the questions came from the set that was scored. This version measured how consistent a set is, not how close it is to the real project: a set with foreign emails also gets questions about these emails, and its wiki can answer them. The degradation test showed this clearly, as the score did not drop when half of the set was replaced (Table~\ref{tab:degrade}). With the fixed question bank the direction is right, but the effect is small: replacing half of the project emails lowered the score by only 0.039, and in three of five runs not at all (Table~\ref{tab:degradepaired}).
+
+I see four reasons for this. First, the ceiling is low. Even the clean set answers only about a quarter of the answerable questions, because the wiki loses most facts when it is built from 120 emails in one step. Huerta~\parencite*{huerta2026} calls this the compilation gap, and my results fit it. A low ceiling compresses all differences. Second, the answerability filter keeps only facts that appear in several emails. Such facts are robust: when half of the project emails are removed, the remaining half often still contains them. The filter that makes the questions answerable also makes the measure insensitive. Third, the variation between runs is larger than the effect. The clean set scores between 0.13 and 0.39 depending on which threads are held out, while the effect of 50\% foreign emails is 0.04. Fourth, the same model writes the questions, builds the wiki, answers and judges, so its own strengths and gaps appear in every step.
+
+The order of the methods on the held-out answer rate was almost the reverse of the order on the folders (Section~\ref{sec:comparison}). Given these four points, I do not read this as a contradiction, but as noise: the differences between the methods are smaller than the run-to-run variation.
+
+For future work, the measure could be made more sensitive in several ways: more held-out questions per run, a refinement loop for the wiki as in WiCER~\parencite{huerta2026} to raise the ceiling, questions that target facts unique to the project instead of facts that repeat everywhere, and a separate judge model. Until then, the held-out answer rate is useful as a sanity check that a set is a real project and not noise, but a ranking of extraction methods still needs labelled data such as the employee folders.
 
 \section{Failure Cases}
+\label{sec:disc-failures}
 
 The first experiments show four typical ways in which extraction goes wrong.
 
@@ -31,6 +50,22 @@ The first experiments show four typical ways in which extraction goes wrong.
 \textbf{Emails from before the project had a name.} Many Sun Devil emails that keyword search misses are early market research from the time before the project was named. Red Rock shows the same problem with other working names such as ``TW Mainline Expansion'', which is why keyword search finds only 22\% of its folder. These emails can only be found through their content or through the people involved, which is where Methods A and B add value.
 
 \textbf{Scattered projects.} For Project Stanley and Project Summer, the keyword hits are spread over many clusters, and the seeding rule of Method A selects nothing (Table~\ref{tab:bench6}). A project that is discussed in a few emails across many unrelated threads is hard for any clustering method. A lower seed threshold or a seeding rule based on single emails instead of clusters could help here.
+
+\section{Reflection on the Research Design}
+\label{sec:disc-design}
+% FIRST DRAFT by Claude (01.12.2026), added for the SRH evaluation criteria (methodical reflection, recommendations, further research) - rewrite in my own words.
+
+The research design rests on choices that shape the results, and each of them can be questioned.
+
+\textbf{The positivist assumption.} The design treats the membership of an email in a project as a fact that exists independently of the observer (Section~\ref{sec:design}). For most emails this holds: an email about the cost estimate of a Sun Devil compressor station belongs to Sun Devil. For borderline emails it does not hold so clearly. An email that discusses two pipeline projects at once, or a weekly status report that covers ten projects in one paragraph each, belongs to a project only to some degree. The labelling rule in Section~\ref{sec:foldereval} makes a yes-or-no decision in such cases. A different rule, for example one that counts every email with project business in it, would give other precision values, although the order of the methods would likely stay the same, because all methods are scored with the same rule.
+
+\textbf{Folders as reference.} The employee folders were chosen because they are the only labels that the corpus offers and because they reflect the judgement of the people who did the work. Their weakness is that they are incomplete. The choice has a clear consequence: it rewards methods that find what one person filed, not what belongs to the project. A complete reference, built by labelling every email of a mailbox by hand, would have been more exact but was not possible in the time of a master's thesis. Reporting the recall on keyword-missed folder emails and the bootstrap intervals reduces the problem, but does not remove it.
+
+\textbf{Deductive testing after first experiments.} The hypotheses follow from the sub-questions and from the framework in Section~\ref{sec:theory}, but they were written down in this form after the first experiments had been run. To limit the risk of fitting the hypotheses to the results, every method was run on all seven folders, the decision rules in Table~\ref{tab:hyptests} use standard intervals rather than thresholds chosen after the fact, and rejected hypotheses are reported in the same way as supported ones.
+
+\textbf{LLMs inside the measure.} The held-out answer rate uses language models in four roles. This makes the measure flexible, because it needs no labels, but also hard to control, because each model call adds variation and possible bias. A design in which the questions are written by people and only the wiki and the answers come from a model would be more stable, but would lose the advantage of needing no labels. The degradation test was added to the design for this reason: it tests the measure before the measure is used to test the methods. The test showed that the first version of the measure was flawed, which supports the decision to test the measure first.
+
+\textbf{One corpus and one industry.} All projects come from one company and, in three of seven cases, from one business unit. This was a deliberate choice, because neighbouring projects are the hardest case and therefore the most informative one. It also means that the results may not hold for companies in which projects are shorter, teams change more often or work is coordinated in chat rather than email.
 
 \section{Limitations}
 
@@ -43,5 +78,33 @@ The results of this thesis are limited in several ways.
   % FIRST DRAFT by Claude (01.12.2026): the next three items were corrected or added - rewrite in my own words.
   \item \textbf{One project for the held-out answer rate.} The held-out answer rate was run only on Sun Devil (hyatt-k). Whether its results hold for other projects is open. Method C was run on all seven folders, but only once and with one model.
   \item \textbf{Variation and change of the LLMs.} The wiki builder, question model, reader and judge are LLMs, and their output can change between runs and model versions. I cache all calls and repeat every measurement over several runs, but the held-out answer rate still varies strongly between runs, mainly with the held-out threads. During the work the provider changed from DeepSeek to Anthropic; results of the two providers are reported separately and never averaged.
-  \item \textbf{The judge.} LLM judges can be biased, for example towards longer answers~\cite{zheng2023}. The same model also writes the questions and the wiki. The short reference answers and the binary decision reduce this risk, but do not remove it.
+  \item \textbf{The judge.} LLM judges can be biased, for example towards longer answers~\parencite{zheng2023}. The same model also writes the questions and the wiki. The short reference answers and the binary decision reduce this risk, but do not remove it.
 \end{itemize}
+
+\section{Implications for Research}
+% FIRST DRAFT by Claude (01.12.2026), added for the SRH evaluation criteria (methodical reflection, recommendations, further research) - rewrite in my own words.
+
+The results have three implications for research on email and on LLM-based evaluation.
+
+First, the project level is a useful unit of analysis between threads and topics, but it needs more than one signal. Content alone cannot separate projects of the same business unit, and people alone collect too much unrelated work. A combination of signals in which a language model makes the final decision worked best. This fits the framework of a project as a combination of task, team and time (Section~\ref{sec:theory}), and it suggests that methods for other units of work, such as activities or cases, could also gain from combining content, participants and time.
+
+Second, label-free measures must be tested before they are used. The first version of the held-out answer rate looked reasonable and separated project sets from random sets, but the degradation test showed that it did not punish foreign emails. Without this test, the measure would have ranked the methods, and the ranking would have meant little. Work that uses LLM-generated content to evaluate other systems, such as question-based checks of summaries~\parencite{wang2020qags} or wiki benchmarks~\parencite{huerta2026}, can use the same kind of test: make the input step by step worse and check that the score follows.
+
+Third, the employee folders of the Enron corpus are a useful but underused resource. Earlier work used them for folder classification~\parencite{bekkerman2004}. This thesis shows that they can also serve as reference sets for projects, as long as their incompleteness is taken into account, for example by checking a sample of emails outside the folder.
+
+\section{Recommendations for Practice}
+% FIRST DRAFT by Claude (01.12.2026), added for the SRH evaluation criteria (methodical reflection, recommendations, further research) - rewrite in my own words.
+
+For aicoo and for other companies that want to rebuild projects from communication, the results lead to five recommendations.
+
+\begin{enumerate}
+  \item \textbf{Start with the project name.} Keyword search on the name and its known variants is cheap, fast and precise. In most projects it already finds a large part of the project emails, and it provides the seed for everything else.
+  \item \textbf{Ask for the other names.} The largest losses came from projects with several working names. A tool should ask the user for other names, code words and partner names at the start, or collect them from the first keyword hits, before it searches further.
+  \item \textbf{Use the people, not only the words.} Candidates from the communication graph of the people around the keyword hits found most of the emails that the name does not find. Content clustering added little and can be left out.
+  \item \textbf{Let a language model decide on the candidates.} A short project description and a yes-or-no decision per candidate kept the precision of keyword search at a cost of about 1.20~USD for seven projects. Because the model only sees a few hundred candidates per project, the cost stays low even for large mailboxes. Before company data is sent to an external model, data protection and the agreements with the provider must be checked.
+  \item \textbf{Check a sample by hand.} The wiki-based measure can show that an extracted set is a real project, but it cannot show whether one set is better than another. A small sample of emails checked by a person who knows the project remains the most reliable quality check.
+\end{enumerate}
+
+\section{Summary}
+% FIRST DRAFT by Claude (01.12.2026): interim conclusion, asked for in the SRH evaluation criteria - rewrite in my own words.
+The results depend on the kind of project. Where a stable team works on a project, the people around the keyword hits point to the missing emails, and a language model can separate the useful candidates from the rest. Where a project has several working names, all methods fail, because the keyword hits are too few to start from. The held-out answer rate tells a project from noise, but its low ceiling and the variation between runs keep it from ranking methods. The main limitations are the incomplete folders, the single project for the held-out answer rate and the single run of Method C. The last chapter answers the research questions.

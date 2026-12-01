@@ -3,18 +3,42 @@
 
 \section{The Enron Dataset}
 
-The data for this thesis is the Enron email corpus~\cite{klimt2004}. The emails were made public by the Federal Energy Regulatory Commission during its investigation into the company. I use the release of Carnegie Mellon University from 7 May 2015, which is the version most research works with. The corpus is organised as one folder per employee, called a mailbox, and inside each mailbox the folders the employee used, such as the inbox, sent items or folders they created themselves.
+The data for this thesis is the Enron email corpus~\parencite{klimt2004}. The emails were made public by the Federal Energy Regulatory Commission during its investigation into the company. I use the release of Carnegie Mellon University from 7 May 2015, which is the version most research works with. The corpus is organised as one folder per employee, called a mailbox, and inside each mailbox the folders the employee used, such as the inbox, sent items or folders they created themselves.
 
 The raw archive contains around 517,000 email files. Many of them are duplicates, because the same message is stored in the mailbox of the sender and of every recipient, and often in more than one folder. After removing duplicates, around 255,000 unique emails from 150 mailboxes remain, covering the years 1999 to 2002.
 % TODO: confirm the unique count with the aicoo preliminary study
 
 The corpus has three limits that matter for this thesis. It contains no attachments, only their file names in the email text. The threading is unreliable, because replies are not always linked to the message they answer. And there are no project labels: nothing in the data says which project an email belongs to.
 
+\section{Choice of the Corpus}
+% FIRST DRAFT by Claude (01.12.2026), added for the SRH guidance (theoretical framework, word count) - rewrite in my own words.
+
+Public corpora of real company email are rare, because company mail contains business secrets and personal data. Besides Enron, two other collections are used in research. The W3C corpus, used in the TREC Enterprise Track~\parencite{craswell2005}, contains the public mailing lists of a standards body, which are open discussions rather than internal project work. The Avocado Research Email Collection~\parencite{oard2015} contains the mail of a real software company, but it can only be used under a licence from the Linguistic Data Consortium, which does not allow results to be shared freely.
+
+The Enron corpus is the only large collection of internal email from real business projects that is free to use and that many earlier studies have worked with (Chapter~\ref{ch:related}). It has three further advantages for this thesis. It covers several years, so projects can be followed from their start to their end. It contains folders that employees created for their projects, which can serve as reference data. And its projects come from an industry with long and expensive projects, such as pipelines and power plants, in which much of the work was coordinated by email. Its disadvantages, the missing attachments, the weak threading and the gaps in 2002, are described below.
+
 \section{Preprocessing}
 
 I load the archive into a database with one row per email file. For each email I keep the mailbox, the folder, the message ID, the date converted to UTC, the sender, the recipients in To, Cc and Bcc, the subject and the plain text body. Duplicates are identified with a hash over the subject and the body, so that every analysis can count unique emails instead of copies. A full-text index over subject and body supports keyword search.
 % FIRST DRAFT by Claude (01.12.2026): the PostgreSQL/pgvector plan replaced by what is used - check and rewrite.
 All experiments use SQLite. The embeddings of Method A are computed once per mailbox and stored as NumPy files next to the database. The move to PostgreSQL with the pgvector extension that was planned in the exposé was not needed for the size of the data used here.
+
+\section{Characteristics of Email as Project Data}
+% FIRST DRAFT by Claude (01.12.2026), added for the SRH guidance (theoretical framework, word count) - rewrite in my own words.
+
+Several properties of email make it harder to work with than ordinary documents, and each of them affects the methods of this thesis.
+
+\textbf{Duplicates and copies.} One message is stored in the mailbox of the sender and of every recipient, and often in several folders. Without removing duplicates, a project with many recipients would look larger than it is, and a random set would contain copies of the same message. All counts in this thesis are therefore based on unique emails.
+
+\textbf{Quoted text.} Replies and forwards often contain the full text of earlier messages. An email can therefore mention a project only because it quotes an older message about it. This raises the number of keyword hits and makes emails of one thread look similar in the embedding space.
+
+\textbf{Newsletters and mass mail.} A large part of the corpus consists of newsletters, announcements and messages to large distribution lists. They mention many topics, sometimes also a project name, but they are not project work. In Method B, threads with more than 25 people add no edges to the graph for this reason.
+
+\textbf{Mailbox owners.} The owner of a mailbox takes part in almost every email in it. In a graph of the people in one mailbox, the owner would connect everyone and hide the structure of the teams, which is why Method B leaves the owner out.
+
+\textbf{Subjects and threads.} Threads are reconstructed from the subject line without prefixes such as ``RE:'' or ``FW:''. This is a simple rule that groups unrelated emails with the same generic subject, such as ``Meeting'' or ``Update'', and it splits a thread whose subject was changed. Earlier work has proposed better ways to rebuild threads~\parencite{yeh2006}, but the simple rule was kept because it only serves to group emails for the split of the held-out answer rate and for the graph of Method B.
+
+\textbf{Personal data.} The emails contain names, phone numbers and private messages of people who are still alive. How the thesis handles this is described in Section~\ref{sec:ethics}.
 
 \section{Coverage over Time}
 
@@ -27,7 +51,7 @@ This has two consequences for the analysis. First, activity of a project over ti
 I use two kinds of reference data. The first are folders that Enron employees created for a project in their own mailboxes (Section~\ref{sec:folders}). Table~\ref{tab:projects} lists the seven folders used for the folder benchmark. Sun Devil appears twice, because two employees kept their own folder for it. The second is the Dabhol power plant set, which was selected by hand in the aicoo preliminary study and has more than 800 emails. It has no single employee folder and was planned for the self-check of the held-out answer rate (Section~\ref{sec:har}).
 % TODO: Dabhol - run the self-check or remove it.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
 \begin{tabular}{llr}
 \toprule
@@ -56,17 +80,15 @@ Sun Devil was a natural gas pipeline expansion of Transwestern Pipeline Company 
 
 Folders that employees created for a project are the closest thing to a label that the corpus offers. They are not a complete gold standard, however. A folder only contains the emails one person received or sent, and only the ones this person chose to file. For Sun Devil, the folder of the project manager holds 152 emails, but his mailbox contains 112 further emails that mention the project outside the folder. I checked a random sample of 30 of them by hand, and all 30 were real project emails (95\% Wilson interval: 88.6 to 100 percent). The folder therefore covers only around 58 percent of the Sun Devil emails in its own mailbox.
 
-For this reason the folders are used only to validate the benchmark, not as ground truth for the main results. The reference set for validation is the union of the folder and the verified keyword hits in the same mailbox, which gives 264 emails for Sun Devil.
+% FIRST DRAFT by Claude (01.12.2026) - rewrite in my own words.
+% Changed 01.12.2026: Prof. de Silva agreed that the folder comparison is the main evaluation.
+Despite this, the folders are the best reference the corpus offers, and they are used as the main evaluation of the extraction methods (Section~\ref{sec:foldereval}). Their incompleteness is handled in two ways: every comparison with keyword search is also made on the folder emails that keyword search does not find, and all differences are reported with bootstrap intervals. For the held-out answer rate on Sun Devil, the reference set is the union of the folder and the verified keyword hits in the same mailbox, which gives 264 emails.
 
 \section{Additional Material}
 
 For Sun Devil, the original environmental project timeline was found as an attachment in the EDRM version 2 of the Enron data, published on Hugging Face under the CC BY 3.0 US licence (source: ZL Technologies, Inc.). It plans the work from September 2001 to the filing with the regulator in June 2002. This document is used only as validation material, for example to check whether facts such as planned dates appear in a generated wiki. Attachments are not used as input for extraction and stay out of scope.
 % TODO: written OK from first supervisor for using the EDRM material
 
-\section{Ethical Considerations}
-
-The Enron corpus is public and has been used in research for many years. It still contains personal information about real people who are alive today, such as names and private messages. I therefore keep the code repository private, do not publish raw emails, and quote only short parts of emails where needed. No new personal data is collected and there are no human participants.
-% FIRST DRAFT by Claude (01.12.2026): updated to the providers that were actually used - check and rewrite.
-Email text has been shared with Claude (Anthropic) for code assistance. For the experiments with the held-out answer rate and Method C, email text was sent to the API of DeepSeek (from 16 October 2026) and of Anthropic (from 17 November 2026) for wiki generation, question generation, answering, judging and the assignment of candidate emails.
-% TODO (important): the old text said the SRH ethics notification form would be submitted BEFORE these experiments.
-% Check whether it was submitted. If yes, write when. If not, submit it now and talk to Prof. de Silva.
+\section{Summary}
+% FIRST DRAFT by Claude (01.12.2026): interim conclusion, asked for in the SRH evaluation criteria - rewrite in my own words.
+The thesis uses the CMU release of the Enron corpus with around 255,000 unique emails from 150 mailboxes. The corpus has no project labels, no attachments and unreliable threads, and it covers 2002 only weakly. Seven project folders that employees created themselves serve as reference data, but they are incomplete: the Sun Devil folder holds only about 58\% of the project emails in its own mailbox. Three of the projects come from the same business unit, which makes them hard to separate. The next chapter describes how project sets are extracted from this data and how they are scored.

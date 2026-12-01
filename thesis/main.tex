@@ -16,8 +16,10 @@
 \usepackage{array}
 \usepackage{tikz}
 \usetikzlibrary{positioning}
+\usepackage{listings}
+\lstset{basicstyle=\footnotesize\ttfamily,breaklines=true,columns=fullflexible,frame=single,framesep=4pt}
 \usepackage{amsmath}
-\usepackage[backend=biber,style=numeric]{biblatex}
+\usepackage[backend=biber,style=apa]{biblatex}
 \addbibresource{references.bib}
 \usepackage[hidelinks]{hyperref}
 \usepackage{setspace}
@@ -48,8 +50,8 @@ Second supervisor: Oliver Wilken (aicoo GmbH)\par
 \end{titlepage}
 
 \chapter*{Abstract}
-% TODO: write at the end, max. 250 words: problem, methods, main results, contribution.
-[Abstract to be written when the results are final.]
+% FIRST DRAFT by Claude (01.12.2026), max. 250 words - rewrite in my own words.
+Much of the work in a company project is done by email, but emails are not tagged by project. This thesis studies how the emails of a single project can be extracted from an unlabelled corporate email corpus, and how the quality of an extracted set can be measured without a hand-labelled gold standard. On the public Enron corpus, I compare keyword search on the project name with three extraction methods: content clustering with sentence embeddings, graph clustering over the people who share threads, and LLM-assisted assignment, in which a language model decides on the candidates of the other two methods. The methods are evaluated against seven project folders that Enron employees created themselves, with bootstrap confidence intervals. As a label-free measure, I propose the held-out answer rate: an LLM builds a project wiki from the extracted set and answers questions about emails it has not seen. Content clustering adds almost no recall. Graph clustering finds 38 of the 178 folder emails that keyword search misses, but with low precision. LLM-assisted assignment is the only method that is significantly better than keyword search, with a macro F1 of 0.388 against 0.360, at a cost of about 1.20 USD for all seven projects. The held-out answer rate separates a real project set from random emails (0.229 against 0.068), but a degradation test shows that it reacts only weakly to foreign emails, so it cannot rank extraction methods. Projects with several working names remain hard for all methods.
 
 \chapter*{Declaration of Independent Work}
 % TODO: replace with the exact wording of the SRH template and sign.
@@ -61,6 +63,22 @@ Hamburg, \rule{4cm}{0.4pt} \hfill \rule{6cm}{0.4pt}\\
 \tableofcontents
 \listoffigures
 \listoftables
+\chapter*{List of Abbreviations}
+% FIRST DRAFT by Claude (01.12.2026) - check that every abbreviation is used and complete the list.
+\begin{tabular}{@{}ll@{}}
+API & Application Programming Interface \\
+APA & American Psychological Association \\
+CI & Continuous Integration \\
+CMU & Carnegie Mellon University \\
+EDRM & Electronic Discovery Reference Model \\
+F1 & Harmonic mean of precision and recall \\
+HAR & Held-out answer rate \\
+LLM & Large language model \\
+QA & Question answering \\
+RAG & Retrieval-augmented generation \\
+SBERT & Sentence-BERT \\
+USD & US dollar \\
+\end{tabular}
 
 \input{sections/introduction}
 \input{sections/related_work}
@@ -69,6 +87,9 @@ Hamburg, \rule{4cm}{0.4pt} \hfill \rule{6cm}{0.4pt}\\
 \input{sections/results}
 \input{sections/discussion}
 \input{sections/conclusion}
+
+\appendix
+\input{sections/appendix_ai}
 
 \printbibliography
 \end{document}
