@@ -4,7 +4,7 @@
 % FIRST DRAFT by Claude (16.10.2026), declared in AI_USAGE.md.
 % Rewrite every paragraph in my own words before submission.
 
-This chapter places the thesis in six areas of earlier work: research on the Enron corpus itself, email organisation by folders and activities, text embeddings and clustering, community detection in communication graphs, LLM-generated wikis, and question-based evaluation of generated text. The chapter ends with the gap that this thesis addresses.
+This chapter places the thesis in six areas of earlier work: research on the Enron corpus itself, email organisation by folders and activities, text embeddings and clustering, community detection in communication graphs, LLM-generated wikis, and question-based evaluation of generated text. It then looks at which baselines this earlier work compares against, and ends with the gap that this thesis addresses.
 
 \section{The Enron Corpus in Research}
 
@@ -56,8 +56,60 @@ All three need an LLM or a trained model to decide if an answer is correct. Zhen
 
 The held-out answer rate puts these ideas together in a new way. Like QAGS, it checks a generated text with questions. Like FActScore and the nugget evaluation, it counts single facts. What is new is where the questions come from: they are written from emails the wiki builder has never seen. A set can only score well if its other emails contain the same facts. So the measure tests the consistency of the email set, not only the quality of the wiki.
 
+\section{Baselines in Related Work}
+\label{sec:rw-baselines}
+% FIRST DRAFT by Claude (01.12.2026), Week 43 todo from the MA-Enron wiki - rewrite in my own words.
+% TODO (important): check every baseline in Table 2.1 against the paper itself before submission.
+
+Table~\ref{tab:rw-baselines} lists, for the work closest to my methods and my evaluation, what each paper compares its approach against. Two patterns stand out. First, the extraction and classification papers compare against simple, well-understood methods: bag-of-words classifiers for folders, averaged word vectors for sentence embeddings, and earlier greedy algorithms for community detection. Second, the evaluation papers compare a new measure against older text-overlap metrics and check it against human judgements.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
+\toprule
+Work & What is proposed or studied & Compared against \\
+\midrule
+Bekkerman et al.~\cite{bekkerman2004} & Automatic foldering of Enron and SRI emails & Several classifiers against each other: maximum entropy, naive Bayes, support vector machines and Winnow \\
+Reimers and Gurevych~\cite{reimers2019} & Sentence-BERT embeddings & Averaged GloVe vectors, InferSent, Universal Sentence Encoder and the plain BERT output \\
+Blondel et al.~\cite{blondel2008} & Louvain community detection & Earlier modularity methods, e.g.\ the greedy method of Clauset, Newman and Moore \\
+Shao et al.~\cite{shao2024} & STORM, LLM-written Wikipedia-like articles & Direct generation by an LLM and retrieval-augmented generation without the research step \\
+Huerta~\cite{huerta2026} & WiCER, compile-evaluate-refine loop for LLM wikis & A wiki compiled once without feedback, and the model with access to all source documents \\
+Wang et al.~\cite{wang2020qags} & QAGS, question-based consistency of summaries & ROUGE, METEOR, BLEU and BERTScore, measured by agreement with human judgements \\
+Ryan et al.~\cite{ryan2025} & EnronQA benchmark & Several retrieval and answering set-ups, e.g.\ BM25 search with different LLMs \\
+\bottomrule
+\end{tabularx}
+\caption{What the most related papers compare their approach against.}
+\label{tab:rw-baselines}
+\end{table}
+
+I follow the same idea. My extraction methods are compared against keyword search on the project name, which is the simple method anyone would try first, and against a random set of the same size, which shows how much better than chance a method is. My evaluation measure is checked against the folders that employees made themselves, which play the role of the human judgement in QAGS.
+
 \section{Research Gap}
 
-Looking at all of this, there is a gap at the project level. Thread reconstruction~\cite{yeh2006} works on single conversations, which is too narrow. Topic models~\cite{mccallum2007,grootendorst2022} and network analysis on department level~\cite{diesner2005} work on themes and groups that are too broad, because one theme covers many projects. Folder classification~\cite{bekkerman2004} and activity detection~\cite{dredze2006} need folders or labelled examples, and in Enron the folders are personal and incomplete. And the LLM benchmarks on Enron~\cite{ryan2025,arora2023} test search and answering on single emails, not how to group emails into projects.
+Looking at all of this, there is a gap at the project level. Figure~\ref{fig:rw-levels} orders the related work by the unit of emails it looks at. Thread reconstruction~\cite{yeh2006} works on single conversations, which is too narrow. Topic models~\cite{mccallum2007,grootendorst2022} and network analysis on department level~\cite{diesner2005} work on themes and groups that are too broad, because one theme covers many projects. Folder classification~\cite{bekkerman2004} and activity detection~\cite{dredze2006} need folders or labelled examples, and in Enron the folders are personal and incomplete. And the LLM benchmarks on Enron~\cite{ryan2025,arora2023} test search and answering on single emails, not how to group emails into projects.
+
+% FIRST DRAFT by Claude (01.12.2026), Week 43 todo "visual representation" - check and adapt.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  lvl/.style={draw, rounded corners, align=center, text width=2.45cm, minimum height=1.0cm, font=\footnotesize\bfseries},
+  ref/.style={align=center, text width=2.6cm, font=\scriptsize},
+  me/.style={lvl, fill=black!12, very thick}]
+\node[lvl] (e) at (0,0) {Single email};
+\node[lvl] (t) at (3.05,0) {Thread};
+\node[lvl] (f) at (6.1,0) {Folder or activity};
+\node[me]  (p) at (9.15,0) {Project};
+\node[lvl] (d) at (12.2,0) {Department or topic};
+\draw[->, thick] (-1.3,0.95) -- node[above, font=\scriptsize]{from a few emails to many} (13.5,0.95);
+\node[ref, below=0.2cm of e] {Subject lines~\cite{zhang2019}\\ data leakage~\cite{huang2022}\\ EnronQA~\cite{ryan2025}\\ ConcurrentQA~\cite{arora2023}};
+\node[ref, below=0.2cm of t] {Thread reassembly~\cite{yeh2006}};
+\node[ref, below=0.2cm of f] {Foldering~\cite{klimt2004,bekkerman2004}\\ activities~\cite{kushmerick2005,dredze2006}};
+\node[ref, below=0.2cm of p] {\textbf{This thesis}\\ (no earlier work found)};
+\node[ref, below=0.2cm of d] {Networks~\cite{diesner2005}\\ roles and topics~\cite{mccallum2007}\\ clusters~\cite{boutin2023}\\ topic models~\cite{grootendorst2022}};
+\end{tikzpicture}
+\caption{Related work on email, ordered by the unit of emails it looks at. The project level sits between folders and activities on one side and departments and topics on the other.}
+\label{fig:rw-levels}
+\end{figure}
 
 As far as I know, there is no published work that extracts the email set of one project from a public corpus, and there is no measure that rates such a set without a hand-labelled gold standard. My thesis works on both points. It defines project-level extraction as a task, compares three methods for it, and proposes the held-out answer rate as a measure without labels, which I check against the folders that Enron employees made themselves.

@@ -3,15 +3,20 @@
 Per project:
   1. keyword hits are accepted as they are
   2. candidates = emails found by Method A or B but not by keyword search
-  3. a frozen model writes a short project description from a sample of keyword hits
+  3. a model writes a short project description from a sample of keyword hits
      (name, goal, people, time span, other names) - no labels are used
-  4. a second model reads the description and each candidate email and answers YES or NO
+  4. the model reads the description and each candidate email and answers YES or NO
 Method "llm" = keyword hits + candidates with YES.
 
-Every LLM call is cached in data/cache/har/ (same cache as har.py).
+The model is set in har.py (MODEL). Every LLM call is cached in data/cache/har/
+(same cache as har.py). Results in the thesis: Claude Sonnet, all seven projects,
+01.12.2026; an earlier deepseek-chat run for sun_devil_hyatt is kept in
+data/predictions_deepseek_backup.csv.
+
 Run from the repo root (after predict.py and predict_graph.py):
   python scripts/predict_llm.py --dry-run                    # test, no API calls
-  python scripts/predict_llm.py sun_devil_hyatt              # real run, needs DEEPSEEK_API_KEY
+  python scripts/predict_llm.py sun_devil_hyatt              # one project, needs ANTHROPIC_API_KEY
+  python scripts/predict_llm.py                              # all projects
 """
 import argparse
 import random
