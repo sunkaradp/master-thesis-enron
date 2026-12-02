@@ -62,14 +62,35 @@ To keep the cost bounded, the wiki is built from at most 120 emails, each cut to
 % FIRST DRAFT by Claude (01.12.2026) - rewrite in my own words.
 
 Keyword search is the method that anyone would try first, so every extraction method has to be compared with it. For each project I search the subject and the body of all emails in the mailbox for the project name, using the full-text index described in Section~\ref{ch:data}. The hits form the keyword set. Keyword search needs no model and no settings, and its result is easy to explain, which is why it is a strong baseline in practice. It has three known weaknesses: it misses emails written before the project had its name, it misses emails that use other working names, and it returns emails that only mention the name in passing or use it for something else (Section~\ref{sec:disc-failures}).
-% TODO: list the exact search terms per project (e.g. "Sun Devil", "Red Rock") in a table or footnote.
+% FIRST DRAFT by Claude (02.12.2026) - rewrite in my own words.
+Table~\ref{tab:queries} lists the search terms. Each query is run with the full-text search of SQLite, which ignores case, and an asterisk matches any word that starts with the given letters. The queries are deliberately simple: they contain the project name and obvious spellings of it, but no other working names, because these are not known without reading the emails.
+
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{lll}
+\toprule
+Project & Mailbox & Query \\
+\midrule
+Sun Devil & hyatt-k & \texttt{"sun devil" OR sundevil*} \\
+Sun Devil & campbell-l & \texttt{"sun devil" OR sundevil*} \\
+Red Rock & campbell-l & \texttt{"red rock" OR redrock*} \\
+Southern Trails & mcconnell-m & \texttt{"southern trails" OR "southern trail"} \\
+Portland General & hayslett-r & \texttt{"portland general" OR PGE} \\
+Project Stanley & sanders-r & \texttt{stanley} \\
+Project Summer & kean-s & \texttt{"project summer"} \\
+\bottomrule
+\end{tabular}
+\caption{Keyword queries per project.}
+\label{tab:queries}
+\end{table}
 
 The keyword set also has a second role. Methods A and B need a way to decide which cluster or community belongs to the project without labels, and they use the keyword hits as seeds. Method C accepts the keyword hits as they are and only decides on further candidates. All three methods therefore build on keyword search rather than replace it, and the question is how much they add.
 
 \section{Random Baseline}
 
-For every extracted set, a random set of the same size is drawn from the same mailbox and the same time window, from the first to the last email of the extracted set, and processed in exactly the same way. Each method is reported as its difference to this baseline, not as an absolute score. Before any method is evaluated, the benchmark has to pass a self-check: a reference project set must score clearly above its random baseline. If it does not, the benchmark is not measuring anything useful and is fixed first. The self-check was planned on the hand-picked Dabhol set and was run on the Sun Devil reference set (Section~\ref{sec:selfcheck}).
-% TODO: Dabhol self-check - run it or remove it here and in Section 3.4.
+For every extracted set, a random set of the same size is drawn from the same mailbox and the same time window, from the first to the last email of the extracted set, and processed in exactly the same way. Each method is reported as its difference to this baseline, not as an absolute score. Before any method is evaluated, the benchmark has to pass a self-check: a reference project set must score clearly above its random baseline. If it does not, the benchmark is not measuring anything useful and is fixed first. The self-check was first planned on the hand-picked Dabhol set. Because that set spans many mailboxes and the methods work inside one mailbox, it was run on the Sun Devil reference set instead (Section~\ref{sec:selfcheck}).
+% FIRST DRAFT by Claude (02.12.2026) - rewrite in my own words.
 
 \section{Degradation Test}
 \label{sec:degradation}
@@ -113,8 +134,9 @@ Where emails had to be labelled by hand, an email counts as a project email if i
 
 The folder benchmark runs Methods A and B, their combinations with keyword search, and a random baseline on all seven employee folders. Differences between methods are reported with 95\% bootstrap confidence intervals: the emails of each mailbox are resampled 1,000 times and all scores are recomputed, so that a difference counts as real only if its interval does not include zero. A sensitivity analysis shows how Methods A and B depend on their settings: the seed share (0.1, 0.2, 0.3, 0.5), the number of clusters in Method A and the resolution of the Louvain method in Method B (0.5, 1.0, 2.0).
 
-Method C needs one short model call per candidate email and was run on all seven folders. The held-out answer rate is much more expensive (Section~\ref{sec:cost}) and was run on the Sun Devil folder in the mailbox of the project manager (hyatt-k), which is the largest folder. Every held-out answer rate is repeated over several runs with different splits: three runs in the first version of the measure and five runs in the version with the question bank. Two model providers were used. From 16 October 2026 all model calls went to \texttt{deepseek-chat} by DeepSeek; from 17 November 2026 all calls go to Claude Sonnet (\texttt{claude-sonnet-5-5}) by Anthropic. The Method C results on all seven folders come from one run with Claude Sonnet on 1 December 2026. The same model is used for all roles in one run: question model, wiki builder, reader and judge. Results from the two providers are never mixed in one comparison.
-% TODO: check for every results file which provider produced it (DeepSeek or Claude) and add it to the table captions in Chapter 5.
+Method C needs one short model call per candidate email and was run on all seven folders. The held-out answer rate is much more expensive (Section~\ref{sec:cost}) and was run on the Sun Devil folder in the mailbox of the project manager (hyatt-k), which is the largest folder. Every held-out answer rate is repeated over several runs with different splits: three runs in the first version of the measure and five runs in the version with the question bank. Two model providers were used. From 16 October 2026 all model calls went to \texttt{deepseek-chat} by DeepSeek; from 16 November 2026 all calls go to Claude Sonnet (\texttt{claude-sonnet-5-5}) by Anthropic. The Method C results on all seven folders come from one run with Claude Sonnet on 1 December 2026. The same model is used for all roles in one run: question model, wiki builder, reader and judge. Results from the two providers are never mixed in one comparison.
+% FIRST DRAFT by Claude (02.12.2026) - rewrite in my own words.
+The model behind each result is named in the text and in the table captions of Chapter~\ref{ch:results}. The model cache contains 9,391 calls to \texttt{deepseek-chat} between 16 and 18 October 2026 and 2,875 calls to Claude Sonnet between 16 November and 1 December 2026.
 
 For every run I log the number of model calls and tokens. The pipeline runs in Docker on my laptop, and a GitHub Actions workflow checks the code and builds the Docker image. All code, the cached model outputs and the results are kept in the project repository, so that the results can be reproduced from scratch.
 
@@ -136,7 +158,7 @@ The pipeline runs in a Docker container, and a GitHub Actions workflow checks th
 The study has no human participants and collects no new personal data, so informed consent and voluntary participation do not apply in the usual sense. The Enron corpus is public and has been used in research for more than twenty years~\parencite{klimt2004}. It still contains personal information about real people who are alive today, such as names, phone numbers and private messages, and earlier work has shown that language models can leak such information~\parencite{huang2022}. I therefore follow four rules. First, the code repository is private, and no raw emails or generated wikis are published. Second, the thesis quotes only short parts of emails, and only where they explain a result. Third, no person is judged in the thesis; people appear only as members of projects. Fourth, the data is stored only on my laptop and in the private repository, and the copies are deleted after the examination, except what is needed to repeat the results.
 % TODO: check the storage and deletion rule with Oliver (aicoo) and the SRH data rules before keeping this sentence.
 
-Email text was sent to external models. For code assistance, single emails were shared with Claude (Anthropic). For the experiments with the held-out answer rate and Method C, email text was sent to the API of DeepSeek (from 16 October 2026) and of Anthropic (from 17 November 2026). Because the corpus is public, this is not confidential research data in the sense of the SRH policy on generative AI. No data of aicoo GmbH or its customers was used.
+Email text was sent to external models. For code assistance, single emails were shared with Claude (Anthropic). For the experiments with the held-out answer rate and Method C, email text was sent to the API of DeepSeek (from 16 October 2026) and of Anthropic (from 16 November 2026). Because the corpus is public, this is not confidential research data in the sense of the SRH policy on generative AI. No data of aicoo GmbH or its customers was used.
 % TODO (important): the old text said the SRH ethics notification form would be submitted BEFORE these experiments.
 % Check whether it was submitted. If yes, write when. If not, submit it now and talk to Prof. de Silva.
 
@@ -148,7 +170,7 @@ The rules for honest reporting from the SRH Guideline for Good Scientific Practi
 
 AI tools were used in two different roles, and the SRH policy requires both to be disclosed here.
 
-\paragraph{AI as part of the method.} Large language models are part of the method itself. In the held-out answer rate, a model writes the questions, builds the wiki, answers the questions and judges the answers. In Method C, a model writes the project description and decides on each candidate email. From 16 October 2026 these calls went to \texttt{deepseek-chat} (DeepSeek); from 17 November 2026 to Claude Sonnet (\texttt{claude-sonnet-5-5}, Anthropic). Method A uses the sentence embedding model \texttt{all-MiniLM-L6-v2}~\parencite{reimers2019,wang2020}, which runs locally. All prompts are given in Appendix~\ref{app:ai}.
+\paragraph{AI as part of the method.} Large language models are part of the method itself. In the held-out answer rate, a model writes the questions, builds the wiki, answers the questions and judges the answers. In Method C, a model writes the project description and decides on each candidate email. From 16 October 2026 these calls went to \texttt{deepseek-chat} (DeepSeek); from 16 November 2026 to Claude Sonnet (\texttt{claude-sonnet-5-5}, Anthropic). Method A uses the sentence embedding model \texttt{all-MiniLM-L6-v2}~\parencite{reimers2019,wang2020}, which runs locally. All prompts are given in Appendix~\ref{app:ai}.
 
 \paragraph{AI as an assistant.} I used Claude (Anthropic) as a programming assistant for the analysis scripts, the evaluation code and the CI workflow, and for first drafts of the Introduction, Related Work, Data, Method, Results and Discussion chapters, which I reworked in my own words. All analysis decisions, the manual labelling and the final interpretation of the results are my own work, and I checked every cited source and every number myself. The tasks are listed in Appendix~\ref{app:ai}, a dated log is kept in the file \texttt{AI\_USAGE.md} in the repository, and the full outputs are provided as supplemental material.
 

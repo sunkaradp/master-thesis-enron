@@ -183,7 +183,6 @@ I keep the default settings for the main results. Choosing the best setting on t
 % FIRST DRAFT by Claude (01.12.2026) from results/har_gold_sun_summary.csv - rewrite in my own words.
 
 The self-check asks whether a known project set scores clearly above a random set of the same size. I ran it on the Sun Devil folder in hyatt-k (152 emails) with the first version of the held-out answer rate, three runs, using Claude Sonnet for all roles. The folder set reached a held-out answer rate of 0.229 (standard deviation 0.042 over the runs), and its random baseline 0.068 (0.033). The difference of 0.161 is about four times the run-to-run variation, so the benchmark passes the self-check: a real project set keeps clearly more confirmed facts than a random set of emails from the same mailbox and time.
-% TODO: Dabhol self-check (planned in Section 4.3) - run it or remove it.
 
 \section{Comparison of Methods}
 \label{sec:comparison}
@@ -258,7 +257,7 @@ At the list price of Claude Sonnet~5.5 on 1~December~2026 (2~USD per million inp
 \label{sec:validation}
 % FIRST DRAFT by Claude (01.12.2026) from results/har_degrade_summary.csv and results/har_degrade_goldq.csv - rewrite in my own words.
 
-The degradation test (Section~\ref{sec:degradation}) replaces 10, 25 and 50 percent of the Sun Devil folder set with other emails from the same mailbox and time window. A useful measure has to drop as the share of foreign emails grows. Table~\ref{tab:degrade} shows the result for both versions of the held-out answer rate, both with Claude Sonnet.
+The degradation test (Section~\ref{sec:degradation}) replaces 10, 25 and 50 percent of the Sun Devil folder set with other emails from the same mailbox and time window. A useful measure has to drop as the share of foreign emails grows. Table~\ref{tab:degrade} shows the result for both versions of the held-out answer rate. The version with the question bank was run with Claude Sonnet. The first version comes from an earlier stage of the code; a check against the model cache on 2 December 2026 could not confirm which of the two models produced it, so it is used only to show the design flaw, not to compare numbers with the second version.
 
 \begin{table}[!htbp]
 \centering
@@ -272,10 +271,10 @@ Question bank, 5 runs & 0.251 & 0.262 & 0.225 & 0.212 \\
 \quad standard deviation & 0.110 & 0.106 & 0.070 & 0.063 \\
 \bottomrule
 \end{tabular}
-\caption{Degradation test on the Sun Devil folder set (hyatt-k, 152 emails). Mean held-out answer rate over the runs.}
+\caption{Degradation test on the Sun Devil folder set (hyatt-k, 152 emails). Mean held-out answer rate over the runs. Question bank: Claude Sonnet; first version: model not confirmed (see text).}
 \label{tab:degrade}
 \end{table}
-% TODO: confirm that results/har_degrade.csv (first version) was produced with Claude Sonnet, not deepseek-chat.
+% Checked 02.12.2026: a rerun with the current code and a fake key was not fully cached (401 at the first wiki call), so the model of har_degrade.csv cannot be confirmed.
 
 With the first version, the held-out answer rate does not drop. The set with 10\% foreign emails scores higher than the clean set, and the set with 50\% foreign emails scores higher than the one with 25\%. The reason is described in Section~\ref{sec:har}: the questions come from the polluted set itself, so its foreign emails also produce answerable questions.
 
@@ -304,4 +303,4 @@ On Sun Devil, the precision of the methods against the folder lies between 0.37 
 
 \section{Summary}
 % FIRST DRAFT by Claude (01.12.2026): interim conclusion, asked for in the SRH evaluation criteria - rewrite in my own words.
-Keyword search on the project name finds between 18 and 86\% of the folder emails and is a strong baseline. Content clustering (Method A) adds almost no recall, and graph clustering (Method B) finds 38 of the 178 folder emails that keyword search misses, but with low precision; both are significantly below keyword search in F1. LLM-assisted assignment (Method C) is the only method that is significantly better than keyword search, with a macro F1 of 0.388 against 0.360, at a cost of about 1.20~USD for all seven projects. The held-out answer rate separates a real project set from a random set (0.229 against 0.068), but it falls by only 0.039 when half of a set is replaced with foreign emails. H1, H3 and H5 are supported, H4 is rejected and H2 is supported only weakly. The next chapter discusses what these results mean.
+Keyword search on the project name finds between 18 and 86\% of the folder emails and is a strong baseline. Content clustering (Method A) adds almost no recall, and graph clustering (Method B) finds 38 of the 178 folder emails that keyword search misses, but with low precision; both are significantly below keyword search in F1. LLM-assisted assignment (Method C) is the only method that is significantly better than keyword search, with a macro F1 of 0.388 against 0.360, at a cost of about 1.20~USD for all seven projects. The held-out answer rate separates a real project set from a random set (0.229 against 0.068), but it falls by only 0.039 when half of a set is replaced with foreign emails. H1, H3 and H5 are supported and H4 is rejected. H2 is not supported by its decision rule: the score is lower with 25 and 50\% foreign emails, but it does not fall step by step. The next chapter discusses what these results mean.
